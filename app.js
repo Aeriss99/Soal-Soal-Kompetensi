@@ -8,10 +8,11 @@
     { key: "pb", code: "", name: "Proses Bisnis", total: 135, fixed: 15, review: 0 },
     { key: "sim", code: "", name: "Sistem Informasi Manajemen", total: 135, fixed: 1, review: 0 },
     { key: "kwu", code: "", name: "Kewirausahaan di Era Digital", total: 135, fixed: 3, review: 0 },
-    { key: "avd", code: "", name: "Analisis dan Visualisasi Data", total: 89, kind: "89 soal pilihan ganda · kunci dibuat dari analisis", fixed: 0, review: 2 }
+    { key: "avd", code: "", name: "Analisis dan Visualisasi Data", total: 89, kind: "89 soal pilihan ganda · kunci dibuat dari analisis", fixed: 0, review: 2 },
+    { key: "alfa", code: "", name: "Psikotes & Wawancara Crewstore Alfamart", total: 100, kind: "100 soal psikotes · Kraepelin · kepribadian · wawancara", fixed: 0, review: 0, group: "Persiapan kerja" }
   ];
 
-  var VERSION = "20261206-5"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20261207-1"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 
@@ -46,6 +47,7 @@
     document.title = "Bank Soal UT";
     var html = '<h1>Bank Soal UT</h1><p class="sub">Soal dan kunci jawaban yang sudah dicek ulang. Pilih mata kuliah.</p><ul class="list">';
     COURSES.forEach(function (c) {
+      if (c.group) html += '</ul><div class="lbl">' + esc(c.group) + '</div><ul class="list">';
       html += '<li><a href="#/' + c.key + '"><span class="txt"><span class="t">' + esc(c.name) + "</span>" +
         '<span class="m">' + (c.code ? esc(c.code) + " · " : "") + esc(metaLine(c)) + "</span></span>" +
         '<span class="arr" aria-hidden="true">→</span></a></li>';
@@ -103,6 +105,7 @@
       '<div class="seg" role="group" aria-label="Mode">' +
       '<button data-mode="belajar" aria-pressed="true">Belajar</button>' +
       '<button data-mode="latihan" aria-pressed="false">Latihan ▸</button>' +
+      (bank.kraepelin ? '<button data-mode="panduan" aria-pressed="false">Panduan ▸</button>' : "") +
       "</div>" +
       '<select aria-label="Filter"><option value="all">Semua</option><option value="fixed">Dikoreksi</option><option value="review">Perlu tinjau</option></select>' +
       '<div class="stat"><span id="count"></span><span id="score"></span></div>' +
@@ -117,7 +120,8 @@
     sel.addEventListener("change", function () { state.filter = sel.value; drawList(bank); });
     app.querySelectorAll(".seg button").forEach(function (b) {
       b.addEventListener("click", function () {
-        if (b.getAttribute("data-mode") === "latihan") location.hash = "#/" + bank.key + "/latihan";
+        var m = b.getAttribute("data-mode");
+        if (m === "latihan" || m === "panduan") location.hash = "#/" + bank.key + "/" + m;
       });
     });
     app.querySelector("#qs").addEventListener("click", function (e) {
@@ -150,7 +154,11 @@
       return matches(it, state.query);
     });
     var box = app.querySelector("#qs");
-    box.innerHTML = list.length ? list.map(qHtml).join("") : '<p class="empty">Tidak ada soal yang cocok.</p>';
+    var semua = state.filter === "all" && !state.query;
+    box.innerHTML = list.length ? list.map(function (it) {
+      var sec = semua && bank.sections ? bank.sections.filter(function (x) { return x.from === it.n; })[0] : null;
+      return (sec ? '<div class="sec"><h2>' + esc(sec.title) + "</h2>" + (sec.desc ? "<p>" + esc(sec.desc) + "</p>" : "") + "</div>" : "") + qHtml(it);
+    }).join("") : '<p class="empty">Tidak ada soal yang cocok.</p>';
     app.querySelector("#count").textContent = list.length + " soal";
     drawScore(bank);
   }
@@ -172,7 +180,7 @@
     var pick = state.picks[it.n];
     var learn = state.mode === "belajar";
     var reveal = learn || pick;
-    var tag = it.s === "fixed" ? '<span class="tag fixed">Dikoreksi</span>' : it.s === "review" ? '<span class="tag review">Perlu tinjau</span>' : "";
+    var tag = it.rekon ? '<span class="tag review">Disusun ulang</span>' : it.s === "fixed" ? '<span class="tag fixed">Dikoreksi</span>' : it.s === "review" ? '<span class="tag review">Perlu tinjau</span>' : "";
     var h = '<article class="q" id="q' + it.n + '"><div class="qh"><span class="num">' + it.n + '.</span><div class="qbody">' + tag +
       '<div class="qt">' + esc(it.q) + "</div>";
     if (it.code) h += "<pre><code>" + esc(it.code) + "</code></pre>";
@@ -238,6 +246,74 @@
     });
   }
 
+  // ---------- panduan psikotes: Kraepelin, kepribadian, wawancara
+  function renderPanduan(bank) {
+    document.title = "Panduan · " + bank.name;
+    var t = state.ptab || "K";
+    var h = '<a class="back" href="#/' + bank.key + '">← Kembali ke soal</a><h1>Panduan</h1>' +
+      '<p class="sub">' + esc(bank.name) + "</p>" +
+      '<div class="bar"><div class="seg" role="group" aria-label="Bagian panduan">' +
+      [["K", "Kraepelin"], ["P", "Kepribadian"], ["W", "Wawancara"]].map(function (x) {
+        return '<button data-t="' + x[0] + '" aria-pressed="' + (t === x[0]) + '">' + x[1] + "</button>";
+      }).join("") + "</div></div>";
+    if (t === "K") {
+      h += '<div class="case">Jumlahkan dua angka yang berdekatan <b>dari bawah ke atas</b>, tulis <b>angka satuannya saja</b>. Contoh kolom 1: 7 + 8 = 15 → tulis 5. Latihan asli: 15 detik per kolom.</div>' +
+        '<div class="kr">' + bank.kraepelin.map(function (col, ci) {
+          var r = '<div class="kr-col"><div class="kr-h">Kolom ' + (ci + 1) + "</div>";
+          col.forEach(function (v, i) {
+            r += '<div class="kr-n">' + v + "</div>";
+            if (i < col.length - 1) {
+              var jaw = (col[i] + col[i + 1]) % 10;
+              r += '<input class="kr-in" inputmode="numeric" maxlength="1" aria-label="Kolom ' + (ci + 1) + " isian " + (col.length - 1 - i) + '" data-j="' + jaw + '">';
+            }
+          });
+          return r + "</div>";
+        }).join("") + "</div>" +
+        '<div class="qz-row" style="margin-top:14px"><button type="button" class="btn" data-kr="cek">Cek jawaban</button><button type="button" class="btn ghost" data-kr="kunci">Tampilkan kunci</button><button type="button" class="linkbtn" data-kr="reset">Kosongkan</button></div>' +
+        '<p class="meta" id="kr-hasil" role="status"></p>';
+    } else if (t === "P") {
+      h += '<div class="case">Tes kepribadian tidak punya jawaban benar-salah, tapi perusahaan mencari profil yang cocok untuk Crewstore: disiplin SOP, teliti, jujur, tahan tekanan, dan komunikatif. Jawab jujur dan konsisten.</div>';
+      bank.kepribadian.forEach(function (x, i) {
+        h += '<section class="es-card"><div class="qh"><span class="num">' + (i + 1) + '.</span><div class="qbody"><b>' + esc(x.judul) + "</b>" +
+          '<ul class="opts">' + ["A", "B"].map(function (k) {
+            return '<li><div class="opt' + (x.saran === k ? " right" : "") + '"><span class="k">' + k + '</span><span class="v">' + esc(x[k]) + "</span></div></li>";
+          }).join("") + "</ul>" +
+          '<div class="meta">Disarankan: <b>' + x.saran + "</b></div><div class=\"note\">" + esc(x.alasan) + "</div></div></div></section>";
+      });
+    } else {
+      bank.wawancara.forEach(function (x, i) {
+        h += '<section class="es-card"><div class="qh"><span class="num">' + (i + 1) + '.</span><div class="qbody"><b>' + esc(x.q) + "</b>" +
+          '<div class="lbl">Poin jawaban</div><div class="jawab">' + esc(x.a) + "</div></div></div></section>";
+      });
+    }
+    app.innerHTML = h;
+    app.querySelectorAll("[data-t]").forEach(function (b) {
+      b.addEventListener("click", function () { state.ptab = b.getAttribute("data-t"); renderPanduan(bank); });
+    });
+    app.onclick = function (e) {
+      var b = e.target.closest("[data-kr]");
+      if (!b) return;
+      var ins = app.querySelectorAll(".kr-in"), act = b.getAttribute("data-kr"), benar = 0, isi = 0;
+      ins.forEach(function (x) {
+        x.classList.remove("ok", "no");
+        if (act === "reset") x.value = "";
+        else if (act === "kunci") x.value = x.getAttribute("data-j");
+        else if (x.value !== "") { isi++; if (x.value === x.getAttribute("data-j")) { benar++; x.classList.add("ok"); } else x.classList.add("no"); }
+      });
+      app.querySelector("#kr-hasil").textContent = act === "cek" ? "Benar " + benar + " dari " + isi + " yang diisi (total " + ins.length + ")." : "";
+    };
+    app.querySelectorAll(".kr-in").forEach(function (x) {
+      x.addEventListener("input", function () {
+        x.value = x.value.replace(/\D/g, "").slice(-1);
+        x.classList.remove("ok", "no");
+        if (!x.value) return;
+        var col = x.parentNode, prev = x.previousElementSibling && x.previousElementSibling.previousElementSibling;
+        if (prev && prev.classList.contains("kr-in")) prev.focus();
+        else { var nc = col.nextElementSibling; if (nc) { var l = nc.querySelectorAll(".kr-in"); if (l.length) l[l.length - 1].focus(); } }
+      });
+    });
+  }
+
   // ---------- theme (auto -> terang -> gelap)
   var ICON = {
     auto: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>',
@@ -284,6 +360,7 @@
     loadBank(key, function (bank) {
       if (bank.essay) return renderEssay(bank);
       if (sub === "latihan" && window.renderLatihan) return window.renderLatihan(app, bank);
+      if (sub === "panduan" && bank.kraepelin) return renderPanduan(bank);
       renderCourse(bank);
     });
   }

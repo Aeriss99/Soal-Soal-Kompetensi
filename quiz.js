@@ -24,6 +24,10 @@
     var keys = HURUF.filter(function (k) { return k in it.o; });
     return { n: it.n, opts: keys.map(function (k) { return it.o[k]; }), ans: keys.indexOf(it.a) };
   }
+  function namaBagian(n) {
+    var s = (bank.sections || []).filter(function (x) { return x.from <= n; }).pop();
+    return s ? s.title.replace(/^Bagian [A-Z] · /, "") : "";
+  }
   function itemOf(n) { return bank.items.filter(function (x) { return x.n === n; })[0]; }
 
   // Dibagi per rentang nomor PDF: 1–20, 21–40, dst.
@@ -121,7 +125,7 @@
       '<span class="qz-pos">' + (r.idx + 1) + "/" + tot + "</span></div>" +
       '<div class="qz-row qz-sub"><p class="meta qz-benar">Soal no. ' + r.soal[0].n + "–" + r.soal[tot - 1].n + ' · benar <span id="qz-b">' + benar + "</span></p>" +
       '<button type="button" class="linkbtn" data-act="lihat">' + (lihat() ? "Sembunyikan jawaban" : "Tampilkan jawaban") + "</button></div>" +
-      '<section class="qz-card qz-soal"><div class="qz-no">No. ' + it.n + "</div>" + '<div class="qt">' + esc(it.q) + "</div>";
+      '<section class="qz-card qz-soal"><div class="qz-no">No. ' + it.n + (namaBagian(it.n) ? " · " + esc(namaBagian(it.n)) : "") + "</div>" + '<div class="qt">' + esc(it.q) + "</div>";
     if (it.code) h += "<pre><code>" + esc(it.code) + "</code></pre>";
     if (it.img) h += '<figure><img src="' + esc(it.img) + '" alt="Gambar soal" loading="lazy"></figure>';
     if (it.q2) h += '<div class="qt">' + esc(it.q2) + "</div>";
