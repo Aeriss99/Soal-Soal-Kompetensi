@@ -10,6 +10,7 @@ Website statis (HTML, CSS, JavaScript murni) berisi soal dan kunci jawaban yang 
 - Kewirausahaan di Era Digital (135 soal)
 - Analisis dan Visualisasi Data (89 soal; PDF tanpa kunci, jawaban dibuat dari analisis dan perhitungan)
 - Psikotes & Wawancara Crewstore Alfamart (100 soal psikotes; no. 46–52 disusun ulang dari pembahasan karena teks soalnya tidak ada di PDF; plus panduan Kraepelin interaktif, tes kepribadian, dan wawancara)
+- Service Kompetensi & Training AS Selection Crewstore (164 soal dari 16 video materi Alfamart: kompetensi & pelayanan, budaya 2I 3K, aktivitas harian crew, company profile, GCG, peraturan perusahaan, C&B, SMKI, data pribadi, K3, safety riding)
 
 Tidak perlu build, tidak perlu install apa pun.
 

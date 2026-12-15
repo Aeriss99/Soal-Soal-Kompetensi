@@ -9,10 +9,11 @@
     { key: "sim", code: "", name: "Sistem Informasi Manajemen", total: 135, fixed: 1, review: 0 },
     { key: "kwu", code: "", name: "Kewirausahaan di Era Digital", total: 135, fixed: 3, review: 0 },
     { key: "avd", code: "", name: "Analisis dan Visualisasi Data", total: 89, kind: "89 soal pilihan ganda · kunci dibuat dari analisis", fixed: 0, review: 2 },
-    { key: "alfa", code: "", name: "Psikotes & Wawancara Crewstore Alfamart", total: 100, kind: "100 soal psikotes · Kraepelin · kepribadian · wawancara", fixed: 0, review: 0, group: "Persiapan kerja" }
+    { key: "alfa", code: "", name: "Psikotes & Wawancara Crewstore Alfamart", total: 100, kind: "100 soal psikotes · Kraepelin · kepribadian · wawancara", fixed: 0, review: 0, group: "Persiapan kerja" },
+    { key: "crew", code: "", name: "Service Kompetensi & Training AS Selection Crewstore", total: 164, kind: "164 soal pilihan ganda · dari 16 video materi Alfamart", fixed: 0, review: 3 }
   ];
 
-  var VERSION = "20261207-1"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20261215-1"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 
