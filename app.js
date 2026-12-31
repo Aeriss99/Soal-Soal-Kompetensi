@@ -15,7 +15,7 @@
     { key: "hitung2", code: "", name: "Psikotes Hitungan · Soal Latihan Baru", total: 40, kind: "40 soal isian · 2 paket", fixed: 0, review: 0 }
   ];
 
-  var VERSION = "20261231-1"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20261231-2"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 

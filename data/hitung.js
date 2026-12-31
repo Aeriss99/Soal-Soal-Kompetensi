@@ -14,140 +14,250 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "q": "Kalau tujuh setengah kg gula merah harganya Rp. 225,-. Berapa harga dua-setengah kg gula merah itu?",
      "a": 75,
      "sat": "Rp",
-     "cara": "Harga 1 kg = 225 ÷ 7,5 = 30. Harga 2,5 kg = 30 × 2,5 = 75."
+     "ide": "Kalau harga beberapa kg diketahui, cari dulu harga 1 kg. Setelah itu tinggal dikali berat yang ditanya.",
+     "langkah": [
+      "Cari harga 1 kg: 225 ÷ 7,5 = 30.",
+      "Kalikan dengan berat yang ditanya: 30 × 2,5 = 75."
+     ],
+     "ingat": "Cari nilai untuk 1 satuan dulu, baru dikalikan."
     },
     {
      "n": 2,
      "q": "Empat orang menggali selokan air selama 7 hari. Berapa orang yang diperlukan untuk menggali selokan itu dalam setengah hari?",
      "a": 56,
      "sat": "orang",
-     "cara": "Total kerja = 4 orang × 7 hari = 28. Jumlah orang = 28 ÷ 0,5 = 56."
+     "ide": "Makin sedikit waktunya, makin banyak orang yang dibutuhkan. Total pekerjaannya tetap sama.",
+     "langkah": [
+      "Hitung total kerja, yaitu orang × hari: 4 × 7 = 28.",
+      "Waktunya hanya setengah hari (0,5), jadi bagi total kerja dengan 0,5: 28 ÷ 0,5 = 56."
+     ],
+     "ingat": "Orang dan hari berbanding terbalik: kalikan dulu untuk dapat total kerja, baru dibagi. Membagi dengan 0,5 sama dengan mengalikan 2."
     },
     {
      "n": 3,
      "q": "Suatu pintu air di suatu tempat mempunyai 635 cabang saluran. Dalam satu minggu terpakai 12065 liter air. Berapa liter air rata-rata yang dipakai oleh tiap-tiap keluarga dalam waktu itu?",
      "a": 19,
      "sat": "liter",
-     "cara": "Satu cabang saluran dianggap satu keluarga. 12.065 ÷ 635 = 19."
+     "ide": "Rata-rata artinya jumlah seluruhnya dibagi rata ke semua penerima.",
+     "langkah": [
+      "Anggap satu cabang saluran dipakai satu keluarga, jadi ada 635 keluarga.",
+      "Bagi seluruh air dengan jumlah keluarga: 12.065 ÷ 635 = 19."
+     ],
+     "ingat": "Rata-rata = jumlah total ÷ banyaknya penerima."
     },
     {
      "n": 4,
      "q": "Berapa batang permen yang dapat dibeli dengan uang 75 rupiah kalau dengan 15 rupiah bisa mendapatkan 6 permen?",
      "a": 30,
      "sat": "permen",
-     "cara": "75 ÷ 15 = 5 kali lipat. 5 × 6 = 30."
+     "ide": "Uang bertambah berapa kali lipat, permennya juga bertambah sebanyak itu.",
+     "langkah": [
+      "Cari uangnya menjadi berapa kali lipat: 75 ÷ 15 = 5.",
+      "Permennya juga 5 kali lipat: 5 × 6 = 30."
+     ],
+     "ingat": "Jangan menulis jumlah uangnya sebagai jawaban. Yang ditanya jumlah permen."
     },
     {
      "n": 5,
      "q": "Sebuah bak persegi panjang, panjangnya 6 m dan lebarnya 4 m, isi bak itu 36 meter kubik, berapakah dalamnya bak itu?",
      "a": 1.5,
      "sat": "m",
-     "cara": "Dalam = isi ÷ (panjang × lebar) = 36 ÷ 24 = 1,5."
+     "ide": "Isi bak = panjang × lebar × dalam. Kalau isinya sudah diketahui, dalamnya dicari dengan membagi.",
+     "langkah": [
+      "Hitung luas dasar bak: 6 × 4 = 24.",
+      "Bagi isi bak dengan luas dasarnya: 36 ÷ 24 = 1,5."
+     ],
+     "ingat": "Dalam = isi ÷ (panjang × lebar)."
     },
     {
      "n": 6,
      "q": "Seorang tukang untuk membuat jalan harus memasang ubin yang panjangnya 8 dm (desimeter) dan lebarnya 60 cm (centimeter). Ia membutuhkan 400 buah ubin. Berapa meter persegikah luas jalan itu?",
      "a": 192,
      "sat": "m²",
-     "cara": "Ubah ke meter: 0,8 × 0,6 = 0,48 m² per ubin. 0,48 × 400 = 192."
+     "ide": "Luas seluruhnya = luas satu ubin × jumlah ubin. Karena yang ditanya meter persegi, ukurannya diubah ke meter dulu.",
+     "langkah": [
+      "Ubah ukuran ubin ke meter: 8 dm menjadi 0,8 m dan 60 cm menjadi 0,6 m.",
+      "Hitung luas satu ubin: 0,8 × 0,6 = 0,48.",
+      "Kalikan dengan jumlah ubin: 0,48 × 400 = 192."
+     ],
+     "ingat": "1 m = 10 dm = 100 cm. Samakan satuan sebelum mengalikan."
     },
     {
      "n": 7,
      "q": "Saya memberikan sepertujuh dari uang saya kepada Adik dan empat kali sebanyak itu kepada Kakak, sisa uang saya sekarang 800 rupiah. Jadi berapa uang saya semula?",
      "a": 2800,
      "sat": "Rp",
-     "cara": "Diberikan 1/7 + 4/7 = 5/7, jadi sisanya 2/7 = 800. Uang semula = 800 ÷ 2 × 7 = 2.800."
+     "ide": "Anggap seluruh uang sebagai 1 bagian utuh. Cari berapa bagian yang diberikan, lalu lihat sisanya berapa bagian.",
+     "langkah": [
+      "Adik mendapat 1/7. Kakak mendapat empat kali lipatnya, yaitu 4/7.",
+      "Jumlah yang diberikan: 1/7 + 4/7 = 5/7.",
+      "Uang utuh adalah 7/7, jadi sisanya 2/7. Nilainya Rp 800.",
+      "Kalau 2 bagian = 800, maka 1 bagian: 800 ÷ 2 = 400.",
+      "Uang semula terdiri dari 7 bagian: 400 × 7 = 2.800."
+     ],
+     "ingat": "\"Sebanyak itu\" merujuk ke bagian yang diberikan ke Adik, bukan ke seluruh uang."
     },
     {
      "n": 8,
      "q": "Andi membayar permen seharga 500 rupiah untuk 100 permen dan 210 rupiah untuk 70 coklat. Berapa jumlah harga dari sebuah permen dan sebatang coklat?",
      "a": 8,
      "sat": "Rp",
-     "cara": "Permen 500 ÷ 100 = 5. Coklat 210 ÷ 70 = 3. Jumlah = 5 + 3 = 8."
+     "ide": "Cari harga satu permen dan harga satu coklat sendiri-sendiri, lalu dijumlahkan.",
+     "langkah": [
+      "Harga satu permen: 500 ÷ 100 = 5.",
+      "Harga satu coklat: 210 ÷ 70 = 3.",
+      "Jumlahkan keduanya: 5 + 3 = 8."
+     ],
+     "ingat": "Yang ditanya harga masing-masing 1 buah, bukan harga semuanya."
     },
     {
      "n": 9,
      "q": "Kalau 8 orang harus membagi 920 rupiah, berapa rupiah yang diperoleh masing-masing?",
      "a": 115,
      "sat": "Rp",
-     "cara": "920 ÷ 8 = 115."
+     "ide": "Membagi rata artinya jumlah uang dibagi jumlah orang.",
+     "langkah": [
+      "Bagi uang dengan jumlah orang: 920 ÷ 8 = 115."
+     ],
+     "ingat": "Periksa ulang dengan perkalian: bagian tiap orang × jumlah orang harus kembali ke uang semula."
     },
     {
      "n": 10,
      "q": "Anto mempunyai Rp. 2.100,-. Ia menerima lagi uang dari ketiga om nya masing-masing memberikan Rp. 6.000 lalu Anto membeli permen dengan harga Rp. 6.100,- Berapakah uang Anto sekarang?",
      "a": 14000,
      "sat": "Rp",
-     "cara": "2.100 + (3 × 6.000) − 6.100 = 14.000."
+     "ide": "Uang yang diterima ditambahkan, uang yang dibelanjakan dikurangkan.",
+     "langkah": [
+      "Hitung uang dari ketiga om: 3 × 6.000 = 18.000.",
+      "Tambahkan ke uang awal: 2.100 + 18.000 = 20.100.",
+      "Kurangi harga permen: 20.100 − 6.100 = 14.000."
+     ],
+     "ingat": "Kata \"masing-masing\" berarti harus dikali jumlah orang yang memberi."
     },
     {
      "n": 11,
      "q": "Pada suatu tempat ada 1656 pemuda yang memenuhi syarat untuk menjalani training. Delapan persen tidak memenuhi syarat. Berapa orangkah yang datang dalam pemeriksaan itu?",
      "a": 1800,
      "sat": "orang",
-     "cara": "Yang memenuhi syarat = 100% − 8% = 92%. Total = 1.656 ÷ 0,92 = 1.800."
+     "ide": "Angka di soal adalah jumlah yang lulus saja, bukan semua orang. Cari dulu angka itu mewakili berapa persen.",
+     "langkah": [
+      "Seluruh yang datang adalah 100%. Yang memenuhi syarat: 100 − 8 = 92 persen.",
+      "Jadi 1.656 orang itu adalah 92% dari yang datang.",
+      "Cari nilai 1%: 1.656 ÷ 92 = 18.",
+      "Cari nilai 100%: 18 × 100 = 1.800."
+     ],
+     "ingat": "Jangan menghitung persen dari jumlah yang lulus. Persennya dihitung dari seluruh orang yang datang."
     },
     {
      "n": 12,
      "q": "Seorang pengendara motor menempuh jarak 500 km dalam waktu 5 hari. Hari pertama, ia menempuh 70 km. Hari kedua 85 km. Hari ketiga 130 km. Dan hari keempat 50 km. Berapa kilometerkah yang ditempuh pada hari kelimanya?",
      "a": 165,
      "sat": "km",
-     "cara": "70 + 85 + 130 + 50 = 335. Hari kelima = 500 − 335 = 165."
+     "ide": "Jarak hari kelima adalah jarak total dikurangi jarak yang sudah ditempuh selama empat hari.",
+     "langkah": [
+      "Jumlahkan jarak empat hari pertama: 70 + 85 + 130 + 50 = 335.",
+      "Kurangkan dari jarak total: 500 − 335 = 165."
+     ],
+     "ingat": "Jumlahkan dulu semua yang diketahui, baru dikurangkan dari total."
     },
     {
      "n": 13,
      "q": "Kalau saya berjalan ke muka 5 meter dan mundur lagi 4 meter, lalu mundur lagi 1 meter berapa jauh saya dari titik semula?",
      "a": 0,
      "sat": "m",
-     "cara": "5 − 4 − 1 = 0, kembali ke titik semula."
+     "ide": "Maju berarti ditambah, mundur berarti dikurang.",
+     "langkah": [
+      "Maju 5 meter lalu mundur 4 meter: 5 − 4 = 1.",
+      "Mundur lagi 1 meter: 1 − 1 = 0.",
+      "Hasilnya 0, artinya Anda kembali ke titik semula. Jawabannya 0."
+     ],
+     "ingat": "Yang ditanya jarak dari titik awal, bukan total langkah."
     },
     {
      "n": 14,
      "q": "Berapa jam akan ditempuh oleh kereta api dengan kecepatan 89 kilometer per jam dan panjang jarak itu 534 km?",
      "a": 6,
      "sat": "jam",
-     "cara": "Waktu = jarak ÷ kecepatan = 534 ÷ 89 = 6."
+     "ide": "Kecepatan memberi tahu jarak yang ditempuh dalam 1 jam. Jadi waktunya dicari dengan membagi jarak dengan kecepatan.",
+     "langkah": [
+      "Bagi jarak dengan kecepatan: 534 ÷ 89 = 6."
+     ],
+     "ingat": "Waktu = jarak ÷ kecepatan. Jarak = kecepatan × waktu."
     },
     {
      "n": 15,
      "q": "Kalau seorang mendapat uang Rp. 62,- dalam satu jam, berapa upahnya dalam tiga setengah jam?",
      "a": 217,
      "sat": "Rp",
-     "cara": "62 × 3,5 = 217."
+     "ide": "Upah total = upah per jam × lama kerja.",
+     "langkah": [
+      "Tiga setengah jam ditulis 3,5 jam.",
+      "Kalikan upah per jam dengan lama kerja: 62 × 3,5 = 217."
+     ],
+     "ingat": "Setengah jam ditulis 0,5. Boleh juga dihitung terpisah: jam utuhnya dulu, lalu tambah setengah upah per jam."
     },
     {
      "n": 16,
      "q": "Berapakah jumlah 50 orang dan 9 orang?",
      "a": 59,
      "sat": "orang",
-     "cara": "50 + 9 = 59."
+     "ide": "\"Jumlah\" artinya dijumlahkan.",
+     "langkah": [
+      "Jumlahkan: 50 + 9 = 59."
+     ],
+     "ingat": "Soal seperti ini mudah, jadi kerjakan cepat dan simpan waktu untuk soal lain."
     },
     {
      "n": 17,
      "q": "Ibu membeli beberapa anak ayam dengan harga Rp. 4.500,- Lalu dijual dengan harga Rp. 7.500 dan mendapatkan keuntungan 600 rupiah untuk tiap ekor anak ayam. Berapa ekor anak ayam yang dibeli?",
      "a": 5,
      "sat": "ekor",
-     "cara": "Untung total = 7.500 − 4.500 = 3.000. Jumlah ayam = 3.000 ÷ 600 = 5."
+     "ide": "Cari untung seluruhnya, lalu bagi dengan untung per ekor. Hasilnya adalah jumlah ekor.",
+     "langkah": [
+      "Hitung untung seluruhnya: 7.500 − 4.500 = 3.000.",
+      "Bagi dengan untung per ekor: 3.000 ÷ 600 = 5."
+     ],
+     "ingat": "Untung = harga jual − harga beli."
     },
     {
      "n": 18,
      "q": "Seorang membelanjakan sepertujuh dari uangnya untuk membeli kertas tulis dan tiga kali daripadanya itu untuk membeli prangko. Sisanya ada Rp. 450,- Berapa uang semula?",
      "a": 1050,
      "sat": "Rp",
-     "cara": "Terpakai 1/7 + 3/7 = 4/7, jadi sisanya 3/7 = 450. Uang semula = 450 ÷ 3 × 7 = 1.050."
+     "ide": "Anggap seluruh uang sebagai 1 bagian utuh. Cari bagian yang terpakai, lalu lihat sisanya berapa bagian.",
+     "langkah": [
+      "Kertas tulis memakai 1/7. Prangko tiga kali lipatnya, yaitu 3/7.",
+      "Jumlah yang terpakai: 1/7 + 3/7 = 4/7.",
+      "Uang utuh adalah 7/7, jadi sisanya 3/7. Nilainya Rp 450.",
+      "Kalau 3 bagian = 450, maka 1 bagian: 450 ÷ 3 = 150.",
+      "Uang semula terdiri dari 7 bagian: 150 × 7 = 1.050."
+     ],
+     "ingat": "Uang sisa dibagi pembilang (angka atas), lalu dikali penyebut (angka bawah)."
     },
     {
      "n": 19,
      "q": "Saya membeli tiga butir telur dengan harga Rp. 15,- sebutirnya. Dan 1 kg gula seharga Rp. 125,- Berapa uang kembaliannya bila uang saya ada Rp. 1.070,-?",
      "a": 900,
      "sat": "Rp",
-     "cara": "Belanja = (3 × 15) + 125 = 170. Kembalian = 1.070 − 170 = 900."
+     "ide": "Hitung total belanja dulu, lalu kurangkan dari uang yang dibayarkan.",
+     "langkah": [
+      "Hitung harga telur: 3 × 15 = 45.",
+      "Tambahkan harga gula: 45 + 125 = 170.",
+      "Kurangkan dari uang yang dibayarkan: 1.070 − 170 = 900."
+     ],
+     "ingat": "Harga satuan harus dikali jumlah barang sebelum dijumlahkan."
     },
     {
      "n": 20,
      "q": "Dalam ruangan ini hanya tersedia 321 kursi, peserta yang diundang 350 orang, kursi yang tidak terisi sebanyak 12 kursi. Berapa banyak yang hadir dalam ruangan ini?",
      "a": 309,
      "sat": "orang",
-     "cara": "Yang hadir = kursi terisi = 321 − 12 = 309. Angka 350 hanya pengecoh."
+     "ide": "Setiap orang yang hadir menempati satu kursi. Jadi yang hadir sama dengan jumlah kursi yang terisi.",
+     "langkah": [
+      "Kursi yang ada 321 dan yang kosong 12.",
+      "Kursi yang terisi: 321 − 12 = 309."
+     ],
+     "ingat": "Jumlah undangan tidak dipakai. Angka itu hanya pengecoh."
     }
    ]
   }

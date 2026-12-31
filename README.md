@@ -20,7 +20,7 @@ Tidak perlu build, tidak perlu install apa pun.
 
 - **Belajar**: kunci jawaban langsung terlihat.
 - **Latihan**: gaya cek pemahaman BisaNgoding. Satu soal per layar dengan progress bar, urut sesuai nomor (tidak diacak), pilih per 20 nomor atau semua, jawaban benar langsung tampil di bawah tiap soal (bisa disembunyikan untuk tes diri), skor akhir (lulus 80%), progres bisa dilanjutkan, dan ada tombol ulangi soal yang salah.
-- **Tes isian**: semua soal dalam satu halaman, jawaban diketik lalu dinilai otomatis (75, Rp 75, 1,5 atau 1.5 sama-sama diterima), lengkap dengan cara hitung.
+- **Tes isian**: semua soal dalam satu halaman, jawaban diketik lalu dinilai otomatis (75, Rp 75, 1,5 atau 1.5 sama-sama diterima), lengkap dengan penjelasan langkah demi langkah.
 - Pencarian teks atau nomor soal (contoh: `12`).
 - Filter **Dikoreksi** (kunci PDF salah dan sudah diganti) dan **Perlu tinjau** (soal ambigu, dilengkapi prompt siap salin untuk Gemini).
 - Soal ganda (sama persis) sudah dihapus; nomor soal memakai nomor asli PDF, jadi nomor yang dobel dilewati.

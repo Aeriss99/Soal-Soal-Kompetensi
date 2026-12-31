@@ -317,3 +317,8 @@ label.qt { display: block; }
 .is-in:focus { outline: 2px solid var(--ok-line); }
 .is-in.ok { background: var(--ok-bg); border-color: var(--ok-line); color: var(--ok); }
 .is-in.no { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+.is-pjl { padding: 12px 14px; font-size: 15px; }
+.is-pjl p { margin: 0 0 10px; }
+.is-pjl ol { margin: 4px 0 10px; padding-left: 22px; }
+.is-pjl li { margin: 4px 0; }
+.is-pjl .is-ingat { margin: 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); }

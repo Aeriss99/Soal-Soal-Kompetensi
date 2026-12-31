@@ -1,5 +1,5 @@
 /* Mode tes isian: semua soal dalam satu halaman, jawaban diketik (bukan pilihan ganda),
-   dikirim sekali, lalu dinilai otomatis dan ditampilkan cara hitungnya. */
+   dikirim sekali, lalu dinilai otomatis dan ditampilkan penjelasan langkah demi langkah. */
 (function () {
   "use strict";
 
@@ -31,6 +31,11 @@
     return p[0].replace(/\B(?=(\d{3})+$)/g, ".") + (p[1] ? "," + p[1] : "");
   }
   function kunci(it) { return it.sat === "Rp" ? "Rp " + angka(it.a) : angka(it.a) + (it.sat ? " " + it.sat : ""); }
+  function penjelasan(it) {
+    return '<div class="qz-pjl is-pjl"><p>' + esc(it.ide) + "</p><b>Cara menghitung</b>" +
+      (it.langkah.length > 1 ? "<ol>" + it.langkah.map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("") + "</ol>" : "<p>" + esc(it.langkah[0]) + "</p>") +
+      '<p class="is-ingat"><b>Ingat:</b> ' + esc(it.ingat) + "</p></div>";
+  }
   function kode() { return bank.key + ":" + st.paket.id; }
 
   function gambar() {
@@ -64,7 +69,7 @@
       if (belajar || st.kirim) {
         h += '<div class="qz-umpan ' + (belajar ? "kunci" : ok ? "ok" : "no") + '"><b>' +
           (belajar ? "" : ok ? "✓ Benar. " : v.trim() ? "✕ Kurang tepat. " : "✕ Belum dijawab. ") + "Jawaban: " + esc(kunci(it)) + "</b>" +
-          '<div class="qz-pjl">' + esc(it.cara) + "</div></div>";
+          penjelasan(it) + "</div>";
       }
       h += "</div></div></article>";
     });
