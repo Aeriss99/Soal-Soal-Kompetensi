@@ -16,7 +16,7 @@
     { key: "hr", code: "", name: "Interview dengan HR", total: 45, kind: "45 pertanyaan · termasuk fresh graduate dan pertanyaan jebakan", fixed: 0, review: 0, group: "Persiapan interview" }
   ];
 
-  var VERSION = "20270101-1"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20270101-2"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 

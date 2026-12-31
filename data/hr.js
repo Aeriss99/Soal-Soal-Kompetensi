@@ -9,7 +9,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
    "poin": [
     "Baca lagi lowongannya dan CV Anda. HR biasanya bertanya dari situ.",
     "Cari tahu perusahaannya bergerak di bidang apa.",
-    "Siapkan dua atau tiga cerita nyata: pernah melayani orang, pernah salah, dan pernah menyelesaikan masalah. Satu cerita bisa dipakai untuk beberapa pertanyaan.",
+    "Siapkan beberapa cerita nyata, misalnya pernah melayani orang, pernah salah, dan pernah menyelesaikan masalah. Caranya ada di bagian Cara menyusun cerita pengalaman.",
     "Latihan bicara dengan suara keras, bukan hanya di dalam hati. Kalau bisa, minta teman jadi HR.",
     "Siapkan baju rapi dan berkas dari malam sebelumnya. Cek juga rute ke lokasi.",
     "Hati-hati kalau diminta membayar untuk interview atau supaya diterima. Itu tanda penipuan."
