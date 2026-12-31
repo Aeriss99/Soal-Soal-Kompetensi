@@ -322,3 +322,9 @@ label.qt { display: block; }
 .is-pjl ol { margin: 4px 0 10px; padding-left: 22px; }
 .is-pjl li { margin: 4px 0; }
 .is-pjl .is-ingat { margin: 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); }
+
+/* ---------- interview dengan HR */
+.hr-nav { margin: 0 0 16px; }
+.hr-poin { margin: 10px 0 0; padding-left: 20px; }
+.hr-poin li { margin: 6px 0; }
+.hr-contoh { background: var(--ok-bg); border-radius: 10px; padding: 12px 14px; }

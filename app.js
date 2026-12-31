@@ -12,10 +12,11 @@
     { key: "alfa", code: "", name: "Psikotes & Wawancara Crewstore Alfamart", total: 100, kind: "100 soal psikotes · Kraepelin · kepribadian · wawancara", fixed: 0, review: 0, group: "Persiapan kerja" },
     { key: "crew", code: "", name: "Service Kompetensi & Training AS Selection Crewstore", total: 164, kind: "164 soal pilihan ganda · dari 16 video materi Alfamart", fixed: 0, review: 3 },
     { key: "hitung", code: "", name: "Psikotes Hitungan Alfamart · Soal Asli", total: 20, kind: "20 soal isian · dari tes online", fixed: 0, review: 0, group: "Tes isian (jawaban diketik)" },
-    { key: "hitung2", code: "", name: "Psikotes Hitungan · Soal Latihan Baru", total: 40, kind: "40 soal isian · 2 paket", fixed: 0, review: 0 }
+    { key: "hitung2", code: "", name: "Psikotes Hitungan · Soal Latihan Baru", total: 40, kind: "40 soal isian · 2 paket", fixed: 0, review: 0 },
+    { key: "hr", code: "", name: "Interview dengan HR", total: 25, kind: "25 pertanyaan · penjelasan dan contoh jawaban", fixed: 0, review: 0, group: "Persiapan interview" }
   ];
 
-  var VERSION = "20261231-2"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20261231-3"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 
@@ -317,6 +318,39 @@
     });
   }
 
+  // ---------- interview dengan HR (penjelasan saja)
+  function renderInterview(bank) {
+    document.title = bank.name + " · Bank Soal UT";
+    var pos = state.hr || 0, no = 1;
+    var h = '<a class="back" href="#/">← Semua mata kuliah</a><h1>' + esc(bank.name) + "</h1>" +
+      '<p class="sub">Penjelasan pertanyaan yang umum ditanyakan HR. Contoh jawabannya hanya karangan, jadi ganti dengan cerita Anda sendiri.</p>' +
+      '<div class="qz-chips hr-nav" role="group" aria-label="Bagian interview">' +
+      ["Persiapan"].concat(bank.bagian.map(function (b) { return b.judul; })).map(function (j, i) {
+        return '<button type="button" data-hr="' + i + '" aria-pressed="' + (i === pos) + '">' + esc(j) + "</button>";
+      }).join("") + "</div>";
+    if (pos === 0) {
+      bank.persiapan.forEach(function (p) {
+        h += '<section class="es-card"><b>' + esc(p.judul) + '</b><ul class="hr-poin">' + p.poin.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></section>";
+      });
+    }
+    bank.bagian.forEach(function (b, i) {
+      b.items.forEach(function (x) {
+        var n = no++;
+        if (i + 1 !== pos) return;
+        h += '<section class="es-card"><div class="qh"><span class="num">' + n + '.</span><div class="qbody"><b>' + esc(x.q) + "</b>" +
+          '<div class="lbl">Maksud HR</div><div>' + esc(x.maksud) + "</div>" +
+          '<div class="lbl">Cara menjawab</div><div>' + esc(x.cara) + "</div>" +
+          '<div class="lbl">Contoh jawaban</div><div class="hr-contoh">“' + esc(x.contoh) + "”</div>" +
+          '<div class="lbl">Hindari</div><div>' + esc(x.hindari) + "</div></div></div></section>";
+      });
+    });
+    if (pos < bank.bagian.length) h += '<button type="button" class="btn qz-next" data-hr="' + (pos + 1) + '">Lanjut: ' + esc(bank.bagian[pos].judul) + "</button>";
+    app.innerHTML = h;
+    app.querySelectorAll("[data-hr]").forEach(function (b) {
+      b.addEventListener("click", function () { state.hr = Number(b.getAttribute("data-hr")); renderInterview(bank); window.scrollTo(0, 0); });
+    });
+  }
+
   // ---------- theme (auto -> terang -> gelap)
   var ICON = {
     auto: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>',
@@ -362,6 +396,7 @@
     app.innerHTML = '<p class="empty">Memuat…</p>';
     loadBank(key, function (bank) {
       if (bank.essay) return renderEssay(bank);
+      if (bank.interview) return renderInterview(bank);
       if (bank.isian) return window.renderIsian(app, bank);
       if (sub === "latihan" && window.renderLatihan) return window.renderLatihan(app, bank);
       if (sub === "panduan" && bank.kraepelin) return renderPanduan(bank);

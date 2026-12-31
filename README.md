@@ -13,6 +13,7 @@ Website statis (HTML, CSS, JavaScript murni) berisi soal dan kunci jawaban yang 
 - Service Kompetensi & Training AS Selection Crewstore (164 soal dari 16 video materi Alfamart: kompetensi & pelayanan, budaya 2I 3K, aktivitas harian crew, company profile, GCG, peraturan perusahaan, C&B, SMKI, data pribadi, K3, safety riding)
 - Psikotes Hitungan Alfamart, Soal Asli (20 soal isian dari tes online; kunci dihitung sendiri)
 - Psikotes Hitungan, Soal Latihan Baru (40 soal isian buatan sendiri, 2 paket)
+- Interview dengan HR (25 pertanyaan umum: maksud HR, cara menjawab, contoh jawaban, dan yang perlu dihindari)
 
 Tidak perlu build, tidak perlu install apa pun.
 
