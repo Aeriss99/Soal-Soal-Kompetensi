@@ -13,10 +13,10 @@
     { key: "crew", code: "", name: "Service Kompetensi & Training AS Selection Crewstore", total: 164, kind: "164 soal pilihan ganda · dari 16 video materi Alfamart", fixed: 0, review: 3 },
     { key: "hitung", code: "", name: "Psikotes Hitungan Alfamart · Soal Asli", total: 20, kind: "20 soal isian · dari tes online", fixed: 0, review: 0, group: "Tes isian (jawaban diketik)" },
     { key: "hitung2", code: "", name: "Psikotes Hitungan · Soal Latihan Baru", total: 40, kind: "40 soal isian · 2 paket", fixed: 0, review: 0 },
-    { key: "hr", code: "", name: "Interview dengan HR", total: 25, kind: "25 pertanyaan · penjelasan dan contoh jawaban", fixed: 0, review: 0, group: "Persiapan interview" }
+    { key: "hr", code: "", name: "Interview dengan HR", total: 45, kind: "45 pertanyaan · termasuk fresh graduate dan pertanyaan jebakan", fixed: 0, review: 0, group: "Persiapan interview" }
   ];
 
-  var VERSION = "20261231-3"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20270101-1"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 
@@ -323,7 +323,7 @@
     document.title = bank.name + " · Bank Soal UT";
     var pos = state.hr || 0, no = 1;
     var h = '<a class="back" href="#/">← Semua mata kuliah</a><h1>' + esc(bank.name) + "</h1>" +
-      '<p class="sub">Penjelasan pertanyaan yang umum ditanyakan HR. Contoh jawabannya hanya karangan, jadi ganti dengan cerita Anda sendiri.</p>' +
+      '<p class="sub">Penjelasan pertanyaan yang umum ditanyakan HR, termasuk untuk fresh graduate. Contoh jawabannya hanya karangan, jadi ganti dengan cerita Anda sendiri.</p>' +
       '<div class="qz-chips hr-nav" role="group" aria-label="Bagian interview">' +
       ["Persiapan"].concat(bank.bagian.map(function (b) { return b.judul; })).map(function (j, i) {
         return '<button type="button" data-hr="' + i + '" aria-pressed="' + (i === pos) + '">' + esc(j) + "</button>";
@@ -341,7 +341,9 @@
           '<div class="lbl">Maksud HR</div><div>' + esc(x.maksud) + "</div>" +
           '<div class="lbl">Cara menjawab</div><div>' + esc(x.cara) + "</div>" +
           '<div class="lbl">Contoh jawaban</div><div class="hr-contoh">“' + esc(x.contoh) + "”</div>" +
-          '<div class="lbl">Hindari</div><div>' + esc(x.hindari) + "</div></div></div></section>";
+          '<div class="lbl">Hindari</div><div>' + esc(x.hindari) + "</div>" +
+          (x.lanjutan || []).map(function (l) { return '<div class="lbl">Kalau HR bertanya lagi</div><div class="hr-lanjut"><b>“' + esc(l.q) + '”</b><div>' + esc(l.a) + "</div></div>"; }).join("") +
+          "</div></div></section>";
       });
     });
     if (pos < bank.bagian.length) h += '<button type="button" class="btn qz-next" data-hr="' + (pos + 1) + '">Lanjut: ' + esc(bank.bagian[pos].judul) + "</button>";
