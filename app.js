@@ -10,10 +10,12 @@
     { key: "kwu", code: "", name: "Kewirausahaan di Era Digital", total: 135, fixed: 3, review: 0 },
     { key: "avd", code: "", name: "Analisis dan Visualisasi Data", total: 89, kind: "89 soal pilihan ganda · kunci dibuat dari analisis", fixed: 0, review: 2 },
     { key: "alfa", code: "", name: "Psikotes & Wawancara Crewstore Alfamart", total: 100, kind: "100 soal psikotes · Kraepelin · kepribadian · wawancara", fixed: 0, review: 0, group: "Persiapan kerja" },
-    { key: "crew", code: "", name: "Service Kompetensi & Training AS Selection Crewstore", total: 164, kind: "164 soal pilihan ganda · dari 16 video materi Alfamart", fixed: 0, review: 3 }
+    { key: "crew", code: "", name: "Service Kompetensi & Training AS Selection Crewstore", total: 164, kind: "164 soal pilihan ganda · dari 16 video materi Alfamart", fixed: 0, review: 3 },
+    { key: "hitung", code: "", name: "Psikotes Hitungan Alfamart · Soal Asli", total: 20, kind: "20 soal isian · dari tes online", fixed: 0, review: 0, group: "Tes isian (jawaban diketik)" },
+    { key: "hitung2", code: "", name: "Psikotes Hitungan · Soal Latihan Baru", total: 40, kind: "40 soal isian · 2 paket", fixed: 0, review: 0 }
   ];
 
-  var VERSION = "20261215-1"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20261231-1"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 
@@ -360,6 +362,7 @@
     app.innerHTML = '<p class="empty">Memuat…</p>';
     loadBank(key, function (bank) {
       if (bank.essay) return renderEssay(bank);
+      if (bank.isian) return window.renderIsian(app, bank);
       if (sub === "latihan" && window.renderLatihan) return window.renderLatihan(app, bank);
       if (sub === "panduan" && bank.kraepelin) return renderPanduan(bank);
       renderCourse(bank);

@@ -309,3 +309,11 @@ button.opt[disabled] { opacity: 1; color: inherit; }
 .kr-in:focus { outline: 2px solid var(--ok-line); }
 .kr-in.ok { background: var(--ok-bg); border-color: var(--ok-line); color: var(--ok); }
 .kr-in.no { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+
+
+/* ---------- tes isian */
+label.qt { display: block; }
+.is-in { width: 100%; max-width: 320px; margin-top: 12px; padding: 10px 12px; font: inherit; font-size: 16px; color: var(--fg); background: var(--soft); border: 1px solid var(--line); border-radius: 10px; }
+.is-in:focus { outline: 2px solid var(--ok-line); }
+.is-in.ok { background: var(--ok-bg); border-color: var(--ok-line); color: var(--ok); }
+.is-in.no { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
