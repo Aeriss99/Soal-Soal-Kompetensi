@@ -13,10 +13,10 @@
     { key: "crew", code: "", name: "Service Kompetensi & Training AS Selection Crewstore", total: 164, kind: "164 soal pilihan ganda · dari 16 video materi Alfamart", fixed: 0, review: 3 },
     { key: "hitung", code: "", name: "Psikotes Hitungan Alfamart · Soal Asli", total: 20, kind: "20 soal isian · dari tes online", fixed: 0, review: 0, group: "Tes isian (jawaban diketik)" },
     { key: "hitung2", code: "", name: "Psikotes Hitungan · Soal Latihan Baru", total: 40, kind: "40 soal isian · 2 paket", fixed: 0, review: 0 },
-    { key: "hr", code: "", name: "Interview dengan HR", total: 56, kind: "56 pertanyaan · perkenalan diri dan tanya jawab, untuk berbagai bidang kerja", fixed: 0, review: 0, group: "Persiapan interview" }
+    { key: "hr", code: "", name: "Interview dengan HR", total: 57, kind: "57 pertanyaan · perkenalan diri dan tanya jawab, untuk berbagai bidang kerja", fixed: 0, review: 0, group: "Persiapan interview" }
   ];
 
-  var VERSION = "20270101-4"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20270101-5"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 

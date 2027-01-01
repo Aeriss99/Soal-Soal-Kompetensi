@@ -793,6 +793,19 @@ window.BANK=window.BANK||{};BANK["hr"]={
    "judul": "Pertanyaan jebakan",
    "items": [
     {
+     "q": "Kamu pernah ikut seleksi di sini sebelumnya, kan? Kenapa melamar lagi?",
+     "maksud": "HR punya catatan pelamar lama. Mereka ingin tahu apakah Anda sungguh ingin bekerja di sana, dan apa yang berubah sejak seleksi sebelumnya.",
+     "cara": "Akui saja bahwa Anda pernah ikut dan belum lolos. Sebut alasan Anda tetap ingin di sana, lalu apa yang sudah Anda perbaiki sejak itu.",
+     "contoh": "Iya, Pak, bulan lalu saya sempat ikut dan belum lolos. Saya melamar lagi karena memang ingin kerja di sini, dan lokasinya juga dekat rumah. Dari seleksi kemarin saya belajar banyak, terutama cara menjawab interview dan latihan soal hitungan. Jadi kali ini saya datang lebih siap.",
+     "hindari": "Pura-pura belum pernah ikut, atau menyalahkan HR dan proses seleksi sebelumnya.",
+     "lanjutan": [
+      {
+       "q": "Menurut kamu, kenapa kemarin tidak lolos?",
+       "a": "Jawab jujur tanpa menyalahkan siapa pun. Sebut satu hal yang Anda sadari masih kurang dan apa yang sudah Anda lakukan untuk memperbaikinya."
+      }
+     ]
+    },
+    {
      "q": "Apa kegagalan terbesar kamu?",
      "maksud": "HR ingin tahu cara Anda bangkit, bukan mencari-cari kesalahan Anda.",
      "cara": "Ceritakan kegagalan yang nyata, apa penyebabnya termasuk dari diri Anda, dan apa yang Anda lakukan sesudahnya.",
