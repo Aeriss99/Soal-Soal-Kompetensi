@@ -13,10 +13,10 @@
     { key: "crew", code: "", name: "Service Kompetensi & Training AS Selection Crewstore", total: 164, kind: "164 soal pilihan ganda · dari 16 video materi Alfamart", fixed: 0, review: 3 },
     { key: "hitung", code: "", name: "Psikotes Hitungan Alfamart · Soal Asli", total: 20, kind: "20 soal isian · dari tes online", fixed: 0, review: 0, group: "Tes isian (jawaban diketik)" },
     { key: "hitung2", code: "", name: "Psikotes Hitungan · Soal Latihan Baru", total: 40, kind: "40 soal isian · 2 paket", fixed: 0, review: 0 },
-    { key: "hr", code: "", name: "Interview dengan HR", total: 45, kind: "45 pertanyaan · contoh jawaban untuk berbagai bidang kerja", fixed: 0, review: 0, group: "Persiapan interview" }
+    { key: "hr", code: "", name: "Interview dengan HR", total: 56, kind: "56 pertanyaan · perkenalan diri dan tanya jawab, untuk berbagai bidang kerja", fixed: 0, review: 0, group: "Persiapan interview" }
   ];
 
-  var VERSION = "20270101-3"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20270101-4"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 
@@ -323,7 +323,7 @@
     document.title = bank.name + " · Bank Soal UT";
     var pos = state.hr || 0, no = 1;
     var h = '<a class="back" href="#/">← Semua mata kuliah</a><h1>' + esc(bank.name) + "</h1>" +
-      '<p class="sub">Pertanyaan yang umum ditanyakan HR untuk berbagai bidang kerja. Contoh jawabannya memakai tokoh Raka: lulusan SMK, 2 tahun di produksi, lalu 3 tahun di toko ritel. Ganti dengan cerita Anda sendiri.</p>' +
+      '<p class="sub">Interview biasanya dimulai dengan salah satu dari dua cara: disuruh perkenalan diri, atau langsung ditanya-tanya dari CV. Siapkan dua-duanya. Contoh jawaban memakai tokoh Raka: lulusan SMK, 2 tahun di produksi, lalu 3 tahun di toko ritel. Ganti dengan cerita Anda sendiri.</p>' +
       '<div class="qz-chips hr-nav" role="group" aria-label="Bagian interview">' +
       ["Persiapan"].concat(bank.bagian.map(function (b) { return b.judul; })).map(function (j, i) {
         return '<button type="button" data-hr="' + i + '" aria-pressed="' + (i === pos) + '">' + esc(j) + "</button>";
