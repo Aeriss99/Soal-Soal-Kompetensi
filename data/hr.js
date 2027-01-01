@@ -58,7 +58,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
     "Menghafal boleh, terutama perkenalan diri. Supaya tidak terdengar seperti membaca, latih sampai Anda bisa mengucapkannya dengan kata yang sedikit berbeda tiap kali.",
     "Pakai kata sehari-hari yang sopan. Tidak perlu istilah sulit.",
     "Pakai cerita sendiri. Cerita kecil yang nyata lebih meyakinkan daripada kalimat bagus.",
-    "Jawab singkat dulu. Kalau HR ingin tahu lebih banyak, mereka pasti bertanya lagi."
+    "Jawab langsung ke intinya, satu sampai tiga kalimat. Kalau HR ingin tahu lebih banyak, mereka pasti bertanya lagi."
    ]
   },
   {
@@ -108,43 +108,21 @@ window.BANK=window.BANK||{};BANK["hr"]={
     {
      "q": "Silakan perkenalkan diri.",
      "maksud": "Sering jadi pembuka, kadang di depan peserta lain. HR menilai cara bicara dan rasa percaya diri Anda, lalu memilih pertanyaan berikutnya dari isi perkenalan ini.",
-     "cara": "Sekitar 45 detik sampai 1 menit, langsung ke intinya. Urutannya: nama, umur, domisili, pendidikan, pengalaman kerja singkat, kesiapan kerja, lalu alasan melamar. Salam pembuka cukup kalau situasinya pas, misalnya dipanggil maju ke depan. Detail seperti tanggal kerja, keahlian, dan hobi biasanya ditanyakan HR belakangan, jadi tidak perlu disebut semua di sini.",
-     "contoh": "Nama saya Lingga Shieva Ardyansyah, biasa dipanggil Lingga, umur [umur] tahun, dari Kalideres. Saya lulusan SMK jurusan Teknik Komputer dan Jaringan tahun 2021. Saya sudah lima tahun bekerja. Dua tahun pertama di produksi akrilik, dan di situ saya belajar teliti. Tiga tahun terakhir saya jadi Store Crew di Miniso: melayani pelanggan, menangani komplain, menata display, dan ikut stock opname. Saya juga sudah biasa kerja shift, termasuk akhir pekan. Saya melamar di sini karena ingin lanjut di bidang ini dan mencari tempat yang bisa saya jalani lebih lama.",
+     "cara": "Cukup 20 sampai 30 detik, langsung ke intinya: nama, umur, domisili, pendidikan, lalu pengalaman kerja. Sisanya biarkan HR yang bertanya. Salam pembuka cukup kalau situasinya pas, misalnya dipanggil maju ke depan.",
+     "contoh": "Nama saya Lingga Shieva Ardyansyah, biasa dipanggil Lingga, umur 24 tahun, dari Kalideres. Saya lulusan SMK jurusan Teknik Komputer dan Jaringan tahun 2021. Dua tahun pertama saya kerja di produksi akrilik, di CV Acrylic Palate. Tiga tahun terakhir saya jadi Store Crew di Miniso.",
      "hindari": "Membacakan CV kata per kata, bicara lebih dari 2 menit, atau menyebut hal yang tidak bisa Anda jelaskan kalau ditanya.",
      "lanjutan": [
       {
        "q": "Dari semua pengalaman tadi, mana yang paling kamu suka?",
        "a": "Pilih satu dan sebut alasannya. Kalau bisa, pilih yang paling dekat dengan posisi yang dilamar."
       }
-     ],
-     "variasi": [
-      {
-       "bidang": "Toko / ritel",
-       "kalimat": "Saya melamar karena sudah terbiasa melayani pelanggan, menata display, dan ikut stock opname."
-      },
-      {
-       "bidang": "Admin",
-       "kalimat": "Saya melamar karena terbiasa mencocokkan data stok di Excel dan teliti soal angka."
-      },
-      {
-       "bidang": "Gudang",
-       "kalimat": "Saya melamar karena tiap bulan ikut stock opname dan terbiasa mengecek barang masuk."
-      },
-      {
-       "bidang": "Customer service",
-       "kalimat": "Saya melamar karena tiga tahun tiap hari ketemu pelanggan, termasuk yang komplain."
-      },
-      {
-       "bidang": "Produksi",
-       "kalimat": "Saya melamar karena pernah dua tahun di produksi, terbiasa kerja di mesin dan mengikuti pola."
-      }
      ]
     },
     {
      "q": "Coba ceritakan singkat tentang diri kamu.",
      "maksud": "Biasanya muncul kalau HR langsung mengajak tanya jawab. Yang diminta ringkasannya saja.",
-     "cara": "Sekitar 30 detik: nama, pendidikan, pengalaman paling relevan dalam satu kalimat, lalu alasan melamar.",
-     "contoh": "Nama saya Lingga, tinggal di Kalideres, lulusan SMK jurusan TKJ. Sudah lima tahun kerja: dua tahun di produksi akrilik, lalu tiga tahun jadi Store Crew di Miniso, pegang pelayanan pelanggan sama stok. Saya melamar karena ingin lanjut di bidang ini.",
+     "cara": "Satu atau dua kalimat: nama, pendidikan, dan pengalaman utama.",
+     "contoh": "Saya Lingga, lulusan SMK jurusan TKJ. Pengalaman kerja lima tahun: dua tahun di produksi akrilik, tiga tahun jadi Store Crew di Miniso.",
      "hindari": "Langsung memakai versi lengkap 2 menit. Kalau HR ingin tahu lebih, mereka akan bertanya.",
      "lanjutan": [
       {
@@ -156,8 +134,8 @@ window.BANK=window.BANK||{};BANK["hr"]={
     {
      "q": "Silakan satu per satu maju dan perkenalkan diri.",
      "maksud": "Di seleksi berkelompok, HR melihat siapa yang tenang, jelas, dan sopan di depan orang banyak.",
-     "cara": "Pakai isi perkenalan yang sama, diawali salam singkat ke semua yang ada karena Anda berdiri di depan peserta lain. Berdiri tegak, bicara cukup keras sampai terdengar ke belakang, dan lihat ke HR dan peserta lain bergantian. Jangan ikut pola peserta sebelumnya kalau isinya tidak cocok dengan Anda.",
-     "contoh": "Selamat pagi, Bapak, Ibu, dan teman-teman. Nama saya Lingga, umur [umur] tahun, dari Kalideres. Saya lulusan SMK jurusan TKJ. Sudah lima tahun bekerja, dua tahun di produksi akrilik dan tiga tahun terakhir jadi Store Crew di Miniso, banyak pegang pelayanan pelanggan dan stok barang. Saya siap kerja shift dan ingin lanjut di bidang ini. Terima kasih.",
+     "cara": "Pakai isi perkenalan yang sama, diawali salam singkat ke semua yang ada dan ditutup terima kasih. Berdiri tegak, bicara cukup keras sampai terdengar ke belakang, dan lihat ke HR dan peserta lain bergantian.",
+     "contoh": "Selamat pagi, Bapak, Ibu, dan teman-teman. Nama saya Lingga Shieva Ardyansyah, biasa dipanggil Lingga, umur 24 tahun, dari Kalideres. Saya lulusan SMK jurusan Teknik Komputer dan Jaringan tahun 2021. Dua tahun pertama saya kerja di produksi akrilik, tiga tahun terakhir jadi Store Crew di Miniso. Terima kasih.",
      "hindari": "Bicara sambil menunduk, terlalu pelan, atau bercanda berlebihan supaya terlihat santai.",
      "lanjutan": [
       {
@@ -170,7 +148,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kalau harus menggambarkan diri dalam tiga kata, apa?",
      "maksud": "HR ingin jawaban cepat yang menunjukkan Anda kenal diri sendiri.",
      "cara": "Pilih tiga sifat yang cocok dengan pekerjaannya, lalu beri alasan singkat untuk tiap kata.",
-     "contoh": "Teliti, sabar, dan mau belajar. Teliti karena saya biasa ngecek stok sampai cocok. Sabar karena tiga tahun menghadapi pelanggan, termasuk yang marah. Mau belajar karena CorelDRAW dulu saya pelajari sendiri sambil kerja.",
+     "contoh": "Teliti, sabar, dan mau belajar. Teliti karena biasa stock opname. Sabar karena tiga tahun melayani pelanggan. Mau belajar karena CorelDRAW saya pelajari sendiri sambil kerja.",
      "hindari": "Tiga kata tanpa alasan, atau kata yang terlalu umum seperti \"baik, rajin, jujur\".",
      "lanjutan": [
       {
@@ -188,7 +166,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Di CV tertulis kamu biasa stock opname. Caranya bagaimana?",
      "maksud": "HR mengecek apakah yang tertulis di CV memang Anda kerjakan sendiri.",
      "cara": "Jelaskan langkahnya berurutan, seperti sedang mengajari orang baru.",
-     "contoh": "Biasanya dilakukan di luar jam ramai. Barang dihitung per rak, dicatat, lalu dicocokkan dengan data di sistem. Kalau ada selisih, dihitung ulang dulu, terus dicek barang masuk, retur, atau barang rusak yang belum dicatat. Hasil akhirnya dilaporkan ke kepala toko.",
+     "contoh": "Barang dihitung per rak, lalu dicocokkan dengan data di sistem. Kalau ada selisih, dihitung ulang dan dicek barang masuk, retur, atau barang rusak. Hasilnya dilaporkan ke kepala toko.",
      "hindari": "Menjawab umum seperti \"ya, hitung barang\" tanpa langkah.",
      "lanjutan": [
       {
@@ -201,7 +179,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kamu tulis bisa menangani komplain dengan cepat. Contohnya?",
      "maksud": "HR ingin bukti dari kalimat di CV.",
      "cara": "Ceritakan kejadiannya, apa yang Anda lakukan, dan hasilnya. Siapkan cerita yang berbeda dari jawaban komplain lain, karena soal komplain bisa ditanya dua kali.",
-     "contoh": "Pernah ada pelanggan balik ke toko karena barangnya ternyata rusak di dalam kemasan. Dia sudah kesal duluan. Saya minta maaf, cek struk dan barangnya, lalu saya tukar sesuai aturan toko. Prosesnya cuma beberapa menit, dan sebelum pulang dia malah sempat beli barang lain.",
+     "contoh": "Pernah ada pelanggan kembali karena barangnya rusak di dalam kemasan. Saya minta maaf, cek struk dan barangnya, lalu tukar sesuai aturan toko. Selesai dalam beberapa menit.",
      "hindari": "Bilang cepat, tapi ceritanya bertele-tele atau tidak selesai.",
      "lanjutan": [
       {
@@ -214,7 +192,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Menata display sesuai standar itu maksudnya bagaimana?",
      "maksud": "HR ingin tahu pemahaman Anda soal kerapian dan aturan toko.",
      "cara": "Sebut hal-hal konkret yang Anda lakukan.",
-     "contoh": "Barang ditata sesuai denah yang ditentukan, label harga harus pas di bawah barangnya, barang yang masa berlakunya lebih pendek ditaruh di depan, dan rak tidak boleh kelihatan kosong. Tiap pagi sebelum buka saya cek lagi, terutama rak yang paling laku.",
+     "contoh": "Barang ditata sesuai denah, label harga pas di bawah barangnya, dan rak tidak boleh kosong. Barang yang masa berlakunya lebih pendek ditaruh di depan.",
      "hindari": "\"Pokoknya dirapikan\" tanpa contoh.",
      "lanjutan": [
       {
@@ -227,7 +205,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Di CV ada \"bekerja sesuai SOP\". Contoh SOP yang kamu jalankan?",
      "maksud": "HR ingin tahu apakah Anda paham arti SOP, bukan sekadar menulisnya.",
      "cara": "Sebut satu SOP yang rutin Anda jalankan, langkahnya, dan kenapa itu penting.",
-     "contoh": "Misalnya serah terima shift. Sebelum pulang, saya hitung uang kas bareng rekan shift berikutnya, tulis di buku serah terima, lalu tanda tangan berdua. Kelihatannya sepele, tapi kalau dilewati dan nanti ada selisih, susah dicari siapa yang pegang.",
+     "contoh": "Contohnya serah terima shift. Uang kas dihitung bersama rekan shift berikutnya, dicatat di buku serah terima, lalu tanda tangan berdua.",
      "hindari": "Menyebut SOP tanpa tahu isinya.",
      "lanjutan": [
       {
@@ -240,7 +218,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Excel-nya sampai mana?",
      "maksud": "HR mengecek seberapa jujur isi bagian keahlian di CV.",
      "cara": "Sebut yang benar-benar bisa, beri contoh pemakaiannya, dan akui yang belum.",
-     "contoh": "Yang sudah biasa saya pakai: bikin tabel, rumus dasar seperti SUM dan rata-rata, filter, dan mencocokkan data stok. Sekarang saya lagi belajar VLOOKUP dan pivot table. Kalau dites langsung, yang dasar saya siap.",
+     "contoh": "Tabel, rumus dasar seperti SUM dan rata-rata, filter, dan mencocokkan data stok. VLOOKUP dan pivot table masih saya pelajari.",
      "hindari": "Mengaku mahir padahal belum. HR kadang langsung mengetes di komputer.",
      "lanjutan": [
       {
@@ -253,7 +231,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "CorelDRAW dipakai untuk apa? Masih bisa?",
      "maksud": "HR ingin tahu apakah keahlian lama Anda masih bisa dipakai.",
      "cara": "Jelaskan dulu dipakai untuk apa, lalu sejauh mana Anda masih bisa.",
-     "contoh": "Dulu dipakai untuk menggambar pola pesanan sebelum bahannya dipotong. Sekarang sudah jarang pakai, tapi dasarnya masih ingat, misalnya bikin bentuk, atur ukuran, dan teks. Kalau dibutuhkan, misalnya untuk bikin label atau info promo sederhana, saya bisa.",
+     "contoh": "Dulu untuk menggambar pola pesanan sebelum akrilik dipotong. Dasarnya masih bisa, seperti membuat bentuk, mengatur ukuran, dan menambah teks.",
      "hindari": "Bilang sudah lupa semua, atau mengaku jago desain.",
      "lanjutan": [
       {
@@ -266,7 +244,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Bahasa Inggris pasif itu sejauh mana?",
      "maksud": "Kata \"pasif\" bisa berarti banyak hal, jadi HR ingin gambaran nyatanya.",
      "cara": "Jelaskan apa yang sudah bisa dan yang belum, dengan contoh situasi.",
-     "contoh": "Kalau baca saya paham, misalnya petunjuk di kemasan atau menu di aplikasi. Kalau ngomong masih kaku. Waktu di toko, kalau ada pelanggan asing saya pakai kalimat sederhana sambil tunjuk barangnya. Sekarang saya biasakan nonton video berbahasa Inggris pakai subtitle Inggris.",
+     "contoh": "Membaca saya paham, berbicara masih kaku. Dengan pelanggan asing saya pakai kalimat sederhana sambil menunjuk barangnya.",
      "hindari": "Mengaku lancar, atau langsung bilang tidak bisa sama sekali.",
      "lanjutan": [
       {
@@ -279,7 +257,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Hobinya belajar pemrograman. Bahasa apa? Sudah bikin apa?",
      "maksud": "HR penasaran, dan ingin tahu apakah hobi di CV itu sungguhan.",
      "cara": "Sebut apa yang sedang dipelajari dan satu hasil kecil, walaupun sederhana.",
-     "contoh": "Sekarang saya lagi belajar HTML dan Python dasar dari YouTube. Yang sudah jadi baru yang sederhana, misalnya halaman web kecil dan kalkulator. Belum untuk kerjaan, tapi melatih saya sabar mencari kesalahan sampai ketemu.",
+     "contoh": "Saya belajar HTML dan Python dasar dari YouTube. Yang sudah saya buat halaman web kecil dan kalkulator sederhana.",
      "hindari": "Menyebut bahasa pemrograman yang belum pernah Anda coba.",
      "lanjutan": [
       {
@@ -297,7 +275,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kelebihan kamu apa?",
      "maksud": "HR ingin tahu apa yang bisa langsung Anda bantu di tempat kerja, dan apakah ada buktinya.",
      "cara": "Pilih satu atau dua kelebihan, lalu langsung beri contoh kejadian di tempat kerja.",
-     "contoh": "Saya teliti soal angka dan barang. Di toko, tiap stock opname biasanya saya yang mencocokkan stok fisik dengan data. Kalau ada selisih, saya telusuri dulu sampai ketemu, entah salah input atau barangnya nyelip di rak lain.",
+     "contoh": "Saya teliti soal angka dan barang. Saat stock opname, saya yang biasa mencocokkan stok fisik dengan data sampai selisihnya ketemu.",
      "hindari": "Menyebut banyak sifat tanpa contoh, misalnya \"saya jujur, disiplin, rajin, dan pekerja keras\".",
      "lanjutan": [
       {
@@ -332,7 +310,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kekurangan kamu apa?",
      "maksud": "HR ingin melihat apakah Anda kenal diri sendiri dan mau memperbaikinya.",
      "cara": "Sebut kekurangan yang nyata tapi tidak fatal untuk pekerjaannya. Lanjutkan dengan apa yang sedang Anda lakukan untuk memperbaikinya.",
-     "contoh": "Saya suka nggak enakan kalau mau menolak permintaan rekan, Pak. Dulu sering bantu kerjaan orang sampai kerjaan sendiri keteteran. Sekarang saya belajar bilang, \"Sebentar ya, saya selesaikan ini dulu, nanti saya bantu.\"",
+     "contoh": "Saya sering tidak enak menolak permintaan rekan, jadi pekerjaan sendiri kadang tertunda. Sekarang saya selesaikan tugas saya dulu, baru membantu.",
      "hindari": "\"Saya terlalu perfeksionis\" atau \"saya tidak punya kekurangan\".",
      "lanjutan": [
       {
@@ -345,7 +323,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Sekarang kesibukannya apa?",
      "maksud": "HR ingin tahu apakah Anda bisa langsung bekerja, dan apa yang Anda lakukan selama mencari kerja.",
      "cara": "Jawab apa adanya. Sebut kegiatan yang bermanfaat, walaupun kecil.",
-     "contoh": "Kontrak kerja saya yang terakhir sudah selesai, Pak. Sekarang saya fokus cari kerja. Sambil nunggu, saya belajar Excel lebih dalam, misalnya rumus untuk rekap data, dan belajar coding dasar dari YouTube.",
+     "contoh": "Kontrak terakhir saya sudah selesai. Sekarang saya fokus mencari kerja sambil belajar Excel dan pemrograman dasar.",
      "hindari": "\"Tidak ada, di rumah saja\", atau mengarang kesibukan yang tidak Anda lakukan.",
      "lanjutan": [
       {
@@ -358,7 +336,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Menurut rekan kerja, kamu orangnya seperti apa?",
      "maksud": "HR ingin melihat Anda dari sudut pandang orang lain, dan apakah cocok dengan pengakuan Anda.",
      "cara": "Sebut satu atau dua sifat yang memang sering dikatakan orang, lalu ceritakan kejadian yang membuat mereka bilang begitu.",
-     "contoh": "Rekan shift biasanya bilang saya orangnya tenang dan teliti. Kalau habis stock opname, mereka suka minta saya yang cek ulang. Kadang dibilang terlalu lama ngeceknya juga sih, tapi jarang ada yang salah.",
+     "contoh": "Tenang dan teliti. Setelah stock opname, rekan-rekan biasanya minta saya yang cek ulang.",
      "hindari": "Menyebut pujian yang tidak bisa Anda ceritakan contohnya.",
      "lanjutan": [
       {
@@ -371,7 +349,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Hobinya apa?",
      "maksud": "HR ingin kenal Anda di luar pekerjaan. Kadang hobi juga menunjukkan sifat tertentu.",
      "cara": "Sebut hobi yang benar-benar Anda lakukan, dan siapkan cerita sedikit karena HR bisa bertanya lebih jauh.",
-     "contoh": "Saya suka baca, biasanya buku pengembangan diri. Terakhir saya baca soal mengatur keuangan. Selain itu saya lagi belajar coding dasar, tapi itu masih untuk diri sendiri.",
+     "contoh": "Membaca, biasanya buku pengembangan diri, dan belajar bahasa pemrograman.",
      "hindari": "Menyebut hobi yang tidak benar-benar Anda lakukan.",
      "lanjutan": [
       {
@@ -384,7 +362,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Bagaimana cara kamu belajar hal baru?",
      "maksud": "HR ingin tahu seberapa cepat Anda bisa menyesuaikan diri di tempat baru.",
      "cara": "Ceritakan satu hal yang pernah Anda pelajari di tempat kerja, beserta langkah-langkahnya.",
-     "contoh": "Waktu awal di produksi, saya belum bisa CorelDRAW, padahal harus menggambar pola pesanan. Saya minta diajari senior, terus tiap pulang saya latihan sendiri dari YouTube. Sekitar sebulan kemudian saya sudah bisa menggambar pola pesanan sendiri.",
+     "contoh": "Langsung praktik. CorelDRAW saya pelajari dari senior dan YouTube, sebulan kemudian sudah bisa menggambar pola pesanan sendiri.",
      "hindari": "\"Saya cepat belajar\" tanpa cerita apa pun.",
      "lanjutan": [
       {
@@ -402,7 +380,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kenapa tertarik melamar di sini?",
      "maksud": "HR ingin tahu apakah Anda memang berminat atau asal kirim lamaran.",
      "cara": "Cari tahu dulu perusahaannya sebelum datang. Sebut satu hal yang benar-benar membuat Anda tertarik, lalu kaitkan dengan yang Anda cari.",
-     "contoh": "Saya tahu dari info lowongan, Bu. Sebelum melamar saya cari tahu dulu. Perusahaannya sudah cukup lama berdiri, dan dari cerita karyawannya ada pelatihan dan kesempatan naik jabatan. Setelah dua kali kerja kontrak, saya ingin tempat yang bisa saya jalani lebih lama.",
+     "contoh": "Perusahaannya sudah lama berdiri dan ada jenjang karier. Setelah dua kali kerja kontrak, saya ingin tempat yang bisa saya jalani lebih lama.",
      "hindari": "Memuji berlebihan, atau menyebut hal yang belum Anda pastikan kebenarannya.",
      "lanjutan": [
       {
@@ -415,7 +393,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Apa yang kamu ketahui tentang perusahaan kami?",
      "maksud": "HR ingin tahu apakah Anda menyiapkan diri sebelum datang, atau asal melamar.",
      "cara": "Sebelum interview, cari tahu dari situs resmi dan media sosial perusahaan: bidang usahanya, produk atau layanan utamanya, seberapa besar perusahaannya (misalnya jumlah cabang atau wilayahnya), dan nilai yang mereka pegang. Sebut dua atau tiga hal saja, lalu kaitkan dengan posisi yang Anda lamar.",
-     "contoh": "Setahu saya, perusahaan ini bergerak di bidang [bidang usaha] dan sudah punya cabang di banyak kota. Produk yang paling sering saya lihat itu [produk atau layanan]. Saya juga baca di situsnya kalau perusahaan ini menekankan pelayanan ke pelanggan. Itu cocok dengan pengalaman saya tiga tahun di toko, yang tiap hari memang berurusan dengan pelanggan.",
+     "contoh": "Perusahaan ini bergerak di bidang [bidang usaha] dan punya cabang di banyak kota. Produk utamanya [produk atau layanan]. Perusahaan ini menekankan pelayanan ke pelanggan, sesuai dengan pengalaman saya di toko.",
      "hindari": "Bilang tidak tahu sama sekali, menyebut angka yang tidak Anda yakini, atau mengucapkan hafalan dari situs kata per kata.",
      "lanjutan": [
       {
@@ -428,7 +406,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kenapa melamar di posisi ini?",
      "maksud": "HR ingin tahu apakah Anda paham pekerjaannya dan cocok dengan bekal Anda.",
      "cara": "Sebut tugas yang Anda baca di lowongan, lalu pengalaman Anda yang nyambung dengan tugas itu.",
-     "contoh": "Dari lowongannya, kerjanya banyak berhubungan dengan pelanggan dan stok barang. Dua-duanya sudah tiga tahun saya kerjakan di toko. Jadi saya tidak mulai dari nol.",
+     "contoh": "Pekerjaannya melayani pelanggan dan mengurus stok. Dua-duanya sudah tiga tahun saya kerjakan.",
      "hindari": "\"Apa saja saya mau, Pak, yang penting kerja.\"",
      "lanjutan": [
       {
@@ -463,7 +441,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Apa yang kamu tahu tentang pekerjaan ini?",
      "maksud": "HR ingin memastikan Anda tidak kaget setelah masuk.",
      "cara": "Ceritakan tugas utamanya dengan bahasa sendiri, termasuk bagian yang berat. Kalau ada yang belum tahu, tanyakan.",
-     "contoh": "Setahu saya banyak berdiri dan gerak, harus teliti soal barang, dan sering ketemu orang. Kalau lagi ramai pasti capek juga, tapi itu sudah biasa buat saya. Yang belum saya tahu, biasanya satu shift berapa orang ya, Bu?",
+     "contoh": "Banyak berdiri, melayani pelanggan, dan harus teliti soal barang dan uang. Itu sudah biasa saya jalani di toko.",
      "hindari": "Mengarang tugas yang tidak Anda ketahui. Lebih baik bilang belum tahu.",
      "lanjutan": [
       {
@@ -494,7 +472,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kenapa kami harus menerima kamu?",
      "maksud": "HR memberi Anda kesempatan untuk meyakinkan mereka.",
      "cara": "Sebut satu atau dua hal yang bisa langsung dipakai di posisi itu. Tidak perlu membandingkan diri dengan pelamar lain.",
-     "contoh": "Saya sudah lima tahun kerja, jadi sudah terbiasa disiplin waktu, kerja sesuai SOP, dan kerja shift. Untuk posisi ini, pengalaman saya pegang pelanggan dan stok bisa langsung kepakai, jadi waktu belajar saya tidak lama.",
+     "contoh": "Saya sudah lima tahun kerja, terbiasa dengan SOP dan shift. Pengalaman saya di pelayanan dan stok bisa langsung dipakai.",
      "hindari": "\"Karena saya yang terbaik\", atau memohon supaya dikasihani.",
      "lanjutan": [
       {
@@ -525,7 +503,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Lima tahun lagi kamu ingin jadi apa?",
      "maksud": "HR ingin tahu apakah Anda punya arah, dan kira-kira akan betah.",
      "cara": "Tidak perlu muluk. Ceritakan langkah yang masuk akal dari posisi yang Anda lamar.",
-     "contoh": "Yang dekat dulu, saya ingin benar-benar menguasai kerjaan ini dan jadi orang yang bisa diandalkan di tim. Kalau dipercaya, saya ingin naik ke posisi yang pegang tanggung jawab lebih, misalnya kepala shift.",
+     "contoh": "Menguasai pekerjaan ini dulu, lalu naik ke posisi dengan tanggung jawab lebih, misalnya kepala shift.",
      "hindari": "\"Belum kepikiran\", atau rencana yang menunjukkan Anda akan segera pergi.",
      "lanjutan": [
       {
@@ -565,7 +543,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Ceritakan pekerjaan terakhir kamu.",
      "maksud": "HR ingin tahu apa yang benar-benar Anda kerjakan sehari-hari.",
      "cara": "Sebut posisinya, berapa lama, dua atau tiga tugas utama, dan satu hal yang paling Anda pelajari.",
-     "contoh": "Terakhir saya tiga tahun jadi Store Crew di PT Miniso Lifestyle Trading, dari Desember 2023 sampai Desember 2026. Tiap hari melayani pelanggan dan menyelesaikan komplain, menata display sesuai standar toko supaya barang gampang dicari, dan ikut stock opname berkala. Toko juga punya target penjualan, jadi saya biasa aktif menawarkan produk. Yang paling saya pelajari di situ, kerja sesuai SOP itu bikin semuanya lebih rapi.",
+     "contoh": "Store Crew di PT Miniso Lifestyle Trading, Desember 2023 sampai Desember 2026. Tugas saya melayani pelanggan, menangani komplain, menata display, stock opname, dan mendukung target penjualan.",
      "hindari": "Hanya menyebut jabatan tanpa cerita, atau melebih-lebihkan tanggung jawab.",
      "lanjutan": [
       {
@@ -578,7 +556,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kok dari produksi pindah ke toko, sekarang melamar ke sini?",
      "maksud": "HR ingin tahu apakah pindah bidang itu pilihan yang masuk akal atau asal pindah.",
      "cara": "Jelaskan apa yang Anda dapat dari tiap pekerjaan, lalu tunjukkan bahwa semuanya tetap terpakai di posisi yang sekarang.",
-     "contoh": "Di CV Acrylic Palate saya bagian cutting akrilik. Di situ saya belajar teliti, karena salah potong sedikit saja bahannya terbuang. Setelah kontraknya habis, saya pindah ke toko karena ingin belajar menghadapi orang langsung. Ternyata dua-duanya kepakai: telitinya buat urusan stok, komunikasinya buat pelanggan. Sekarang saya cari tempat yang bisa memakai dua-duanya.",
+     "contoh": "Di produksi saya belajar teliti. Setelah kontraknya habis, saya pindah ke toko untuk belajar menghadapi pelanggan. Sekarang saya bisa memakai keduanya.",
      "hindari": "\"Ya, dapatnya di situ\" tanpa penjelasan apa pun.",
      "lanjutan": [
       {
@@ -591,7 +569,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Lulusan TKJ, kok kerjanya di produksi dan toko?",
      "maksud": "HR ingin tahu apakah Anda serius dengan bidang yang sekarang, dan apa yang terjadi dengan ilmu sekolah Anda.",
      "cara": "Jujur soal alasannya, lalu tunjukkan bahwa ilmu sekolah tetap terpakai.",
-     "contoh": "Setelah lulus saya perlu kerja cepat, dan yang ada waktu itu di produksi. Tapi ilmu TKJ tetap kepakai. Saya yang paling cepat belajar CorelDRAW buat gambar pola, dan di toko saya sering dimintai tolong kalau komputer kasir atau printer struk bermasalah.",
+     "contoh": "Setelah lulus saya perlu kerja cepat, dan yang ada waktu itu di produksi. Ilmu TKJ tetap terpakai, misalnya untuk CorelDRAW dan membantu kalau komputer kasir atau printer struk bermasalah.",
      "hindari": "\"Soalnya cari kerja sesuai jurusan susah\" sebagai satu-satunya alasan.",
      "lanjutan": [
       {
@@ -604,7 +582,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kenapa keluar dari tempat kerja sebelumnya?",
      "maksud": "HR ingin tahu apakah ada masalah, dan bagaimana Anda membicarakan tempat kerja lama.",
      "cara": "Jawab jujur dan singkat. Kalau karena kontrak habis, katakan saja, lalu arahkan ke apa yang Anda cari sekarang.",
-     "contoh": "Dua-duanya karena kontraknya selesai, Pak. Di tempat pertama dua tahun, yang kedua tiga tahun. Saya keluar baik-baik dan serah terima juga beres. Sekarang saya cari tempat yang bisa lebih lama, kalau bisa yang ada kesempatan jadi karyawan tetap.",
+     "contoh": "Dua-duanya karena kontrak selesai. Di tempat pertama dua tahun, di tempat kedua tiga tahun.",
      "hindari": "Menjelekkan atasan atau perusahaan lama, walaupun ceritanya benar.",
      "lanjutan": [
       {
@@ -617,7 +595,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Boleh kami hubungi atasan kamu di tempat sebelumnya?",
      "maksud": "HR ingin mengecek cerita Anda ke orang yang pernah bekerja dengan Anda.",
      "cara": "Kalau hubungan Anda baik, bilang boleh. Siapkan nama dan nomor atasan lama, dan kabari beliau lebih dulu.",
-     "contoh": "Boleh, Bu. Saya masih ada kontak kepala toko saya yang terakhir. Nanti saya kirimkan nomornya, dan saya kabari beliau juga supaya tidak kaget kalau dihubungi.",
+     "contoh": "Boleh. Nanti saya kirimkan nomor kepala toko saya yang terakhir.",
      "hindari": "Ragu-ragu atau menolak tanpa alasan. HR bisa curiga ada yang ditutupi.",
      "lanjutan": [
       {
@@ -630,7 +608,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Apa pencapaian yang paling kamu banggakan?",
      "maksud": "HR ingin tahu apa yang Anda anggap penting dan seberapa besar usaha Anda.",
      "cara": "Tidak harus hal besar. Ceritakan awalnya bagaimana, apa yang Anda lakukan, dan hasilnya.",
-     "contoh": "Waktu saya mulai dipercaya ikut pegang stock opname, selisih stok toko sering bikin pusing. Saya usul hitungnya per rak dan langsung dicatat, jangan ditunda. Beberapa bulan kemudian selisihnya jauh lebih kecil, dan kepala toko jadi sering minta saya yang ngecek ulang.",
+     "contoh": "Saya mengusulkan stock opname dihitung per rak dan langsung dicatat. Setelah itu selisih stok toko jadi jauh lebih kecil.",
      "hindari": "\"Tidak ada\", atau mengaku hasil kerja tim sebagai hasil sendiri.",
      "lanjutan": [
       {
@@ -643,7 +621,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Apa yang paling kamu pelajari dari lima tahun bekerja?",
      "maksud": "HR ingin tahu apakah Anda berkembang dari pengalaman, bukan sekadar menjalani.",
      "cara": "Pilih satu pelajaran yang paling terasa, lalu ceritakan kejadian yang membuat Anda belajar itu.",
-     "contoh": "Yang paling saya pelajari, kerja itu soal dipercaya. Di produksi, kalau ukuran saya salah, tim berikutnya yang repot. Di toko, kalau stok salah, pelanggan yang kecewa. Jadi sekarang saya selalu cek ulang pekerjaan sendiri sebelum diteruskan ke orang lain.",
+     "contoh": "Pekerjaan saya berpengaruh ke orang lain. Salah ukur di produksi merepotkan tim berikutnya, salah stok di toko mengecewakan pelanggan. Jadi saya selalu cek ulang pekerjaan sendiri.",
      "hindari": "Jawaban umum seperti \"banyak sekali\" tanpa contoh.",
      "lanjutan": [
       {
@@ -661,7 +639,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Pernah menghadapi pelanggan yang komplain? Ceritakan.",
      "maksud": "HR ingin tahu apakah Anda bisa tetap tenang dan menyelesaikan masalah.",
      "cara": "Pakai urutan cerita: kejadiannya apa, apa yang Anda lakukan, dan hasilnya. Kalau di luar wewenang Anda, panggil atasan.",
-     "contoh": "Pernah. Ada pelanggan marah karena harga di rak beda dengan di kasir. Saya minta maaf dulu, lalu cek labelnya bareng dia. Ternyata labelnya belum diganti. Saya selesaikan sesuai aturan toko, lalu labelnya langsung saya betulkan supaya tidak terulang.",
+     "contoh": "Pernah, harga di rak beda dengan di kasir. Saya minta maaf, cek labelnya bersama pelanggan, lalu selesaikan sesuai aturan toko. Labelnya langsung saya betulkan.",
      "hindari": "\"Saya diamkan saja\", atau \"tergantung siapa yang salah\".",
      "lanjutan": [
       {
@@ -674,7 +652,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Pernah berbuat salah waktu kerja?",
      "maksud": "HR ingin tahu apakah Anda berani mengaku dan mau belajar.",
      "cara": "Pilih kesalahan yang nyata tapi tidak fatal. Ceritakan cara Anda memperbaikinya dan apa yang berubah sesudahnya.",
-     "contoh": "Pernah. Waktu stock opname saya salah input jumlah satu barang, jadi datanya selisih. Besoknya waktu dicek ulang ketahuan. Saya langsung lapor ke kepala toko dan betulkan datanya. Sejak itu, untuk barang kecil yang jumlahnya banyak, saya hitung dua kali.",
+     "contoh": "Pernah salah input jumlah barang saat stock opname. Saya langsung lapor ke kepala toko dan membetulkan datanya. Sejak itu barang kecil saya hitung dua kali.",
      "hindari": "\"Tidak pernah salah\", atau menyalahkan orang lain.",
      "lanjutan": [
       {
@@ -687,7 +665,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Pernah tidak cocok dengan rekan kerja?",
      "maksud": "HR ingin tahu apakah Anda bisa menjaga suasana kerja.",
      "cara": "Tunjukkan bahwa Anda mau bicara langsung dan baik-baik, dan kerjaan tetap jalan.",
-     "contoh": "Pernah, ada rekan shift yang sering meninggalkan kerjaan buat shift berikutnya. Saya ajak ngobrol waktu toko sepi. Ternyata dia kewalahan karena barang datang pas jam ramai. Akhirnya kami sepakat bikin catatan serah terima shift, dan sejak itu lebih rapi.",
+     "contoh": "Pernah, ada rekan shift yang sering meninggalkan pekerjaan untuk shift berikutnya. Saya ajak bicara, lalu kami sepakat membuat catatan serah terima.",
      "hindari": "\"Saya tidak pernah punya masalah dengan siapa pun.\"",
      "lanjutan": [
       {
@@ -700,7 +678,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kalau lihat rekan kerja mengambil barang atau uang, apa yang kamu lakukan?",
      "maksud": "HR sedang menguji kejujuran Anda, terutama saat posisinya tidak enak.",
      "cara": "Tegas bahwa itu perlu dilaporkan ke atasan, tapi sampaikan yang Anda lihat saja. Jangan menuduh dan jangan menyebarkannya.",
-     "contoh": "Berat sih, apalagi kalau teman dekat. Tapi tetap saya sampaikan ke atasan, sebatas yang saya lihat. Saya tidak akan cerita ke rekan lain, takutnya malah jadi gosip padahal belum tentu benar.",
+     "contoh": "Saya laporkan ke atasan sesuai yang saya lihat, dan tidak saya ceritakan ke rekan lain.",
      "hindari": "\"Bukan urusan saya\", atau \"saya tegur saja, tidak usah lapor\".",
      "lanjutan": [
       {
@@ -713,7 +691,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kalau kerjaan lagi banyak dan datang bersamaan, bagaimana?",
      "maksud": "HR ingin tahu cara Anda mengatur prioritas dan apakah Anda gampang panik.",
      "cara": "Jelaskan mana yang didahulukan dan alasannya. Bilang juga bahwa Anda mau minta bantuan kalau perlu.",
-     "contoh": "Di toko itu sering, misalnya lagi ramai terus barang datang. Saya dahulukan pelanggan yang antre. Barangnya saya cek jumlahnya dulu dan simpan di gudang, baru dirapikan ke rak setelah sepi. Kalau tetap tidak terpegang, saya bilang ke kepala toko dari awal, jangan sampai sudah telat baru ngomong.",
+     "contoh": "Pelanggan yang antre saya dahulukan. Barang datang saya cek dan simpan dulu, dirapikan ke rak setelah sepi. Kalau tidak terpegang, saya minta bantuan kepala toko.",
      "hindari": "\"Saya kerjakan semuanya sekaligus.\"",
      "lanjutan": [
       {
@@ -726,7 +704,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Pernah ditegur atasan di depan orang lain?",
      "maksud": "HR ingin tahu cara Anda menerima kritik.",
      "cara": "Dahulukan perbaikannya. Kalau ada yang perlu dijelaskan, sampaikan belakangan secara pribadi.",
-     "contoh": "Pernah, waktu display belum rapi padahal toko sudah mau buka. Malu juga karena di depan rekan-rekan. Tapi saya langsung rapikan dulu. Setelahnya saya jelaskan ke kepala toko kalau barangnya baru datang pagi itu, dan sejak itu saya datang lebih awal kalau ada jadwal barang datang.",
+     "contoh": "Pernah, karena display belum rapi saat toko mau buka. Saya rapikan dulu, lalu menjelaskan ke kepala toko bahwa barangnya baru datang pagi itu.",
      "hindari": "Menjawab dengan emosi, atau bilang akan langsung keluar.",
      "lanjutan": [
       {
@@ -739,7 +717,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Bagaimana kalau dapat tugas yang belum pernah kamu kerjakan?",
      "maksud": "HR ingin melihat sikap Anda saat tidak tahu sesuatu.",
      "cara": "Tunjukkan Anda mau mencoba dulu, tahu kapan harus bertanya, dan tidak diam saja sampai tenggat lewat.",
-     "contoh": "Saya pahami dulu apa yang diminta, lalu cari contoh atau catatan yang sudah ada. Kalau masih bingung, saya tanya, biar tidak buang waktu. Lebih baik tanya di awal daripada salah di akhir.",
+     "contoh": "Saya pahami dulu yang diminta dan cari contoh yang ada. Kalau masih bingung, saya tanya di awal supaya tidak salah.",
      "hindari": "\"Saya tolak saja karena bukan keahlian saya.\"",
      "lanjutan": [
       {
@@ -752,7 +730,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kalau disuruh mengerjakan tugas di luar jobdesc?",
      "maksud": "HR ingin tahu apakah Anda kaku atau mau membantu.",
      "cara": "Tunjukkan Anda mau membantu, sambil tetap memastikan tugas utama tidak terbengkalai.",
-     "contoh": "Di toko dulu juga begitu. Kadang saya bantu cek printer atau komputer kasir, padahal itu bukan tugas crew. Kalau sesekali dan memang dibutuhkan, saya bantu. Tapi kalau sampai tugas utama keteteran, saya bilang ke atasan supaya prioritasnya diatur.",
+     "contoh": "Kalau dibutuhkan, saya bantu. Kalau sampai tugas utama tertunda, saya sampaikan ke atasan.",
      "hindari": "\"Itu bukan tugas saya.\"",
      "lanjutan": [
       {
@@ -765,7 +743,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kalau kamu tidak setuju dengan atasan?",
      "maksud": "HR ingin tahu apakah Anda bisa menyampaikan pendapat tanpa melawan.",
      "cara": "Sampaikan pendapat secara pribadi dengan alasan yang jelas. Kalau keputusannya tetap berbeda, ikuti keputusan itu.",
-     "contoh": "Saya sampaikan dulu pendapat saya, tapi tidak di depan orang banyak. Saya jelaskan alasannya, dan kalau ada datanya saya tunjukkan. Kalau setelah itu atasan tetap pada keputusannya, ya saya jalankan, karena mungkin beliau melihat hal yang saya belum tahu.",
+     "contoh": "Saya sampaikan pendapat secara pribadi dengan alasannya. Kalau keputusannya tetap, saya jalankan.",
      "hindari": "\"Saya ikut saja apa kata atasan\", atau \"saya tetap pakai cara saya\".",
      "lanjutan": [
       {
@@ -778,7 +756,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Bagaimana kamu menghadapi tekanan atau target?",
      "maksud": "HR ingin tahu apakah Anda tetap bisa bekerja saat suasananya tidak enak.",
      "cara": "Ceritakan satu pengalaman saat Anda tertekan dan apa yang konkret Anda lakukan.",
-     "contoh": "Di toko ada target penjualan bulanan. Kalau akhir bulan masih jauh, suasananya lumayan tegang. Yang saya lakukan, saya lebih aktif menyapa pelanggan yang kelihatan bingung dan menawarkan produk yang lagi promo. Tidak selalu tercapai, tapi saya fokus ke yang bisa saya kerjakan, bukan ke paniknya.",
+     "contoh": "Di toko ada target bulanan. Saya lebih aktif menawarkan produk promo ke pelanggan dan fokus pada yang bisa saya kerjakan.",
      "hindari": "\"Saya tidak pernah stres.\"",
      "lanjutan": [
       {
@@ -791,7 +769,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Lebih suka kerja sendiri atau dalam tim?",
      "maksud": "HR ingin tahu apakah cara kerja Anda cocok dengan pekerjaannya.",
      "cara": "Tunjukkan Anda bisa dua-duanya, lalu beri contoh dari pengalaman kerja.",
-     "contoh": "Dua-duanya pernah saya jalani. Di produksi saya lebih banyak sendiri di bagian cutting, tapi potongan akrilik saya langsung diteruskan ke tim bending untuk ditekuk, jadi ukurannya harus pas supaya mereka tidak repot. Di toko kerjanya tim, satu shift beberapa orang, dan kalau satu orang lambat semuanya ikut repot. Jadi saya terbiasa dua-duanya.",
+     "contoh": "Dua-duanya bisa. Di produksi saya kerja sendiri di bagian cutting, hasilnya diteruskan ke tim bending. Di toko kerjanya tim per shift.",
      "hindari": "\"Saya lebih suka sendiri karena orang lain sering lambat.\"",
      "lanjutan": [
       {
@@ -809,7 +787,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kamu pernah ikut seleksi di sini sebelumnya, kan? Kenapa melamar lagi?",
      "maksud": "HR punya catatan pelamar lama. Mereka ingin tahu apakah Anda sungguh ingin bekerja di sana, dan apa yang berubah sejak seleksi sebelumnya.",
      "cara": "Akui saja bahwa Anda pernah ikut dan belum lolos. Sebut alasan Anda tetap ingin di sana, lalu apa yang sudah Anda perbaiki sejak itu.",
-     "contoh": "Iya, Pak, bulan lalu saya sempat ikut dan belum lolos. Saya melamar lagi karena memang ingin kerja di sini, dan lokasinya juga dekat rumah. Dari seleksi kemarin saya belajar banyak, terutama cara menjawab interview dan latihan soal hitungan. Jadi kali ini saya datang lebih siap.",
+     "contoh": "Iya, bulan lalu saya ikut dan belum lolos. Saya melamar lagi karena memang ingin kerja di sini, dan sekarang saya lebih siap.",
      "hindari": "Pura-pura belum pernah ikut, atau menyalahkan HR dan proses seleksi sebelumnya.",
      "lanjutan": [
       {
@@ -822,7 +800,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Apa kegagalan terbesar kamu?",
      "maksud": "HR ingin tahu cara Anda bangkit, bukan mencari-cari kesalahan Anda.",
      "cara": "Ceritakan kegagalan yang nyata, apa penyebabnya termasuk dari diri Anda, dan apa yang Anda lakukan sesudahnya.",
-     "contoh": "Waktu awal di produksi, saya pernah salah potong satu lembar akrilik pesanan karena ukurannya tidak saya cek ulang. Bahannya terbuang dan pesanannya mundur sehari. Saya ditegur, dan itu wajar. Sejak itu saya selalu ukur dua kali sebelum potong, dan sampai kontrak selesai tidak kejadian lagi.",
+     "contoh": "Di produksi saya pernah salah potong akrilik karena tidak cek ukuran ulang. Bahannya terbuang dan pesanan mundur sehari. Sejak itu saya selalu ukur dua kali sebelum memotong.",
      "hindari": "Bilang belum pernah gagal, atau menceritakan kegagalan yang sepenuhnya salah orang lain.",
      "lanjutan": [
       {
@@ -835,7 +813,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kamu kerja cuma cari gaji?",
      "maksud": "HR ingin tahu apakah Anda akan langsung pindah begitu ada tawaran yang lebih besar.",
      "cara": "Akui bahwa gaji itu penting, karena memang benar, lalu sebut hal lain yang juga Anda cari.",
-     "contoh": "Gaji jelas penting, Bu, saya juga punya tanggungan. Tapi kalau cuma gaji, saya bisa ambil kerjaan apa saja. Saya melamar ke sini karena ingin kerja yang lebih lama dan ada kesempatan naik kalau kerjanya bagus.",
+     "contoh": "Gaji penting, tapi saya juga mencari pekerjaan yang bisa saya jalani lama dan ada kesempatan naik.",
      "hindari": "\"Sama sekali tidak, saya bekerja untuk mengabdi.\" Jawaban ini terdengar tidak jujur.",
      "lanjutan": [
       {
@@ -848,7 +826,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Melamar di tempat lain juga?",
      "maksud": "HR ingin tahu seberapa serius Anda dan seberapa cepat mereka perlu memutuskan.",
      "cara": "Jujur saja, karena melamar ke beberapa tempat itu wajar. Nama perusahaannya tidak perlu disebut.",
-     "contoh": "Iya, Bu, ada beberapa tempat lain yang bidangnya mirip. Tapi jujur, di sini salah satu yang paling saya harapkan karena pekerjaannya paling cocok dengan pengalaman saya.",
+     "contoh": "Iya, ada beberapa. Tapi tempat ini yang paling sesuai dengan pengalaman saya.",
      "hindari": "Mengaku hanya melamar di sini padahal tidak, atau memakai tawaran lain untuk menekan HR.",
      "lanjutan": [
       {
@@ -861,7 +839,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Dua kali kerja kontrak terus. Kamu bakal betah di sini?",
      "maksud": "Riwayat kerja kontrak bisa membuat HR khawatir Anda tidak bertahan lama.",
      "cara": "Tegaskan bahwa Anda keluar karena kontrak selesai, bukan berhenti di tengah jalan. Sebut lamanya, lalu apa yang membuat Anda betah.",
-     "contoh": "Kalau dilihat, dua-duanya selesai karena kontrak, bukan karena saya keluar di tengah jalan, Pak. Yang pertama dua tahun, yang kedua tiga tahun. Jadi kalau kerjaannya jelas dan saya merasa berkembang, saya termasuk orang yang betah.",
+     "contoh": "Dua-duanya selesai karena kontrak, bukan karena saya keluar. Dua tahun dan tiga tahun. Kalau pekerjaannya jelas, saya betah.",
      "hindari": "\"Pasti selamanya, Pak\", atau \"sambil cari yang lain\".",
      "lanjutan": [
       {
@@ -874,7 +852,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Apa alasan kami untuk tidak memilih kamu?",
      "maksud": "HR menguji kejujuran dan rasa percaya diri Anda.",
      "cara": "Akui satu kekurangan yang nyata, lalu tunjukkan cara Anda menutupinya.",
-     "contoh": "Mungkin karena pendidikan saya baru SMK dan bahasa Inggris saya masih pasif. Itu memang benar. Tapi saya sudah lima tahun kerja, terbiasa dengan SOP dan target, dan saya tidak gengsi belajar dari awal.",
+     "contoh": "Mungkin karena pendidikan saya SMK dan bahasa Inggris saya pasif. Tapi saya punya pengalaman lima tahun dan terbiasa dengan SOP.",
      "hindari": "Bilang tidak ada alasan, atau malah menyebut banyak kekurangan sampai terdengar putus asa.",
      "lanjutan": [
       {
@@ -892,7 +870,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Ekspektasi gajinya berapa?",
      "maksud": "HR ingin tahu apakah harapan Anda masuk anggaran mereka.",
      "cara": "Cari tahu dulu upah minimum di kota tempat kerja tahun ini dan kisaran gaji posisi serupa di situs lowongan. Karena sudah berpengalaman, Anda boleh menyebut kisaran sedikit di atas upah minimum, asal bisa menjelaskan alasannya. Sebut kisaran, bukan satu angka mati.",
-     "contoh": "Saya sempat cari tahu, untuk posisi seperti ini rata-rata sekitar upah minimum. Karena saya sudah lima tahun kerja, saya berharap di kisaran itu atau sedikit di atasnya. Tapi kalau di sini sudah ada standarnya, boleh saya tahu gambarannya, Pak?",
+     "contoh": "Sekitar upah minimum atau sedikit di atasnya, karena saya sudah berpengalaman lima tahun. Kalau sudah ada standarnya, boleh saya tahu kisarannya?",
      "hindari": "\"Terserah\", atau menyebut angka tinggi tanpa bisa menjelaskan alasannya.",
      "lanjutan": [
       {
@@ -905,7 +883,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kalau gaji dari kami di bawah harapan kamu, tetap mau?",
      "maksud": "HR mengecek seberapa fleksibel Anda dan seberapa yakin Anda dengan angka yang tadi disebut.",
      "cara": "Jangan langsung bilang mau atau tidak. Tanyakan dulu gambaran keseluruhannya, seperti tunjangan dan status kerja, lalu putuskan dengan tenang.",
-     "contoh": "Boleh saya tahu dulu kira-kira berapa dan ada tunjangan apa saja, Pak? Kalau selisihnya tidak jauh dan ada kesempatan naik setelah masa percobaan, saya masih sangat mempertimbangkan.",
+     "contoh": "Boleh saya tahu dulu kisaran dan tunjangannya? Kalau selisihnya tidak jauh dan ada kesempatan naik, saya pertimbangkan.",
      "hindari": "Langsung bilang \"berapa saja tidak apa-apa\" karena takut tidak diterima.",
      "lanjutan": [
       {
@@ -918,7 +896,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Bersedia kerja shift, akhir pekan, atau tanggal merah?",
      "maksud": "HR perlu kepastian, karena jadwal kerja bergantung pada jawaban Anda.",
      "cara": "Jawab sesuai kemampuan Anda yang sebenarnya. Kalau ada batasan, sampaikan sekarang.",
-     "contoh": "Bersedia, Bu. Tiga tahun di toko saya sudah biasa shift pagi dan siang, termasuk akhir pekan dan hari libur. Pulang malam juga tidak masalah, saya ada motor sendiri.",
+     "contoh": "Bersedia. Tiga tahun di toko saya sudah biasa shift, termasuk akhir pekan dan hari libur.",
      "hindari": "Bilang siap semuanya padahal ada halangan. Nanti Anda sendiri yang kesulitan.",
      "lanjutan": [
       {
@@ -931,7 +909,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Bersedia lembur?",
      "maksud": "HR ingin tahu kesiapan Anda saat pekerjaan sedang banyak.",
      "cara": "Kalau bersedia, bilang bersedia. Anda juga boleh bertanya seberapa sering dan bagaimana aturannya.",
-     "contoh": "Bersedia, Bu. Di toko dulu juga sering, misalnya pas stock opname atau menjelang hari raya. Boleh saya tahu di sini biasanya lembur itu sering atau hanya waktu tertentu?",
+     "contoh": "Bersedia. Di toko saya juga sering lembur saat stock opname atau menjelang hari raya.",
      "hindari": "Langsung bilang tidak bisa tanpa alasan.",
      "lanjutan": [
       {
@@ -944,7 +922,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Bersedia ditempatkan atau ditugaskan ke luar kota?",
      "maksud": "HR perlu tahu seberapa fleksibel Anda, karena penempatan bisa berubah sesuai kebutuhan perusahaan.",
      "cara": "Kalau memang bersedia, katakan dengan tegas dulu, baru tanyakan soal teknisnya seperti tempat tinggal atau transportasi. Kalau benar-benar ada batasan, sampaikan jujur beserta alasannya.",
-     "contoh": "Bersedia, Pak. Sudah saya bicarakan juga dengan keluarga. Kalau boleh tahu, untuk penempatan di luar kota biasanya bagaimana soal tempat tinggalnya?",
+     "contoh": "Bersedia. Boleh saya tahu bagaimana soal tempat tinggalnya?",
      "hindari": "Langsung menolak tanpa penjelasan, atau mengiyakan lalu mundur setelah diterima.",
      "lanjutan": [
       {
@@ -957,7 +935,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kapan bisa mulai kerja?",
      "maksud": "HR sedang mengatur jadwal penempatan.",
      "cara": "Sebut waktu yang pasti dan masuk akal.",
-     "contoh": "Saya sudah tidak terikat kerja di mana pun, jadi bisa mulai secepatnya. Paling saya perlu satu atau dua hari kalau ada berkas yang harus diurus.",
+     "contoh": "Secepatnya. Saya sudah tidak terikat kerja di mana pun.",
      "hindari": "Janji bisa besok padahal masih ada urusan yang belum selesai.",
      "lanjutan": [
       {
@@ -970,7 +948,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Ada yang mau ditanyakan?",
      "maksud": "HR ingin melihat apakah Anda sungguh berminat. Ini juga kesempatan Anda menilai tempat kerjanya.",
      "cara": "Siapkan dua atau tiga pertanyaan dari rumah, misalnya soal status kerja, pelatihan, jadwal, atau tahap berikutnya.",
-     "contoh": "Ada, Bu. Untuk posisi ini statusnya kontrak dulu atau ada kesempatan jadi karyawan tetap? Terus, minggu-minggu pertama biasanya ada pelatihan dulu? Sama satu lagi, kira-kira kabar hasilnya kapan ya?",
+     "contoh": "Untuk posisi ini statusnya kontrak atau ada kesempatan jadi karyawan tetap? Lalu kira-kira kapan kabar hasilnya?",
      "hindari": "\"Tidak ada, sudah jelas semua.\"",
      "lanjutan": [
       {
@@ -988,7 +966,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Sudah menikah? Ada rencana menikah dalam waktu dekat?",
      "maksud": "Biasanya HR khawatir soal komitmen dan kesiapan kerja. Pertanyaan seperti ini sebenarnya tidak wajib dijawab.",
      "cara": "Kalau nyaman, jawab singkat lalu arahkan ke kesiapan kerja. Kalau tidak nyaman, tolak dengan sopan.",
-     "contoh": "Belum, Bu. Untuk sekarang saya fokus dulu ke kerjaan. Apa pun nanti, insyaallah tidak mengganggu tanggung jawab saya. Kalau ingin menolak menjawab: \"Maaf Bu, kalau boleh itu saya simpan dulu. Yang pasti saya siap kerja penuh sesuai jadwal.\"",
+     "contoh": "Belum. Untuk sekarang saya fokus kerja. Kalau ingin menolak menjawab: \"Maaf, itu saya simpan dulu. Yang pasti saya siap kerja penuh.\"",
      "hindari": "Berbohong, atau menjawab ketus seperti \"itu urusan pribadi saya\".",
      "lanjutan": [
       {
@@ -1001,7 +979,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Agamanya apa? Biasanya ibadah di mana?",
      "maksud": "Kadang ditanyakan untuk urusan jadwal ibadah atau libur hari raya, kadang hanya basa-basi. Pertanyaan ini juga tidak wajib dijawab.",
      "cara": "Kalau berkaitan dengan jadwal, sampaikan kebutuhan Anda dengan jelas. Kalau terasa tidak ada hubungannya, arahkan dengan halus ke pekerjaan.",
-     "contoh": "Kalau soal ibadah, biasanya cuma butuh waktu sebentar dan bisa saya atur di jam istirahat, jadi tidak mengganggu kerjaan. Di toko dulu juga begitu.",
+     "contoh": "Ibadah cukup sebentar dan bisa saya atur di jam istirahat.",
      "hindari": "Merasa diserang lalu menjawab dengan emosi.",
      "lanjutan": [
       {
@@ -1014,7 +992,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Orang tua kerja di mana? Anak ke berapa?",
      "maksud": "Biasanya untuk mencairkan suasana, atau untuk mengenal latar belakang dan tanggungan Anda.",
      "cara": "Jawab singkat dan sopan. Tidak perlu cerita panjang soal masalah keluarga.",
-     "contoh": "Saya anak pertama, Pak. Bapak buka usaha kecil di rumah, ibu jualan. Makanya dari dulu saya sudah biasa bantu-bantu dan ingin cepat mandiri.",
+     "contoh": "Saya anak pertama. Bapak buka usaha kecil di rumah, ibu berjualan.",
      "hindari": "Menceritakan masalah keluarga panjang lebar, atau mengeluhkan kondisi ekonomi.",
      "lanjutan": [
       {
