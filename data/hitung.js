@@ -6,7 +6,7 @@ window.BANK=window.BANK||{};BANK["hitung"]={
  "paket": [
   {
    "id": "1",
-   "title": "Soal asli",
+   "title": "Tes online",
    "desc": "Soal dari tes online Crew Store Alfamart. Kunci dihitung sendiri, bukan kunci resmi.",
    "items": [
     {
@@ -258,6 +258,261 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Kursi yang terisi: 321 − 12 = 309."
      ],
      "ingat": "Jumlah undangan tidak dipakai. Angka itu hanya pengecoh."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Lembar Soal II",
+   "desc": "Soal dari foto lembar tes Kemampuan Diferensial, Soal II. Empat soalnya sama persis dengan tes online. Beberapa angka di foto kurang jelas, dan soal-soal itu diberi catatan di penjelasannya. Kunci dihitung sendiri, bukan kunci resmi.",
+   "items": [
+    {
+     "n": 1,
+     "q": "Berapakah jumlah 47 orang dan 8 orang?",
+     "a": 55,
+     "sat": "orang",
+     "ide": "\"Jumlah\" artinya dijumlahkan.",
+     "langkah": [
+      "Jumlahkan: 47 + 8 = 55."
+     ],
+     "ingat": "Soal seperti ini mudah, jadi kerjakan cepat dan simpan waktu untuk soal lain."
+    },
+    {
+     "n": 2,
+     "q": "Kalau 7 orang harus membagi 420 rupiah, berapa rupiah yang diperoleh masing-masing?",
+     "a": 60,
+     "sat": "Rp",
+     "ide": "Membagi rata artinya jumlah uang dibagi jumlah orang.",
+     "langkah": [
+      "Bagi uang dengan jumlah orang: 420 ÷ 7 = 60."
+     ],
+     "ingat": "Periksa ulang dengan perkalian: 60 × 7 = 420."
+    },
+    {
+     "n": 3,
+     "q": "Berapa jam akan ditempuh oleh sebuah kereta api dengan kecepatan 70 kilometer per jam dan panjang jalan itu 560 km?",
+     "a": 8,
+     "sat": "jam",
+     "ide": "Kecepatan memberi tahu jarak yang ditempuh dalam 1 jam, jadi waktunya dicari dengan membagi jarak dengan kecepatan.",
+     "langkah": [
+      "Bagi jarak dengan kecepatan: 560 ÷ 70 = 8."
+     ],
+     "ingat": "Waktu = jarak ÷ kecepatan. Jarak = kecepatan × waktu."
+    },
+    {
+     "n": 4,
+     "q": "Kalau saya berjalan ke muka 7 meter dan mundur lagi 4 meter, berapa jauh saya dari titik semula?",
+     "a": 3,
+     "sat": "m",
+     "ide": "Maju berarti ditambah, mundur berarti dikurang.",
+     "langkah": [
+      "Maju 7 meter lalu mundur 4 meter: 7 − 4 = 3."
+     ],
+     "ingat": "Yang ditanya jarak dari titik awal, bukan total langkah."
+    },
+    {
+     "n": 5,
+     "q": "Berapa batang rokok dapat saudara beli dengan uang 100 rupiah kalau dengan uang 60 rupiah saudara mendapat tiga batang?",
+     "a": 5,
+     "sat": "batang",
+     "ide": "Cari dulu harga satu batang, lalu lihat uangnya cukup untuk berapa batang.",
+     "langkah": [
+      "Cari harga satu batang: 60 ÷ 3 = 20.",
+      "Bagi uang dengan harga satu batang: 100 ÷ 20 = 5."
+     ],
+     "ingat": "Cari nilai untuk 1 satuan dulu. Angka 100 di foto kurang jelas. Kalau ternyata 180 rupiah, jawabannya 9 batang."
+    },
+    {
+     "n": 6,
+     "q": "Kalau seorang mendapat uang Rp. 450,- dalam satu jam, berapa upahnya dalam 6 jam?",
+     "a": 2700,
+     "sat": "Rp",
+     "ide": "Upah total = upah per jam × lama kerja.",
+     "langkah": [
+      "Kalikan upah per jam dengan lama kerja: 450 × 6 = 2.700."
+     ],
+     "ingat": "Periksa jumlah nolnya. 450 × 6 hasilnya ribuan, bukan ratusan."
+    },
+    {
+     "n": 7,
+     "q": "Amat mempunyai Rp. 17.000,-. Ia menerima lagi Rp. 6.000,- dan mengeluarkan Rp. 11.000,-. Berapakah uang Amat sekarang?",
+     "a": 12000,
+     "sat": "Rp",
+     "ide": "Uang yang diterima ditambahkan, uang yang dikeluarkan dikurangkan.",
+     "langkah": [
+      "Tambahkan uang yang diterima: 17.000 + 6.000 = 23.000.",
+      "Kurangi uang yang dikeluarkan: 23.000 − 11.000 = 12.000."
+     ],
+     "ingat": "Angka 6.000 di foto kurang jelas. Kalau ternyata Rp 6.500, jawabannya Rp 12.500."
+    },
+    {
+     "n": 8,
+     "q": "Sebuah bak persegi panjang, panjangnya 6 m dan lebarnya 4 m, isi bak itu 36 meter kubik, berapakah dalamnya bak itu?",
+     "a": 1.5,
+     "sat": "m",
+     "ide": "Isi bak = panjang × lebar × dalam. Kalau isinya sudah diketahui, dalamnya dicari dengan membagi.",
+     "langkah": [
+      "Hitung luas dasar bak: 6 × 4 = 24.",
+      "Bagi isi bak dengan luas dasarnya: 36 ÷ 24 = 1,5."
+     ],
+     "ingat": "Soal ini sama persis dengan soal di tes online. Dalam = isi ÷ (panjang × lebar)."
+    },
+    {
+     "n": 9,
+     "q": "Seorang petani membeli beberapa ekor anak kambing dengan harga Rp. 6.000,-. Ia jual dengan harga Rp. 9.200,- dan mendapat keuntungan 800 rupiah untuk tiap ekor anak kambing. Berapa ekor anak kambing yang ia beli?",
+     "a": 4,
+     "sat": "ekor",
+     "ide": "Cari untung seluruhnya, lalu bagi dengan untung per ekor. Hasilnya adalah jumlah ekor.",
+     "langkah": [
+      "Hitung untung seluruhnya: 9.200 − 6.000 = 3.200.",
+      "Bagi dengan untung per ekor: 3.200 ÷ 800 = 4."
+     ],
+     "ingat": "Untung = harga jual − harga beli."
+    },
+    {
+     "n": 10,
+     "q": "Seorang pengendara sepeda motor menempuh jarak 520 km dalam waktu 5 hari. Hari pertama ia menempuh 80 km, hari kedua 60 km, hari ketiga 140 km, dan hari keempat 40 km. Berapa kilometerkah yang ditempuhnya pada hari kelima?",
+     "a": 200,
+     "sat": "km",
+     "ide": "Jarak hari kelima adalah jarak total dikurangi jarak yang sudah ditempuh selama empat hari.",
+     "langkah": [
+      "Jumlahkan jarak empat hari pertama: 80 + 60 + 140 + 40 = 320.",
+      "Kurangkan dari jarak total: 520 − 320 = 200."
+     ],
+     "ingat": "Angka di foto kurang jelas. Kalau totalnya 500 km dan hari kedua 65 km, jawabannya 175 km."
+    },
+    {
+     "n": 11,
+     "q": "Saya membeli tiga butir telur dengan harga Rp. 25,- sebutirnya. Dan 1 kg gula seharga Rp. 150,-. Berapa uang kembaliannya bila uang saya ada Rp. 1.000,-?",
+     "a": 775,
+     "sat": "Rp",
+     "ide": "Hitung total belanja dulu, lalu kurangkan dari uang yang dibayarkan.",
+     "langkah": [
+      "Hitung harga telur: 3 × 25 = 75.",
+      "Tambahkan harga gula: 75 + 150 = 225.",
+      "Kurangkan dari uang yang dibayarkan: 1.000 − 225 = 775."
+     ],
+     "ingat": "Harga satuan dikali jumlah barang dulu. Angka di soal ini di foto kurang jelas, jadi cocokkan lagi dengan kertas aslinya."
+    },
+    {
+     "n": 12,
+     "q": "Empat orang menggali selokan air selesai 7 hari. Berapa orang yang diperlukan untuk menggali selokan itu dalam setengah hari?",
+     "a": 56,
+     "sat": "orang",
+     "ide": "Makin sedikit waktunya, makin banyak orang yang dibutuhkan. Total pekerjaannya tetap sama.",
+     "langkah": [
+      "Hitung total kerja, yaitu orang × hari: 4 × 7 = 28.",
+      "Waktunya hanya setengah hari (0,5), jadi bagi total kerja dengan 0,5: 28 ÷ 0,5 = 56."
+     ],
+     "ingat": "Soal ini sama persis dengan soal di tes online. Membagi dengan 0,5 sama dengan mengalikan 2."
+    },
+    {
+     "n": 13,
+     "q": "Kalau tujuh setengah kg gula merah harganya Rp. 1.200,-, berapa harga dua setengah kg gula merah itu?",
+     "a": 400,
+     "sat": "Rp",
+     "ide": "Kalau harga beberapa kg diketahui, cari dulu harga 1 kg. Setelah itu tinggal dikali berat yang ditanya.",
+     "langkah": [
+      "Cari harga 1 kg: 1.200 ÷ 7,5 = 160.",
+      "Kalikan dengan berat yang ditanya: 160 × 2,5 = 400."
+     ],
+     "ingat": "Cara cepat: 2,5 kg itu sepertiga dari 7,5 kg, jadi harganya 1.200 ÷ 3 = 400."
+    },
+    {
+     "n": 14,
+     "q": "Seorang membelanjakan sepertujuh dari uangnya untuk membeli kertas tulis dan tiga kali daripadanya itu untuk membeli perangko. Sisanya ada Rp. 450,-. Berapa uang semula?",
+     "a": 1050,
+     "sat": "Rp",
+     "ide": "Anggap seluruh uang sebagai 1 bagian utuh. Cari bagian yang terpakai, lalu lihat sisanya berapa bagian.",
+     "langkah": [
+      "Kertas tulis memakai 1/7. Perangko tiga kali lipatnya, yaitu 3/7.",
+      "Jumlah yang terpakai: 1/7 + 3/7 = 4/7.",
+      "Uang utuh adalah 7/7, jadi sisanya 3/7. Nilainya Rp 450.",
+      "Kalau 3 bagian = 450, maka 1 bagian: 450 ÷ 3 = 150.",
+      "Uang semula terdiri dari 7 bagian: 150 × 7 = 1.050."
+     ],
+     "ingat": "Soal ini sama persis dengan soal di tes online. Uang sisa dibagi pembilang (angka atas), lalu dikali penyebut (angka bawah)."
+    },
+    {
+     "n": 15,
+     "q": "Ibu membeli satu setengah kg mentega seharga Rp. 1.800,-. Berapa banyak ibu mendapat mentega dengan uang Rp. 4.200,-?",
+     "a": 3.5,
+     "sat": "kg",
+     "ide": "Cari dulu harga 1 kg, lalu lihat uangnya cukup untuk berapa kg.",
+     "langkah": [
+      "Cari harga 1 kg: 1.800 ÷ 1,5 = 1.200.",
+      "Bagi uang dengan harga 1 kg: 4.200 ÷ 1.200 = 3,5."
+     ],
+     "ingat": "Yang ditanya berat menteganya, bukan harganya."
+    },
+    {
+     "n": 16,
+     "q": "Saya memberikan sepertujuh dari uang saya pada si A dan dua kali sebanyak itu kepada B, sisa uang saya sekarang 800 rupiah. Jadi berapa uang saya semula?",
+     "a": 1400,
+     "sat": "Rp",
+     "ide": "Anggap seluruh uang sebagai 1 bagian utuh. Cari berapa bagian yang diberikan, lalu lihat sisanya berapa bagian.",
+     "langkah": [
+      "A mendapat 1/7. B mendapat dua kali lipatnya, yaitu 2/7.",
+      "Jumlah yang diberikan: 1/7 + 2/7 = 3/7.",
+      "Uang utuh adalah 7/7, jadi sisanya 4/7. Nilainya Rp 800.",
+      "Kalau 4 bagian = 800, maka 1 bagian: 800 ÷ 4 = 200.",
+      "Uang semula terdiri dari 7 bagian: 200 × 7 = 1.400."
+     ],
+     "ingat": "\"Sebanyak itu\" merujuk ke bagian yang diberikan ke A, bukan ke seluruh uang."
+    },
+    {
+     "n": 17,
+     "q": "Sebuah mobil berjalan dengan kecepatan rata-rata 30 km/jam dalam cuaca berkabut, dan di hari terang cuaca rata-rata 60 km/jam. Berapa lama waktu yang dibutuhkan untuk jarak sepanjang 270 km kalau lima sepersembilan dari perjalanan itu ditimpa kabut?",
+     "a": 7,
+     "sat": "jam",
+     "ide": "Perjalanan dibagi dua bagian dengan kecepatan berbeda. Hitung waktunya masing-masing, lalu jumlahkan.",
+     "langkah": [
+      "Jarak yang berkabut: 270 × 5 ÷ 9 = 150.",
+      "Sisa jarak yang cerah: 270 − 150 = 120.",
+      "Waktu saat berkabut: 150 ÷ 30 = 5.",
+      "Waktu saat cerah: 120 ÷ 60 = 2.",
+      "Jumlahkan: 5 + 2 = 7."
+     ],
+     "ingat": "\"Lima sepersembilan\" artinya 5/9. Jangan merata-ratakan kecepatan 30 dan 60, karena hasilnya akan salah."
+    },
+    {
+     "n": 18,
+     "q": "Suatu pintu air di suatu tempat mempunyai 526 cabang saluran. Dalam satu minggu terpakai 8416 liter air. Berapa liter air rata-rata yang dipakai oleh tiap-tiap keluarga dalam waktu itu?",
+     "a": 16,
+     "sat": "liter",
+     "ide": "Rata-rata artinya jumlah seluruhnya dibagi rata ke semua penerima.",
+     "langkah": [
+      "Anggap satu cabang saluran dipakai satu keluarga, jadi ada 526 keluarga.",
+      "Bagi seluruh air dengan jumlah keluarga: 8.416 ÷ 526 = 16."
+     ],
+     "ingat": "Kalau pembaginya besar, tebak dulu: 526 × 10 = 5.260 dan 526 × 20 = 10.520, jadi jawabannya di antara 10 dan 20."
+    },
+    {
+     "n": 19,
+     "q": "Seorang tukang untuk membuat jalan harus memasang ubin yang panjangnya 7 dm (desimeter) dan lebarnya 40 cm (centimeter). Ia membutuhkan 500 buah ubin. Berapa meter persegikah luas jalan itu?",
+     "a": 140,
+     "sat": "m²",
+     "ide": "Luas seluruhnya = luas satu ubin × jumlah ubin. Karena yang ditanya meter persegi, ukurannya diubah ke meter dulu.",
+     "langkah": [
+      "Ubah ukuran ubin ke meter: 7 dm menjadi 0,7 m dan 40 cm menjadi 0,4 m.",
+      "Hitung luas satu ubin: 0,7 × 0,4 = 0,28.",
+      "Kalikan dengan jumlah ubin: 0,28 × 500 = 140."
+     ],
+     "ingat": "Samakan satuan dulu. Angka lebar ubin di foto kurang jelas. Kalau ternyata 60 cm, jawabannya 210 m²."
+    },
+    {
+     "n": 20,
+     "q": "Pada suatu tempat ada 1656 pemuda yang memenuhi syarat untuk dinas militer. Delapan persen tidak memenuhi syarat. Berapa orangkah yang datang dalam pemeriksaan itu?",
+     "a": 1800,
+     "sat": "orang",
+     "ide": "Angka di soal adalah jumlah yang memenuhi syarat saja, bukan semua orang. Cari dulu angka itu mewakili berapa persen.",
+     "langkah": [
+      "Seluruh yang datang adalah 100%. Yang memenuhi syarat: 100 − 8 = 92 persen.",
+      "Jadi 1.656 orang itu adalah 92% dari yang datang.",
+      "Cari nilai 1%: 1.656 ÷ 92 = 18.",
+      "Cari nilai 100%: 18 × 100 = 1.800."
+     ],
+     "ingat": "Soal ini sama persis dengan soal di tes online. Persennya dihitung dari seluruh orang yang datang, bukan dari yang memenuhi syarat."
     }
    ]
   }

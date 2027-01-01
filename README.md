@@ -11,7 +11,7 @@ Website statis (HTML, CSS, JavaScript murni) berisi soal dan kunci jawaban yang 
 - Analisis dan Visualisasi Data (89 soal; PDF tanpa kunci, jawaban dibuat dari analisis dan perhitungan)
 - Psikotes & Wawancara Crewstore Alfamart (100 soal psikotes; no. 46–52 disusun ulang dari pembahasan karena teks soalnya tidak ada di PDF; plus panduan Kraepelin interaktif, tes kepribadian, dan wawancara)
 - Service Kompetensi & Training AS Selection Crewstore (164 soal dari 16 video materi Alfamart: kompetensi & pelayanan, budaya 2I 3K, aktivitas harian crew, company profile, GCG, peraturan perusahaan, C&B, SMKI, data pribadi, K3, safety riding)
-- Psikotes Hitungan Alfamart, Soal Asli (20 soal isian dari tes online; kunci dihitung sendiri)
+- Psikotes Hitungan Alfamart, Soal Asli (40 soal isian: 20 dari tes online dan 20 dari lembar Soal II; kunci dihitung sendiri)
 - Psikotes Hitungan, Soal Latihan Baru (40 soal isian buatan sendiri, 2 paket)
 - Interview dengan HR (57 pertanyaan untuk berbagai bidang kerja, disusun untuk dua cara interview: perkenalan diri dan tanya jawab dari CV; termasuk pertanyaan jebakan dan pertanyaan pribadi; contoh jawaban memakai tokoh berpengalaman 5 tahun di produksi dan ritel, dengan variasi untuk admin, gudang, customer service, dan produksi: maksud HR, cara menjawab, contoh jawaban, yang perlu dihindari, dan kemungkinan pertanyaan lanjutan; plus cara menyusun cerita, jenis interview, dan tips interview online)
 
