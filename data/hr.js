@@ -108,9 +108,9 @@ window.BANK=window.BANK||{};BANK["hr"]={
     {
      "q": "Silakan perkenalkan diri.",
      "maksud": "Sering jadi pembuka, kadang di depan peserta lain. HR menilai cara bicara dan rasa percaya diri Anda, lalu memilih pertanyaan berikutnya dari isi perkenalan ini.",
-     "cara": "Sekitar 1 sampai 2 menit. Urutannya: salam, nama, umur, domisili, pendidikan, pengalaman kerja (tugasnya dan yang dipelajari), kemampuan dan kesiapan kerja, hobi singkat, alasan melamar, lalu terima kasih. Sebut hanya hal yang bisa Anda ceritakan kalau ditanya lebih jauh.",
-     "contoh": "Selamat pagi, Bapak dan Ibu. Perkenalkan, nama saya Lingga Shieva Ardyansyah, biasa dipanggil Lingga, umur [umur] tahun, tinggal di Kalideres, Jakarta Barat. Saya lulusan SMK Mutiara Bangsa jurusan Teknik Komputer dan Jaringan tahun 2021. Setelah lulus, saya kerja dua tahun sebagai operator cutting dan produksi di usaha akrilik. Tugas saya memotong lembaran akrilik dan menggambar pola pesanan pakai CorelDRAW. Di situ saya belajar teliti, karena salah ukur sedikit saja bahannya terbuang. Lalu tiga tahun terakhir, dari Desember 2023 sampai Desember 2026, saya jadi Store Crew di Miniso. Tiap hari saya melayani pelanggan, menangani komplain, menata display, dan ikut stock opname. Saya juga sudah biasa kerja shift, termasuk akhir pekan dan hari libur. Di luar kerja, saya suka membaca dan sedang belajar bahasa pemrograman. Saya melamar di sini karena ingin lanjut di bidang ini dan mencari tempat yang bisa saya jalani lebih lama. Terima kasih.",
-     "hindari": "Membacakan CV kata per kata, bicara lebih dari 3 menit, atau menyebut hal yang tidak bisa Anda jelaskan kalau ditanya.",
+     "cara": "Sekitar 45 detik sampai 1 menit, langsung ke intinya. Urutannya: nama, umur, domisili, pendidikan, pengalaman kerja singkat, kesiapan kerja, lalu alasan melamar. Salam pembuka cukup kalau situasinya pas, misalnya dipanggil maju ke depan. Detail seperti tanggal kerja, keahlian, dan hobi biasanya ditanyakan HR belakangan, jadi tidak perlu disebut semua di sini.",
+     "contoh": "Nama saya Lingga Shieva Ardyansyah, biasa dipanggil Lingga, umur [umur] tahun, dari Kalideres. Saya lulusan SMK jurusan Teknik Komputer dan Jaringan tahun 2021. Saya sudah lima tahun bekerja. Dua tahun pertama di produksi akrilik, dan di situ saya belajar teliti. Tiga tahun terakhir saya jadi Store Crew di Miniso: melayani pelanggan, menangani komplain, menata display, dan ikut stock opname. Saya juga sudah biasa kerja shift, termasuk akhir pekan. Saya melamar di sini karena ingin lanjut di bidang ini dan mencari tempat yang bisa saya jalani lebih lama.",
+     "hindari": "Membacakan CV kata per kata, bicara lebih dari 2 menit, atau menyebut hal yang tidak bisa Anda jelaskan kalau ditanya.",
      "lanjutan": [
       {
        "q": "Dari semua pengalaman tadi, mana yang paling kamu suka?",
@@ -156,8 +156,8 @@ window.BANK=window.BANK||{};BANK["hr"]={
     {
      "q": "Silakan satu per satu maju dan perkenalkan diri.",
      "maksud": "Di seleksi berkelompok, HR melihat siapa yang tenang, jelas, dan sopan di depan orang banyak.",
-     "cara": "Pakai versi lengkap yang dipadatkan jadi sekitar 1 menit. Berdiri tegak, salam ke semua yang ada, bicara cukup keras sampai terdengar ke belakang, dan lihat ke HR dan peserta lain bergantian. Jangan ikut pola peserta sebelumnya kalau isinya tidak cocok dengan Anda.",
-     "contoh": "Selamat pagi, Bapak, Ibu, dan teman-teman semua. Nama saya Lingga, [umur] tahun, dari Kalideres. Saya lulusan SMK jurusan TKJ. Lima tahun terakhir saya kerja, dua tahun di produksi akrilik dan tiga tahun jadi Store Crew di toko ritel, banyak pegang pelayanan pelanggan dan stok barang. Saya siap kerja shift dan ingin lanjut di bidang ini. Terima kasih.",
+     "cara": "Pakai isi perkenalan yang sama, diawali salam singkat ke semua yang ada karena Anda berdiri di depan peserta lain. Berdiri tegak, bicara cukup keras sampai terdengar ke belakang, dan lihat ke HR dan peserta lain bergantian. Jangan ikut pola peserta sebelumnya kalau isinya tidak cocok dengan Anda.",
+     "contoh": "Selamat pagi, Bapak, Ibu, dan teman-teman. Nama saya Lingga, umur [umur] tahun, dari Kalideres. Saya lulusan SMK jurusan TKJ. Sudah lima tahun bekerja, dua tahun di produksi akrilik dan tiga tahun terakhir jadi Store Crew di Miniso, banyak pegang pelayanan pelanggan dan stok barang. Saya siap kerja shift dan ingin lanjut di bidang ini. Terima kasih.",
      "hindari": "Bicara sambil menunduk, terlalu pelan, atau bercanda berlebihan supaya terlihat santai.",
      "lanjutan": [
       {
