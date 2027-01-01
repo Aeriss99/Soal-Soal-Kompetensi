@@ -406,8 +406,21 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "hindari": "Memuji berlebihan, atau menyebut hal yang belum Anda pastikan kebenarannya.",
      "lanjutan": [
       {
-       "q": "Apa yang kamu tahu tentang produk atau layanan kami?",
-       "a": "Sebut yang Anda temukan waktu mencari tahu. Kalau belum banyak, akui saja lalu sebut yang Anda tahu."
+       "q": "Tahu lowongan ini dari mana?",
+       "a": "Jawab jujur, misalnya dari situs lowongan, media sosial, atau teman. Kalau dari teman yang bekerja di sana, boleh disebut, asal tidak terkesan mengandalkan orang dalam."
+      }
+     ]
+    },
+    {
+     "q": "Apa yang kamu ketahui tentang perusahaan kami?",
+     "maksud": "HR ingin tahu apakah Anda menyiapkan diri sebelum datang, atau asal melamar.",
+     "cara": "Sebelum interview, cari tahu dari situs resmi dan media sosial perusahaan: bidang usahanya, produk atau layanan utamanya, seberapa besar perusahaannya (misalnya jumlah cabang atau wilayahnya), dan nilai yang mereka pegang. Sebut dua atau tiga hal saja, lalu kaitkan dengan posisi yang Anda lamar.",
+     "contoh": "Setahu saya, perusahaan ini bergerak di bidang [bidang usaha] dan sudah punya cabang di banyak kota. Produk yang paling sering saya lihat itu [produk atau layanan]. Saya juga baca di situsnya kalau perusahaan ini menekankan pelayanan ke pelanggan. Itu cocok dengan pengalaman saya tiga tahun di toko, yang tiap hari memang berurusan dengan pelanggan.",
+     "hindari": "Bilang tidak tahu sama sekali, menyebut angka yang tidak Anda yakini, atau mengucapkan hafalan dari situs kata per kata.",
+     "lanjutan": [
+      {
+       "q": "Siapa pesaing kami menurut kamu?",
+       "a": "Sebut satu atau dua perusahaan sejenis tanpa menjelekkan. Kalau belum tahu, bilang jujur, lalu sebut apa yang menurut Anda membuat perusahaan ini berbeda."
       }
      ]
     },
@@ -928,15 +941,15 @@ window.BANK=window.BANK||{};BANK["hr"]={
      ]
     },
     {
-     "q": "Bersedia ditempatkan di lokasi lain?",
-     "maksud": "HR ingin tahu seberapa fleksibel Anda.",
-     "cara": "Kalau bersedia, bilang saja. Kalau ada batas jarak, sebutkan dengan sopan beserta alasannya.",
-     "contoh": "Kalau masih bisa pulang pergi dari rumah, saya bersedia. Kalau boleh memilih, saya lebih senang di lokasi yang dekat rumah supaya tidak gampang telat, apalagi kalau dapat shift pagi. Kalau sampai luar kota, saya perlu tahu dulu soal tempat tinggalnya bagaimana.",
+     "q": "Bersedia ditempatkan atau ditugaskan ke luar kota?",
+     "maksud": "HR perlu tahu seberapa fleksibel Anda, karena penempatan bisa berubah sesuai kebutuhan perusahaan.",
+     "cara": "Kalau memang bersedia, katakan dengan tegas dulu, baru tanyakan soal teknisnya seperti tempat tinggal atau transportasi. Kalau benar-benar ada batasan, sampaikan jujur beserta alasannya.",
+     "contoh": "Bersedia, Pak. Sudah saya bicarakan juga dengan keluarga. Kalau boleh tahu, untuk penempatan di luar kota biasanya bagaimana soal tempat tinggalnya?",
      "hindari": "Langsung menolak tanpa penjelasan, atau mengiyakan lalu mundur setelah diterima.",
      "lanjutan": [
       {
-       "q": "Kalau penempatannya jauh dari rumah?",
-       "a": "Ceritakan pertimbangan Anda, misalnya waktu tempuh, dan apakah keluarga sudah diajak bicara."
+       "q": "Kalau tempat tinggal tidak disediakan?",
+       "a": "Jawab jujur sesuai kemampuan Anda, misalnya siap kos sendiri di dekat lokasi kerja."
       }
      ]
     },
