@@ -27,7 +27,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
    "judul": "Jadwal latihan sebelum hari H",
    "poin": [
     "Tiga hari sebelum: baca semua pertanyaan di sini, lalu tandai yang paling susah buat Anda.",
-    "Dua hari sebelum: latihan menjawab yang ditandai dengan suara keras. Pakai cerita Anda sendiri, bukan cerita Raka.",
+    "Dua hari sebelum: latihan menjawab yang ditandai dengan suara keras. Kalau ada contoh di sini yang tidak pernah Anda alami, ganti dengan kejadian nyata.",
     "Sehari sebelum: latihan sekali lagi dari awal sampai akhir, siapkan baju dan berkas, lalu tidur cukup.",
     "Hari H: sarapan, berangkat lebih awal, dan baca ulang poin penting saja. Tidak perlu menghafal ulang semuanya."
    ]
@@ -109,7 +109,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Silakan perkenalkan diri.",
      "maksud": "Sering jadi pembuka, kadang di depan peserta lain. HR menilai cara bicara dan rasa percaya diri Anda, lalu memilih pertanyaan berikutnya dari isi perkenalan ini.",
      "cara": "Sekitar 1 sampai 2 menit. Urutannya: salam, nama, umur, domisili, pendidikan, pengalaman kerja (tugasnya dan yang dipelajari), kemampuan dan kesiapan kerja, hobi singkat, alasan melamar, lalu terima kasih. Sebut hanya hal yang bisa Anda ceritakan kalau ditanya lebih jauh.",
-     "contoh": "Selamat pagi, Bapak dan Ibu. Perkenalkan, nama saya Raka, umur 23 tahun, tinggal di Jakarta. Saya lulusan SMK jurusan Teknik Komputer dan Jaringan tahun 2021. Setelah lulus, saya kerja dua tahun di bagian produksi, memotong bahan dan menggambar pola pakai CorelDRAW. Di situ saya belajar teliti, karena salah ukur sedikit saja bahannya terbuang. Lalu tiga tahun terakhir saya jadi crew di toko ritel. Tiap hari saya melayani pelanggan, menangani komplain, menata display, dan ikut stock opname. Saya juga sudah biasa kerja shift, termasuk akhir pekan dan hari libur. Di luar kerja, saya suka membaca dan lagi belajar coding dasar. Saya melamar di sini karena ingin lanjut di bidang ini dan mencari tempat yang bisa saya jalani lebih lama. Terima kasih.",
+     "contoh": "Selamat pagi, Bapak dan Ibu. Perkenalkan, nama saya Lingga Shieva Ardyansyah, biasa dipanggil Lingga, umur [umur] tahun, tinggal di Kalideres, Jakarta Barat. Saya lulusan SMK Mutiara Bangsa jurusan Teknik Komputer dan Jaringan tahun 2021. Setelah lulus, saya kerja dua tahun sebagai operator cutting dan produksi di usaha akrilik. Tugas saya memotong lembaran akrilik dan menggambar pola pesanan pakai CorelDRAW. Di situ saya belajar teliti, karena salah ukur sedikit saja bahannya terbuang. Lalu tiga tahun terakhir, dari Desember 2023 sampai Desember 2026, saya jadi Store Crew di Miniso. Tiap hari saya melayani pelanggan, menangani komplain, menata display, dan ikut stock opname. Saya juga sudah biasa kerja shift, termasuk akhir pekan dan hari libur. Di luar kerja, saya suka membaca dan sedang belajar bahasa pemrograman. Saya melamar di sini karena ingin lanjut di bidang ini dan mencari tempat yang bisa saya jalani lebih lama. Terima kasih.",
      "hindari": "Membacakan CV kata per kata, bicara lebih dari 3 menit, atau menyebut hal yang tidak bisa Anda jelaskan kalau ditanya.",
      "lanjutan": [
       {
@@ -144,7 +144,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Coba ceritakan singkat tentang diri kamu.",
      "maksud": "Biasanya muncul kalau HR langsung mengajak tanya jawab. Yang diminta ringkasannya saja.",
      "cara": "Sekitar 30 detik: nama, pendidikan, pengalaman paling relevan dalam satu kalimat, lalu alasan melamar.",
-     "contoh": "Nama saya Raka, tinggal di Jakarta, lulusan SMK jurusan TKJ. Sudah lima tahun kerja, tiga tahun terakhir di toko ritel, pegang pelayanan pelanggan sama stok. Saya melamar karena ingin lanjut di bidang ini.",
+     "contoh": "Nama saya Lingga, tinggal di Kalideres, lulusan SMK jurusan TKJ. Sudah lima tahun kerja: dua tahun di produksi akrilik, lalu tiga tahun jadi Store Crew di Miniso, pegang pelayanan pelanggan sama stok. Saya melamar karena ingin lanjut di bidang ini.",
      "hindari": "Langsung memakai versi lengkap 2 menit. Kalau HR ingin tahu lebih, mereka akan bertanya.",
      "lanjutan": [
       {
@@ -157,7 +157,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Silakan satu per satu maju dan perkenalkan diri.",
      "maksud": "Di seleksi berkelompok, HR melihat siapa yang tenang, jelas, dan sopan di depan orang banyak.",
      "cara": "Pakai versi lengkap yang dipadatkan jadi sekitar 1 menit. Berdiri tegak, salam ke semua yang ada, bicara cukup keras sampai terdengar ke belakang, dan lihat ke HR dan peserta lain bergantian. Jangan ikut pola peserta sebelumnya kalau isinya tidak cocok dengan Anda.",
-     "contoh": "Selamat pagi, Bapak, Ibu, dan teman-teman semua. Nama saya Raka, 23 tahun, dari Jakarta. Saya lulusan SMK jurusan TKJ. Lima tahun terakhir saya kerja, dua tahun di produksi dan tiga tahun di toko ritel, banyak pegang pelayanan pelanggan dan stok barang. Saya siap kerja shift dan ingin lanjut di bidang ini. Terima kasih.",
+     "contoh": "Selamat pagi, Bapak, Ibu, dan teman-teman semua. Nama saya Lingga, [umur] tahun, dari Kalideres. Saya lulusan SMK jurusan TKJ. Lima tahun terakhir saya kerja, dua tahun di produksi akrilik dan tiga tahun jadi Store Crew di toko ritel, banyak pegang pelayanan pelanggan dan stok barang. Saya siap kerja shift dan ingin lanjut di bidang ini. Terima kasih.",
      "hindari": "Bicara sambil menunduk, terlalu pelan, atau bercanda berlebihan supaya terlihat santai.",
      "lanjutan": [
       {
@@ -565,7 +565,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Ceritakan pekerjaan terakhir kamu.",
      "maksud": "HR ingin tahu apa yang benar-benar Anda kerjakan sehari-hari.",
      "cara": "Sebut posisinya, berapa lama, dua atau tiga tugas utama, dan satu hal yang paling Anda pelajari.",
-     "contoh": "Terakhir saya tiga tahun jadi crew di toko ritel. Tiap hari melayani pelanggan, merapikan display supaya barang gampang dicari, dan ikut stock opname berkala. Toko juga punya target penjualan, jadi saya biasa aktif menawarkan produk. Yang paling saya pelajari di situ, kerja sesuai SOP itu bikin semuanya lebih rapi.",
+     "contoh": "Terakhir saya tiga tahun jadi Store Crew di PT Miniso Lifestyle Trading, dari Desember 2023 sampai Desember 2026. Tiap hari melayani pelanggan dan menyelesaikan komplain, menata display sesuai standar toko supaya barang gampang dicari, dan ikut stock opname berkala. Toko juga punya target penjualan, jadi saya biasa aktif menawarkan produk. Yang paling saya pelajari di situ, kerja sesuai SOP itu bikin semuanya lebih rapi.",
      "hindari": "Hanya menyebut jabatan tanpa cerita, atau melebih-lebihkan tanggung jawab.",
      "lanjutan": [
       {
@@ -578,7 +578,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Kok dari produksi pindah ke toko, sekarang melamar ke sini?",
      "maksud": "HR ingin tahu apakah pindah bidang itu pilihan yang masuk akal atau asal pindah.",
      "cara": "Jelaskan apa yang Anda dapat dari tiap pekerjaan, lalu tunjukkan bahwa semuanya tetap terpakai di posisi yang sekarang.",
-     "contoh": "Di produksi saya belajar teliti, karena salah potong sedikit saja bahannya terbuang. Setelah kontraknya habis, saya pindah ke toko karena ingin belajar menghadapi orang langsung. Ternyata dua-duanya kepakai: telitinya buat urusan stok, komunikasinya buat pelanggan. Sekarang saya cari tempat yang bisa memakai dua-duanya.",
+     "contoh": "Di CV Acrylic Palate saya bagian cutting akrilik. Di situ saya belajar teliti, karena salah potong sedikit saja bahannya terbuang. Setelah kontraknya habis, saya pindah ke toko karena ingin belajar menghadapi orang langsung. Ternyata dua-duanya kepakai: telitinya buat urusan stok, komunikasinya buat pelanggan. Sekarang saya cari tempat yang bisa memakai dua-duanya.",
      "hindari": "\"Ya, dapatnya di situ\" tanpa penjelasan apa pun.",
      "lanjutan": [
       {
@@ -791,7 +791,7 @@ window.BANK=window.BANK||{};BANK["hr"]={
      "q": "Lebih suka kerja sendiri atau dalam tim?",
      "maksud": "HR ingin tahu apakah cara kerja Anda cocok dengan pekerjaannya.",
      "cara": "Tunjukkan Anda bisa dua-duanya, lalu beri contoh dari pengalaman kerja.",
-     "contoh": "Dua-duanya pernah saya jalani. Di produksi saya lebih banyak sendiri di mesin potong, tapi hasilnya diteruskan ke tim berikutnya, jadi tetap harus nyambung. Di toko kerjanya tim, satu shift beberapa orang, dan kalau satu orang lambat semuanya ikut repot. Jadi saya terbiasa dua-duanya.",
+     "contoh": "Dua-duanya pernah saya jalani. Di produksi saya lebih banyak sendiri di bagian cutting, tapi potongan akrilik saya langsung diteruskan ke tim bending untuk ditekuk, jadi ukurannya harus pas supaya mereka tidak repot. Di toko kerjanya tim, satu shift beberapa orang, dan kalau satu orang lambat semuanya ikut repot. Jadi saya terbiasa dua-duanya.",
      "hindari": "\"Saya lebih suka sendiri karena orang lain sering lambat.\"",
      "lanjutan": [
       {
