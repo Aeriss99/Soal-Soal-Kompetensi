@@ -7,7 +7,7 @@ window.BANK=window.BANK||{};BANK["hitung"]={
   {
    "id": "1",
    "title": "Tes online",
-   "desc": "Soal dari tes online Crew Store Alfamart. Kunci dihitung sendiri, bukan kunci resmi.",
+   "desc": "Soal dari tes online Crew Store Alfamart. Kunci dihitung sendiri, bukan kunci resmi. Soal bertanda merah muncul sama persis di Lembar Soal II.",
    "items": [
     {
      "n": 1,
@@ -19,7 +19,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Cari harga 1 kg: 225 ÷ 7,5 = 30.",
       "Kalikan dengan berat yang ditanya: 30 × 2,5 = 75."
      ],
-     "ingat": "Cari nilai untuk 1 satuan dulu, baru dikalikan."
+     "ingat": "Cari nilai untuk 1 satuan dulu, baru dikalikan.",
+     "cepat": "7,5 kg dibagi 3 jadi 2,5 kg. Jadi harganya juga tinggal dibagi 3: 225 ÷ 3 = 75.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 13 di Lembar Soal II"
+     }
     },
     {
      "n": 2,
@@ -31,7 +36,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Hitung total kerja, yaitu orang × hari: 4 × 7 = 28.",
       "Waktunya hanya setengah hari (0,5), jadi bagi total kerja dengan 0,5: 28 ÷ 0,5 = 56."
      ],
-     "ingat": "Orang dan hari berbanding terbalik: kalikan dulu untuk dapat total kerja, baru dibagi. Membagi dengan 0,5 sama dengan mengalikan 2."
+     "ingat": "Orang dan hari berbanding terbalik: kalikan dulu untuk dapat total kerja, baru dibagi. Membagi dengan 0,5 sama dengan mengalikan 2.",
+     "cepat": "Setengah hari itu 14 kali lebih cepat dari 7 hari (7 ÷ 0,5 = 14). Jadi orangnya dikali 14: 4 × 14 = 56.",
+     "tanda": {
+      "jenis": "sama",
+      "teks": "Sama persis di kedua tes (no. 12 di Lembar Soal II)"
+     }
     },
     {
      "n": 3,
@@ -43,7 +53,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Anggap satu cabang saluran dipakai satu keluarga, jadi ada 635 keluarga.",
       "Bagi seluruh air dengan jumlah keluarga: 12.065 ÷ 635 = 19."
      ],
-     "ingat": "Rata-rata = jumlah total ÷ banyaknya penerima."
+     "ingat": "Rata-rata = jumlah total ÷ banyaknya penerima.",
+     "cepat": "Tebak dulu: 635 × 20 = 12.700, sedikit lebih besar dari 12.065. Coba satu di bawahnya: 635 × 19 = 12.065. Pas.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 18 di Lembar Soal II"
+     }
     },
     {
      "n": 4,
@@ -55,7 +70,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Cari uangnya menjadi berapa kali lipat: 75 ÷ 15 = 5.",
       "Permennya juga 5 kali lipat: 5 × 6 = 30."
      ],
-     "ingat": "Jangan menulis jumlah uangnya sebagai jawaban. Yang ditanya jumlah permen."
+     "ingat": "Jangan menulis jumlah uangnya sebagai jawaban. Yang ditanya jumlah permen.",
+     "cepat": "Hitung berapa kali 15 masuk ke 75: 75 ÷ 15 = 5. Lalu 5 × 6 = 30.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 5 di Lembar Soal II"
+     }
     },
     {
      "n": 5,
@@ -67,7 +87,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Hitung luas dasar bak: 6 × 4 = 24.",
       "Bagi isi bak dengan luas dasarnya: 36 ÷ 24 = 1,5."
      ],
-     "ingat": "Dalam = isi ÷ (panjang × lebar)."
+     "ingat": "Dalam = isi ÷ (panjang × lebar).",
+     "cepat": "Cari angka yang kalau dikali 24 hasilnya 36: 24 × 1,5 = 36.",
+     "tanda": {
+      "jenis": "sama",
+      "teks": "Sama persis di kedua tes (no. 8 di Lembar Soal II)"
+     }
     },
     {
      "n": 6,
@@ -80,7 +105,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Hitung luas satu ubin: 0,8 × 0,6 = 0,48.",
       "Kalikan dengan jumlah ubin: 0,48 × 400 = 192."
      ],
-     "ingat": "1 m = 10 dm = 100 cm. Samakan satuan sebelum mengalikan."
+     "ingat": "1 m = 10 dm = 100 cm. Samakan satuan sebelum mengalikan.",
+     "cepat": "Hitung dalam desimeter supaya tanpa koma: 8 dm × 6 dm = 48 dm². Lalu 48 × 400 = 19.200 dm². Karena 1 m² = 100 dm², bagi 100: 19.200 ÷ 100 = 192.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 19 di Lembar Soal II"
+     }
     },
     {
      "n": 7,
@@ -95,7 +125,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Kalau 2 bagian = 800, maka 1 bagian: 800 ÷ 2 = 400.",
       "Uang semula terdiri dari 7 bagian: 400 × 7 = 2.800."
      ],
-     "ingat": "\"Sebanyak itu\" merujuk ke bagian yang diberikan ke Adik, bukan ke seluruh uang."
+     "ingat": "\"Sebanyak itu\" merujuk ke bagian yang diberikan ke Adik, bukan ke seluruh uang.",
+     "cepat": "Pakai \"bagian\": uang 7 bagian, Adik 1, Kakak 4, jadi sisanya 7 − 1 − 4 = 2 bagian. 2 bagian = 800, berarti 1 bagian 400, dan 7 bagian 2.800.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 16 di Lembar Soal II"
+     }
     },
     {
      "n": 8,
@@ -108,7 +143,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Harga satu coklat: 210 ÷ 70 = 3.",
       "Jumlahkan keduanya: 5 + 3 = 8."
      ],
-     "ingat": "Yang ditanya harga masing-masing 1 buah, bukan harga semuanya."
+     "ingat": "Yang ditanya harga masing-masing 1 buah, bukan harga semuanya.",
+     "cepat": "Bagi satu per satu: 500 ÷ 100 = 5 dan 210 ÷ 70 = 3. Jumlahkan: 5 + 3 = 8.",
+     "tanda": {
+      "jenis": "unik",
+      "teks": "Hanya ada di tes online"
+     }
     },
     {
      "n": 9,
@@ -119,7 +159,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "langkah": [
       "Bagi uang dengan jumlah orang: 920 ÷ 8 = 115."
      ],
-     "ingat": "Periksa ulang dengan perkalian: bagian tiap orang × jumlah orang harus kembali ke uang semula."
+     "ingat": "Periksa ulang dengan perkalian: bagian tiap orang × jumlah orang harus kembali ke uang semula.",
+     "cepat": "Bagi 2 tiga kali, karena 8 = 2 × 2 × 2: 920 ÷ 2 = 460, lalu 460 ÷ 2 = 230, lalu 230 ÷ 2 = 115.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 2 di Lembar Soal II"
+     }
     },
     {
      "n": 10,
@@ -132,7 +177,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Tambahkan ke uang awal: 2.100 + 18.000 = 20.100.",
       "Kurangi harga permen: 20.100 − 6.100 = 14.000."
      ],
-     "ingat": "Kata \"masing-masing\" berarti harus dikali jumlah orang yang memberi."
+     "ingat": "Kata \"masing-masing\" berarti harus dikali jumlah orang yang memberi.",
+     "cepat": "Hitung dalam ribuan supaya ringan: 2,1 + 18 − 6,1 = 14, jadi Rp 14.000.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 7 di Lembar Soal II"
+     }
     },
     {
      "n": 11,
@@ -146,7 +196,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Cari nilai 1%: 1.656 ÷ 92 = 18.",
       "Cari nilai 100%: 18 × 100 = 1.800."
      ],
-     "ingat": "Jangan menghitung persen dari jumlah yang lulus. Persennya dihitung dari seluruh orang yang datang."
+     "ingat": "Jangan menghitung persen dari jumlah yang lulus. Persennya dihitung dari seluruh orang yang datang.",
+     "cepat": "Yang memenuhi syarat 92%. Bagi 92 lalu kali 100: 1.656 ÷ 92 = 18, jadi 1.800. Cek: 8% dari 1.800 adalah 144, dan 1.800 − 144 = 1.656.",
+     "tanda": {
+      "jenis": "sama",
+      "teks": "Sama persis di kedua tes (no. 20 di Lembar Soal II)"
+     }
     },
     {
      "n": 12,
@@ -158,7 +213,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Jumlahkan jarak empat hari pertama: 70 + 85 + 130 + 50 = 335.",
       "Kurangkan dari jarak total: 500 − 335 = 165."
      ],
-     "ingat": "Jumlahkan dulu semua yang diketahui, baru dikurangkan dari total."
+     "ingat": "Jumlahkan dulu semua yang diketahui, baru dikurangkan dari total.",
+     "cepat": "Jumlahkan pasangan yang gampang dulu: 70 + 130 = 200 dan 85 + 50 = 135, jadi 335. Lalu 500 − 335 = 165.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 10 di Lembar Soal II"
+     }
     },
     {
      "n": 13,
@@ -171,7 +231,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Mundur lagi 1 meter: 1 − 1 = 0.",
       "Hasilnya 0, artinya Anda kembali ke titik semula. Jawabannya 0."
      ],
-     "ingat": "Yang ditanya jarak dari titik awal, bukan total langkah."
+     "ingat": "Yang ditanya jarak dari titik awal, bukan total langkah.",
+     "cepat": "Maju pakai plus, mundur pakai minus: 5 − 4 − 1 = 0.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 4 di Lembar Soal II"
+     }
     },
     {
      "n": 14,
@@ -182,7 +247,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "langkah": [
       "Bagi jarak dengan kecepatan: 534 ÷ 89 = 6."
      ],
-     "ingat": "Waktu = jarak ÷ kecepatan. Jarak = kecepatan × waktu."
+     "ingat": "Waktu = jarak ÷ kecepatan. Jarak = kecepatan × waktu.",
+     "cepat": "Bulatkan dulu: 89 hampir 90, dan 534 hampir 540. 540 ÷ 90 = 6. Cek: 89 × 6 = 534.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 3 di Lembar Soal II"
+     }
     },
     {
      "n": 15,
@@ -194,7 +264,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Tiga setengah jam ditulis 3,5 jam.",
       "Kalikan upah per jam dengan lama kerja: 62 × 3,5 = 217."
      ],
-     "ingat": "Setengah jam ditulis 0,5. Boleh juga dihitung terpisah: jam utuhnya dulu, lalu tambah setengah upah per jam."
+     "ingat": "Setengah jam ditulis 0,5. Boleh juga dihitung terpisah: jam utuhnya dulu, lalu tambah setengah upah per jam.",
+     "cepat": "Pecah jadi 3 jam dan setengah jam: 62 × 3 = 186, dan setengah jam 31. Jumlahkan: 186 + 31 = 217.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 6 di Lembar Soal II"
+     }
     },
     {
      "n": 16,
@@ -205,7 +280,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "langkah": [
       "Jumlahkan: 50 + 9 = 59."
      ],
-     "ingat": "Soal seperti ini mudah, jadi kerjakan cepat dan simpan waktu untuk soal lain."
+     "ingat": "Soal seperti ini mudah, jadi kerjakan cepat dan simpan waktu untuk soal lain.",
+     "cepat": "Tambah 10 lalu kurangi 1: 50 + 10 − 1 = 59.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 1 di Lembar Soal II"
+     }
     },
     {
      "n": 17,
@@ -217,7 +297,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Hitung untung seluruhnya: 7.500 − 4.500 = 3.000.",
       "Bagi dengan untung per ekor: 3.000 ÷ 600 = 5."
      ],
-     "ingat": "Untung = harga jual − harga beli."
+     "ingat": "Untung = harga jual − harga beli.",
+     "cepat": "Coret dua nol supaya mudah: untung 3.000 ÷ 600 sama dengan 30 ÷ 6 = 5.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 9 di Lembar Soal II"
+     }
     },
     {
      "n": 18,
@@ -232,7 +317,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Kalau 3 bagian = 450, maka 1 bagian: 450 ÷ 3 = 150.",
       "Uang semula terdiri dari 7 bagian: 150 × 7 = 1.050."
      ],
-     "ingat": "Uang sisa dibagi pembilang (angka atas), lalu dikali penyebut (angka bawah)."
+     "ingat": "Uang sisa dibagi pembilang (angka atas), lalu dikali penyebut (angka bawah).",
+     "cepat": "Pakai \"bagian\": uang 7 bagian, kertas 1, perangko 3, jadi sisanya 3 bagian. 3 bagian = 450, berarti 1 bagian 150, dan 7 bagian 1.050.",
+     "tanda": {
+      "jenis": "sama",
+      "teks": "Sama persis di kedua tes (no. 14 di Lembar Soal II)"
+     }
     },
     {
      "n": 19,
@@ -245,7 +335,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Tambahkan harga gula: 45 + 125 = 170.",
       "Kurangkan dari uang yang dibayarkan: 1.070 − 170 = 900."
      ],
-     "ingat": "Harga satuan harus dikali jumlah barang sebelum dijumlahkan."
+     "ingat": "Harga satuan harus dikali jumlah barang sebelum dijumlahkan.",
+     "cepat": "Belanja: 45 + 125 = 170. Kembalian: 1.070 − 170 = 900. Angka 70 di belakang saling menghapus, jadi cepat.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 11 di Lembar Soal II"
+     }
     },
     {
      "n": 20,
@@ -257,14 +352,19 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Kursi yang ada 321 dan yang kosong 12.",
       "Kursi yang terisi: 321 − 12 = 309."
      ],
-     "ingat": "Jumlah undangan tidak dipakai. Angka itu hanya pengecoh."
+     "ingat": "Jumlah undangan tidak dipakai. Angka itu hanya pengecoh.",
+     "cepat": "Abaikan angka 350 undangan, itu pengecoh. Yang hadir = kursi terisi: 321 − 12 = 309.",
+     "tanda": {
+      "jenis": "unik",
+      "teks": "Hanya ada di tes online"
+     }
     }
    ]
   },
   {
    "id": "2",
    "title": "Lembar Soal II",
-   "desc": "Soal dari foto lembar tes Kemampuan Diferensial, Soal II. Empat soalnya sama persis dengan tes online. Beberapa angka di foto kurang jelas, dan soal-soal itu diberi catatan di penjelasannya. Kunci dihitung sendiri, bukan kunci resmi.",
+   "desc": "Soal dari foto lembar tes Kemampuan Diferensial, Soal II. Empat soalnya sama persis dengan tes online. Beberapa angka di foto kurang jelas, dan soal-soal itu diberi catatan di penjelasannya. Kunci dihitung sendiri, bukan kunci resmi. Soal bertanda merah muncul sama persis di tes online.",
    "items": [
     {
      "n": 1,
@@ -275,7 +375,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "langkah": [
       "Jumlahkan: 47 + 8 = 55."
      ],
-     "ingat": "Soal seperti ini mudah, jadi kerjakan cepat dan simpan waktu untuk soal lain."
+     "ingat": "Soal seperti ini mudah, jadi kerjakan cepat dan simpan waktu untuk soal lain.",
+     "cepat": "Genapkan dulu: 47 + 3 = 50, sisa 5, jadi 55.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 16 di tes online"
+     }
     },
     {
      "n": 2,
@@ -286,7 +391,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "langkah": [
       "Bagi uang dengan jumlah orang: 420 ÷ 7 = 60."
      ],
-     "ingat": "Periksa ulang dengan perkalian: 60 × 7 = 420."
+     "ingat": "Periksa ulang dengan perkalian: 60 × 7 = 420.",
+     "cepat": "42 ÷ 7 = 6, tinggal tambahkan nol: 60.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 9 di tes online"
+     }
     },
     {
      "n": 3,
@@ -297,7 +407,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "langkah": [
       "Bagi jarak dengan kecepatan: 560 ÷ 70 = 8."
      ],
-     "ingat": "Waktu = jarak ÷ kecepatan. Jarak = kecepatan × waktu."
+     "ingat": "Waktu = jarak ÷ kecepatan. Jarak = kecepatan × waktu.",
+     "cepat": "Coret satu nol di atas dan bawah: 56 ÷ 7 = 8.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 14 di tes online"
+     }
     },
     {
      "n": 4,
@@ -308,7 +423,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "langkah": [
       "Maju 7 meter lalu mundur 4 meter: 7 − 4 = 3."
      ],
-     "ingat": "Yang ditanya jarak dari titik awal, bukan total langkah."
+     "ingat": "Yang ditanya jarak dari titik awal, bukan total langkah.",
+     "cepat": "Maju pakai plus, mundur pakai minus: 7 − 4 = 3.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 13 di tes online"
+     }
     },
     {
      "n": 5,
@@ -320,7 +440,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Cari harga satu batang: 60 ÷ 3 = 20.",
       "Bagi uang dengan harga satu batang: 100 ÷ 20 = 5."
      ],
-     "ingat": "Cari nilai untuk 1 satuan dulu. Angka 100 di foto kurang jelas. Kalau ternyata 180 rupiah, jawabannya 9 batang."
+     "ingat": "Cari nilai untuk 1 satuan dulu. Angka 100 di foto kurang jelas. Kalau ternyata 180 rupiah, jawabannya 9 batang.",
+     "cepat": "Harga satu batang: 60 ÷ 3 = 20. Uang 100 cukup untuk 100 ÷ 20 = 5 batang.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 4 di tes online"
+     }
     },
     {
      "n": 6,
@@ -331,7 +456,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "langkah": [
       "Kalikan upah per jam dengan lama kerja: 450 × 6 = 2.700."
      ],
-     "ingat": "Periksa jumlah nolnya. 450 × 6 hasilnya ribuan, bukan ratusan."
+     "ingat": "Periksa jumlah nolnya. 450 × 6 hasilnya ribuan, bukan ratusan.",
+     "cepat": "45 × 6 = 270, tinggal tambahkan nol: 2.700.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 15 di tes online"
+     }
     },
     {
      "n": 7,
@@ -343,7 +473,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Tambahkan uang yang diterima: 17.000 + 6.000 = 23.000.",
       "Kurangi uang yang dikeluarkan: 23.000 − 11.000 = 12.000."
      ],
-     "ingat": "Angka 6.000 di foto kurang jelas. Kalau ternyata Rp 6.500, jawabannya Rp 12.500."
+     "ingat": "Angka 6.000 di foto kurang jelas. Kalau ternyata Rp 6.500, jawabannya Rp 12.500.",
+     "cepat": "Hitung dalam ribuan: 17 + 6 − 11 = 12, jadi Rp 12.000.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 10 di tes online"
+     }
     },
     {
      "n": 8,
@@ -355,7 +490,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Hitung luas dasar bak: 6 × 4 = 24.",
       "Bagi isi bak dengan luas dasarnya: 36 ÷ 24 = 1,5."
      ],
-     "ingat": "Soal ini sama persis dengan soal di tes online. Dalam = isi ÷ (panjang × lebar)."
+     "ingat": "Soal ini sama persis dengan soal di tes online. Dalam = isi ÷ (panjang × lebar).",
+     "cepat": "Cari angka yang kalau dikali 24 hasilnya 36: 24 × 1,5 = 36.",
+     "tanda": {
+      "jenis": "sama",
+      "teks": "Sama persis di kedua tes (no. 5 di tes online)"
+     }
     },
     {
      "n": 9,
@@ -367,7 +507,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Hitung untung seluruhnya: 9.200 − 6.000 = 3.200.",
       "Bagi dengan untung per ekor: 3.200 ÷ 800 = 4."
      ],
-     "ingat": "Untung = harga jual − harga beli."
+     "ingat": "Untung = harga jual − harga beli.",
+     "cepat": "Untung total 3.200 dibagi 800. Coret dua nol: 32 ÷ 8 = 4.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 17 di tes online"
+     }
     },
     {
      "n": 10,
@@ -379,7 +524,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Jumlahkan jarak empat hari pertama: 80 + 60 + 140 + 40 = 320.",
       "Kurangkan dari jarak total: 520 − 320 = 200."
      ],
-     "ingat": "Angka di foto kurang jelas. Kalau totalnya 500 km dan hari kedua 65 km, jawabannya 175 km."
+     "ingat": "Angka di foto kurang jelas. Kalau totalnya 500 km dan hari kedua 65 km, jawabannya 175 km.",
+     "cepat": "Pasangkan yang gampang: 80 + 40 = 120 dan 60 + 140 = 200, total 320. Lalu 520 − 320 = 200.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 12 di tes online"
+     }
     },
     {
      "n": 11,
@@ -392,7 +542,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Tambahkan harga gula: 75 + 150 = 225.",
       "Kurangkan dari uang yang dibayarkan: 1.000 − 225 = 775."
      ],
-     "ingat": "Harga satuan dikali jumlah barang dulu. Angka di soal ini di foto kurang jelas, jadi cocokkan lagi dengan kertas aslinya."
+     "ingat": "Harga satuan dikali jumlah barang dulu. Angka di soal ini di foto kurang jelas, jadi cocokkan lagi dengan kertas aslinya.",
+     "cepat": "Telur: 3 × 25 = 75. Belanja: 75 + 150 = 225. Kembalian: 1.000 − 225 = 775.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 19 di tes online"
+     }
     },
     {
      "n": 12,
@@ -404,7 +559,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Hitung total kerja, yaitu orang × hari: 4 × 7 = 28.",
       "Waktunya hanya setengah hari (0,5), jadi bagi total kerja dengan 0,5: 28 ÷ 0,5 = 56."
      ],
-     "ingat": "Soal ini sama persis dengan soal di tes online. Membagi dengan 0,5 sama dengan mengalikan 2."
+     "ingat": "Soal ini sama persis dengan soal di tes online. Membagi dengan 0,5 sama dengan mengalikan 2.",
+     "cepat": "Setengah hari itu 14 kali lebih cepat dari 7 hari (7 ÷ 0,5 = 14). Jadi orangnya dikali 14: 4 × 14 = 56.",
+     "tanda": {
+      "jenis": "sama",
+      "teks": "Sama persis di kedua tes (no. 2 di tes online)"
+     }
     },
     {
      "n": 13,
@@ -416,7 +576,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Cari harga 1 kg: 1.200 ÷ 7,5 = 160.",
       "Kalikan dengan berat yang ditanya: 160 × 2,5 = 400."
      ],
-     "ingat": "Cara cepat: 2,5 kg itu sepertiga dari 7,5 kg, jadi harganya 1.200 ÷ 3 = 400."
+     "ingat": "Cara cepat: 2,5 kg itu sepertiga dari 7,5 kg, jadi harganya 1.200 ÷ 3 = 400.",
+     "cepat": "7,5 kg dibagi 3 jadi 2,5 kg. Jadi harganya juga tinggal dibagi 3: 1.200 ÷ 3 = 400.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 1 di tes online"
+     }
     },
     {
      "n": 14,
@@ -431,7 +596,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Kalau 3 bagian = 450, maka 1 bagian: 450 ÷ 3 = 150.",
       "Uang semula terdiri dari 7 bagian: 150 × 7 = 1.050."
      ],
-     "ingat": "Soal ini sama persis dengan soal di tes online. Uang sisa dibagi pembilang (angka atas), lalu dikali penyebut (angka bawah)."
+     "ingat": "Soal ini sama persis dengan soal di tes online. Uang sisa dibagi pembilang (angka atas), lalu dikali penyebut (angka bawah).",
+     "cepat": "Pakai \"bagian\": uang 7 bagian, kertas 1, perangko 3, jadi sisanya 3 bagian. 3 bagian = 450, berarti 1 bagian 150, dan 7 bagian 1.050.",
+     "tanda": {
+      "jenis": "sama",
+      "teks": "Sama persis di kedua tes (no. 18 di tes online)"
+     }
     },
     {
      "n": 15,
@@ -443,7 +613,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Cari harga 1 kg: 1.800 ÷ 1,5 = 1.200.",
       "Bagi uang dengan harga 1 kg: 4.200 ÷ 1.200 = 3,5."
      ],
-     "ingat": "Yang ditanya berat menteganya, bukan harganya."
+     "ingat": "Yang ditanya berat menteganya, bukan harganya.",
+     "cepat": "Harga 1 kg: 1.800 ÷ 1,5 = 1.200. Lalu 4.200 ÷ 1.200, coret dua nol jadi 42 ÷ 12 = 3,5.",
+     "tanda": {
+      "jenis": "unik",
+      "teks": "Hanya ada di Lembar Soal II"
+     }
     },
     {
      "n": 16,
@@ -458,7 +633,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Kalau 4 bagian = 800, maka 1 bagian: 800 ÷ 4 = 200.",
       "Uang semula terdiri dari 7 bagian: 200 × 7 = 1.400."
      ],
-     "ingat": "\"Sebanyak itu\" merujuk ke bagian yang diberikan ke A, bukan ke seluruh uang."
+     "ingat": "\"Sebanyak itu\" merujuk ke bagian yang diberikan ke A, bukan ke seluruh uang.",
+     "cepat": "Pakai \"bagian\": uang 7 bagian, A 1, B 2, jadi sisanya 4 bagian. 4 bagian = 800, berarti 1 bagian 200, dan 7 bagian 1.400.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 7 di tes online"
+     }
     },
     {
      "n": 17,
@@ -473,7 +653,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Waktu saat cerah: 120 ÷ 60 = 2.",
       "Jumlahkan: 5 + 2 = 7."
      ],
-     "ingat": "\"Lima sepersembilan\" artinya 5/9. Jangan merata-ratakan kecepatan 30 dan 60, karena hasilnya akan salah."
+     "ingat": "\"Lima sepersembilan\" artinya 5/9. Jangan merata-ratakan kecepatan 30 dan 60, karena hasilnya akan salah.",
+     "cepat": "Sepersembilan dari 270 itu 30. Kabut 5 bagian = 150 km, cerah 4 bagian = 120 km. Waktunya: 150 ÷ 30 = 5 dan 120 ÷ 60 = 2, total 7 jam.",
+     "tanda": {
+      "jenis": "unik",
+      "teks": "Hanya ada di Lembar Soal II"
+     }
     },
     {
      "n": 18,
@@ -485,7 +670,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Anggap satu cabang saluran dipakai satu keluarga, jadi ada 526 keluarga.",
       "Bagi seluruh air dengan jumlah keluarga: 8.416 ÷ 526 = 16."
      ],
-     "ingat": "Kalau pembaginya besar, tebak dulu: 526 × 10 = 5.260 dan 526 × 20 = 10.520, jadi jawabannya di antara 10 dan 20."
+     "ingat": "Kalau pembaginya besar, tebak dulu: 526 × 10 = 5.260 dan 526 × 20 = 10.520, jadi jawabannya di antara 10 dan 20.",
+     "cepat": "Lihat angka terakhir: 6 × 6 = 36, berakhiran 6 seperti 8.416. Coba 526 × 16 = 8.416. Pas.",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 3 di tes online"
+     }
     },
     {
      "n": 19,
@@ -498,7 +688,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Hitung luas satu ubin: 0,7 × 0,4 = 0,28.",
       "Kalikan dengan jumlah ubin: 0,28 × 500 = 140."
      ],
-     "ingat": "Samakan satuan dulu. Angka lebar ubin di foto kurang jelas. Kalau ternyata 60 cm, jawabannya 210 m²."
+     "ingat": "Samakan satuan dulu. Angka lebar ubin di foto kurang jelas. Kalau ternyata 60 cm, jawabannya 210 m².",
+     "cepat": "Hitung dalam desimeter supaya tanpa koma: 7 dm × 4 dm = 28 dm². Lalu 28 × 500 = 14.000 dm², bagi 100 jadi 140 m².",
+     "tanda": {
+      "jenis": "tipe",
+      "teks": "Tipe sama dengan no. 6 di tes online"
+     }
     },
     {
      "n": 20,
@@ -512,8 +707,40 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Cari nilai 1%: 1.656 ÷ 92 = 18.",
       "Cari nilai 100%: 18 × 100 = 1.800."
      ],
-     "ingat": "Soal ini sama persis dengan soal di tes online. Persennya dihitung dari seluruh orang yang datang, bukan dari yang memenuhi syarat."
+     "ingat": "Soal ini sama persis dengan soal di tes online. Persennya dihitung dari seluruh orang yang datang, bukan dari yang memenuhi syarat.",
+     "cepat": "Yang memenuhi syarat 92%. Bagi 92 lalu kali 100: 1.656 ÷ 92 = 18, jadi 1.800. Cek: 8% dari 1.800 adalah 144, dan 1.800 − 144 = 1.656.",
+     "tanda": {
+      "jenis": "sama",
+      "teks": "Sama persis di kedua tes (no. 11 di tes online)"
+     }
     }
+   ]
+  }
+ ],
+ "panduan": [
+  {
+   "judul": "Soal yang sama persis di kedua tes",
+   "poin": [
+    "Bak 6 m × 4 m, isinya 36 m³. Dalamnya 1,5 m.",
+    "4 orang menggali selokan 7 hari, berapa orang untuk setengah hari. Jawabannya 56 orang.",
+    "Sepertujuh uang untuk kertas, tiga kali lipatnya untuk perangko, sisa Rp 450. Uang semula Rp 1.050.",
+    "1.656 pemuda memenuhi syarat, 8% tidak. Yang datang 1.800 orang.",
+    "16 soal lainnya tipenya sama, hanya angkanya yang beda. Jadi kuasai caranya, bukan hafalkan angkanya."
+   ]
+  },
+  {
+   "judul": "Supaya gampang mengerjakannya",
+   "poin": [
+    "Baca kalimat terakhir dulu, yaitu yang ditanyakan. Setelah itu baru lihat angkanya.",
+    "Cari nilai untuk 1 satuan dulu: 1 kg, 1 orang, 1 jam, atau 1 bagian. Sisanya tinggal dikali.",
+    "Samakan satuan sebelum menghitung: dm dan cm jadi meter, menit jadi jam.",
+    "Pecahan uang lebih gampang pakai \"bagian\". Sepertujuh berarti uangnya 7 bagian, lalu hitung sisanya berapa bagian.",
+    "Coret nol yang sama di atas dan bawah: 3.200 ÷ 800 sama dengan 32 ÷ 8.",
+    "Angka sulit dibulatkan dulu untuk menebak, lalu dicek dengan perkalian: 534 ÷ 89 kira-kira 540 ÷ 90 = 6, dan 89 × 6 = 534.",
+    "Membagi dengan setengah sama dengan mengalikan 2.",
+    "Kalau ada angka yang tidak dipakai, misalnya jumlah undangan, itu pengecoh.",
+    "Kerjakan yang gampang dulu. Soal yang bikin macet dilewati, nanti kembali lagi.",
+    "Coret-coret di kertas, jangan dihitung di kepala. Dan cek apakah jawabannya masuk akal."
    ]
   }
  ]

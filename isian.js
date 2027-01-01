@@ -34,6 +34,7 @@
   function penjelasan(it) {
     return '<div class="qz-pjl is-pjl"><p>' + esc(it.ide) + "</p><b>Cara menghitung</b>" +
       (it.langkah.length > 1 ? "<ol>" + it.langkah.map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("") + "</ol>" : "<p>" + esc(it.langkah[0]) + "</p>") +
+      (it.cepat ? '<p class="is-cepat"><b>Cara cepat:</b> ' + esc(it.cepat) + "</p>" : "") +
       '<p class="is-ingat"><b>Ingat:</b> ' + esc(it.ingat) + "</p></div>";
   }
   function kode() { return bank.key + ":" + st.paket.id; }
@@ -60,9 +61,12 @@
         '<p class="meta">Benar ' + benar + " dari " + tot + " soal · batas lulus latihan " + LULUS + "</p>" +
         '<div class="qz-row" style="justify-content:center;margin-top:16px"><button type="button" class="btn" data-act="ulang">Ulangi tes</button></div></section>';
     }
+    (bank.panduan || []).forEach(function (c) {
+      h += '<section class="es-card"><b>' + esc(c.judul) + '</b><ul class="hr-poin">' + c.poin.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></section>";
+    });
     p.items.forEach(function (it) {
       var v = st.isi[it.n] || "", ok = cocok(v, it.a);
-      h += '<article class="q"><div class="qh"><span class="num">' + it.n + '.</span><div class="qbody"><label class="qt" for="is' + it.n + '">' + esc(it.q) + "</label>";
+      h += '<article class="q"><div class="qh"><span class="num">' + it.n + '.</span><div class="qbody">' + (it.tanda ? '<span class="is-tanda ' + esc(it.tanda.jenis) + '">' + esc(it.tanda.teks) + "</span>" : "") + '<label class="qt" for="is' + it.n + '">' + esc(it.q) + "</label>";
       if (!belajar) {
         h += '<input class="is-in' + (st.kirim ? (ok ? " ok" : " no") : "") + '" id="is' + it.n + '" data-n="' + it.n + '" type="text" inputmode="text" autocomplete="off" placeholder="Jawaban Anda" value="' + esc(v) + '"' + (st.kirim ? " readonly" : "") + ">";
       }
