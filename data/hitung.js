@@ -384,7 +384,7 @@ window.BANK=window.BANK||{};BANK["hitung"]={
   {
    "id": "2",
    "title": "Lembar Soal II",
-   "desc": "Soal dari foto lembar tes Kemampuan Diferensial, Soal II. Empat soalnya sama persis dengan tes online. Beberapa angka di foto kurang jelas, dan soal-soal itu diberi catatan di penjelasannya. Kunci dihitung sendiri, bukan kunci resmi. Soal bertanda merah muncul sama persis di tes online.",
+   "desc": "Soal dari lembar tes Kemampuan Diferensial, Soal II. Kunci dihitung sendiri, bukan kunci resmi. Soal bertanda merah muncul sama persis di tes online.",
    "items": [
     {
      "n": 1,
@@ -456,56 +456,56 @@ window.BANK=window.BANK||{};BANK["hitung"]={
     },
     {
      "n": 5,
-     "q": "Berapa batang rokok dapat saudara beli dengan uang 100 rupiah kalau dengan uang 60 rupiah saudara mendapat tiga batang?",
-     "a": 5,
+     "q": "Berapa batang rokok dapat saudara beli dengan uang 180 rupiah kalau dengan uang 60 rupiah saudara mendapat tiga batang?",
+     "a": 9,
      "sat": "batang",
      "ide": "Cari dulu harga satu batang, lalu lihat uangnya cukup untuk berapa batang.",
      "langkah": [
       "Cari harga satu batang: 60 ÷ 3 = 20.",
-      "Bagi uang dengan harga satu batang: 100 ÷ 20 = 5."
+      "Bagi uang dengan harga satu batang: 180 ÷ 20 = 9."
      ],
-     "ingat": "Cari nilai untuk 1 satuan dulu. Angka 100 di foto kurang jelas. Kalau ternyata 180 rupiah, jawabannya 9 batang.",
-     "cepat": "Harga satu batang: 60 ÷ 3 = 20. Uang 100 cukup untuk 100 ÷ 20 = 5 batang.",
+     "ingat": "Cari nilai untuk 1 satuan dulu, baru dikalikan atau dibagi.",
+     "cepat": "180 itu 3 kali 60, jadi rokoknya juga 3 kali lipat: 3 × 3 = 9.",
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 4 di tes online"
      },
-     "singkat": "Rp 60 dapat 3, berarti 1 batang Rp 20. Uang 100 dapat 100 ÷ 20 = 5."
+     "singkat": "180 itu 3 kali 60, jadi rokoknya 3 × 3 = 9."
     },
     {
      "n": 6,
-     "q": "Kalau seorang mendapat uang Rp. 450,- dalam satu jam, berapa upahnya dalam 6 jam?",
-     "a": 2700,
+     "q": "Kalau seorang mendapat uang Rp. 450,- dalam satu jam, berapa upahnya dalam 5 jam?",
+     "a": 2250,
      "sat": "Rp",
      "ide": "Upah total = upah per jam × lama kerja.",
      "langkah": [
-      "Kalikan upah per jam dengan lama kerja: 450 × 6 = 2.700."
+      "Kalikan upah per jam dengan lama kerja: 450 × 5 = 2.250."
      ],
-     "ingat": "Periksa jumlah nolnya. 450 × 6 hasilnya ribuan, bukan ratusan.",
-     "cepat": "45 × 6 = 270, tinggal tambahkan nol: 2.700.",
+     "ingat": "Kali 5 sama dengan kali 10 lalu dibagi 2.",
+     "cepat": "Kali 5 sama dengan kali 10 lalu dibagi 2: 450 × 10 = 4.500, dibagi 2 jadi 2.250.",
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 15 di tes online"
      },
-     "singkat": "45 × 6 = 270, tambah nol: 2.700."
+     "singkat": "450 × 10 = 4.500, lalu dibagi 2 jadi 2.250."
     },
     {
      "n": 7,
-     "q": "Amat mempunyai Rp. 17.000,-. Ia menerima lagi Rp. 6.000,- dan mengeluarkan Rp. 11.000,-. Berapakah uang Amat sekarang?",
-     "a": 12000,
+     "q": "Amat mempunyai Rp. 17.000,-. Ia menerima lagi Rp. 6.500,- dan mengeluarkan Rp. 11.000,-. Berapakah uang Amat sekarang?",
+     "a": 12500,
      "sat": "Rp",
      "ide": "Uang yang diterima ditambahkan, uang yang dikeluarkan dikurangkan.",
      "langkah": [
-      "Tambahkan uang yang diterima: 17.000 + 6.000 = 23.000.",
-      "Kurangi uang yang dikeluarkan: 23.000 − 11.000 = 12.000."
+      "Tambahkan uang yang diterima: 17.000 + 6.500 = 23.500.",
+      "Kurangi uang yang dikeluarkan: 23.500 − 11.000 = 12.500."
      ],
-     "ingat": "Angka 6.000 di foto kurang jelas. Kalau ternyata Rp 6.500, jawabannya Rp 12.500.",
-     "cepat": "Hitung dalam ribuan: 17 + 6 − 11 = 12, jadi Rp 12.000.",
+     "ingat": "Uang yang diterima ditambah, uang yang dikeluarkan dikurang.",
+     "cepat": "Hitung dalam ribuan: 17 + 6,5 − 11 = 12,5, jadi Rp 12.500.",
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 10 di tes online"
      },
-     "singkat": "Hitung dalam ribuan: 17 + 6 − 11 = 12. Jadi Rp 12.000."
+     "singkat": "Hitung dalam ribuan: 17 + 6,5 − 11 = 12,5. Jadi Rp 12.500."
     },
     {
      "n": 8,
@@ -545,21 +545,21 @@ window.BANK=window.BANK||{};BANK["hitung"]={
     },
     {
      "n": 10,
-     "q": "Seorang pengendara sepeda motor menempuh jarak 520 km dalam waktu 5 hari. Hari pertama ia menempuh 80 km, hari kedua 60 km, hari ketiga 140 km, dan hari keempat 40 km. Berapa kilometerkah yang ditempuhnya pada hari kelima?",
-     "a": 200,
+     "q": "Seorang pengendara sepeda motor menempuh jarak 500 km dalam waktu 5 hari. Hari pertama ia menempuh 80 km. Hari kedua 65 km. Hari ketiga 140 km. Dan hari keempat 40 km. Berapa kilometerkah yang ditempuhnya pada hari kelima?",
+     "a": 175,
      "sat": "km",
      "ide": "Jarak hari kelima adalah jarak total dikurangi jarak yang sudah ditempuh selama empat hari.",
      "langkah": [
-      "Jumlahkan jarak empat hari pertama: 80 + 60 + 140 + 40 = 320.",
-      "Kurangkan dari jarak total: 520 − 320 = 200."
+      "Jumlahkan jarak empat hari pertama: 80 + 65 + 140 + 40 = 325.",
+      "Kurangkan dari jarak total: 500 − 325 = 175."
      ],
-     "ingat": "Angka di foto kurang jelas. Kalau totalnya 500 km dan hari kedua 65 km, jawabannya 175 km.",
-     "cepat": "Pasangkan yang gampang: 80 + 40 = 120 dan 60 + 140 = 200, total 320. Lalu 520 − 320 = 200.",
+     "ingat": "Jumlahkan semua yang diketahui dulu, baru dikurangkan dari total.",
+     "cepat": "Pasangkan yang gampang: 80 + 40 = 120 dan 65 + 140 = 205, total 325. Lalu 500 − 325 = 175.",
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 12 di tes online"
      },
-     "singkat": "80 + 40 = 120 dan 60 + 140 = 200, total 320. Sisanya 520 − 320 = 200."
+     "singkat": "80 + 40 = 120 dan 65 + 140 = 205, total 325. Sisanya 500 − 325 = 175."
     },
     {
      "n": 11,
@@ -572,7 +572,7 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "Tambahkan harga gula: 75 + 150 = 225.",
       "Kurangkan dari uang yang dibayarkan: 1.000 − 225 = 775."
      ],
-     "ingat": "Harga satuan dikali jumlah barang dulu. Angka di soal ini di foto kurang jelas, jadi cocokkan lagi dengan kertas aslinya.",
+     "ingat": "Harga satuan dikali jumlah barang dulu, baru dijumlahkan.",
      "cepat": "Telur: 3 × 25 = 75. Belanja: 75 + 150 = 225. Kembalian: 1.000 − 225 = 775.",
      "tanda": {
       "jenis": "tipe",
@@ -582,7 +582,7 @@ window.BANK=window.BANK||{};BANK["hitung"]={
     },
     {
      "n": 12,
-     "q": "Empat orang menggali selokan air selesai 7 hari. Berapa orang yang diperlukan untuk menggali selokan itu dalam setengah hari?",
+     "q": "Empat orang menggali selokan air selama 7 hari. Berapa orang yang diperlukan untuk menggali selokan itu dalam setengah hari?",
      "a": 56,
      "sat": "orang",
      "ide": "Makin sedikit waktunya, makin banyak orang yang dibutuhkan. Total pekerjaannya tetap sama.",
@@ -678,24 +678,24 @@ window.BANK=window.BANK||{};BANK["hitung"]={
     },
     {
      "n": 17,
-     "q": "Sebuah mobil berjalan dengan kecepatan rata-rata 30 km/jam dalam cuaca berkabut, dan di hari terang cuaca rata-rata 60 km/jam. Berapa lama waktu yang dibutuhkan untuk jarak sepanjang 270 km kalau lima sepersembilan dari perjalanan itu ditimpa kabut?",
-     "a": 7,
+     "q": "Sebuah mobil berjalan dengan kecepatan rata-rata 30 km/jam dalam cuaca berkabut, dan di hari terang cuaca rata-rata 80 km/jam. Berapa lama waktu yang dibutuhkan untuk jarak sepanjang 270 km kalau lima sepersembilan dari perjalanan itu ditimpa kabut?",
+     "a": 6.5,
      "sat": "jam",
      "ide": "Perjalanan dibagi dua bagian dengan kecepatan berbeda. Hitung waktunya masing-masing, lalu jumlahkan.",
      "langkah": [
       "Jarak yang berkabut: 270 × 5 ÷ 9 = 150.",
       "Sisa jarak yang cerah: 270 − 150 = 120.",
       "Waktu saat berkabut: 150 ÷ 30 = 5.",
-      "Waktu saat cerah: 120 ÷ 60 = 2.",
-      "Jumlahkan: 5 + 2 = 7."
+      "Waktu saat cerah: 120 ÷ 80 = 1,5.",
+      "Jumlahkan: 5 + 1,5 = 6,5."
      ],
-     "ingat": "\"Lima sepersembilan\" artinya 5/9. Jangan merata-ratakan kecepatan 30 dan 60, karena hasilnya akan salah.",
-     "cepat": "Sepersembilan dari 270 itu 30. Kabut 5 bagian = 150 km, cerah 4 bagian = 120 km. Waktunya: 150 ÷ 30 = 5 dan 120 ÷ 60 = 2, total 7 jam.",
+     "ingat": "\"Lima sepersembilan\" artinya 5/9. Jangan merata-ratakan kecepatan 30 dan 80, karena hasilnya akan salah.",
+     "cepat": "Sepersembilan dari 270 itu 30. Kabut 5 bagian = 150 km, cerah 4 bagian = 120 km. Waktunya 150 ÷ 30 = 5 dan 120 ÷ 80 = 1,5, total 6,5 jam.",
      "tanda": {
       "jenis": "unik",
       "teks": "Hanya ada di Lembar Soal II"
      },
-     "singkat": "Yang berkabut 5/9 dari 270 km, yaitu 150 km, sisanya 120 km cerah. Waktunya 150 ÷ 30 = 5 jam dan 120 ÷ 60 = 2 jam. Total 7 jam."
+     "singkat": "Yang berkabut 5/9 dari 270 km, yaitu 150 km, sisanya 120 km cerah. Waktunya 150 ÷ 30 = 5 jam dan 120 ÷ 80 = 1,5 jam. Total 6,5 jam."
     },
     {
      "n": 18,
@@ -717,22 +717,22 @@ window.BANK=window.BANK||{};BANK["hitung"]={
     },
     {
      "n": 19,
-     "q": "Seorang tukang untuk membuat jalan harus memasang ubin yang panjangnya 7 dm (desimeter) dan lebarnya 40 cm (centimeter). Ia membutuhkan 500 buah ubin. Berapa meter persegikah luas jalan itu?",
-     "a": 140,
+     "q": "Seorang tukang untuk membuat jalan harus memasang ubin yang panjangnya 7 dm (desimeter) dan lebarnya 50 cm (centimeter). Ia membutuhkan 500 buah ubin. Berapa meter persegikah luas jalan itu?",
+     "a": 175,
      "sat": "m²",
      "ide": "Luas seluruhnya = luas satu ubin × jumlah ubin. Karena yang ditanya meter persegi, ukurannya diubah ke meter dulu.",
      "langkah": [
-      "Ubah ukuran ubin ke meter: 7 dm menjadi 0,7 m dan 40 cm menjadi 0,4 m.",
-      "Hitung luas satu ubin: 0,7 × 0,4 = 0,28.",
-      "Kalikan dengan jumlah ubin: 0,28 × 500 = 140."
+      "Ubah ukuran ubin ke meter: 7 dm menjadi 0,7 m dan 50 cm menjadi 0,5 m.",
+      "Hitung luas satu ubin: 0,7 × 0,5 = 0,35.",
+      "Kalikan dengan jumlah ubin: 0,35 × 500 = 175."
      ],
-     "ingat": "Samakan satuan dulu. Angka lebar ubin di foto kurang jelas. Kalau ternyata 60 cm, jawabannya 210 m².",
-     "cepat": "Hitung dalam desimeter supaya tanpa koma: 7 dm × 4 dm = 28 dm². Lalu 28 × 500 = 14.000 dm², bagi 100 jadi 140 m².",
+     "ingat": "Samakan satuan dulu sebelum mengalikan. 1 m = 10 dm = 100 cm.",
+     "cepat": "Hitung dalam desimeter supaya tanpa koma: 7 dm × 5 dm = 35 dm². Lalu 35 × 500 = 17.500 dm², bagi 100 jadi 175 m².",
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 6 di tes online"
      },
-     "singkat": "Satu ubin 7 dm × 4 dm = 28 dm². Kali 500 ubin jadi 14.000 dm², coret dua nol: 140 m²."
+     "singkat": "Satu ubin 7 dm × 5 dm = 35 dm². Kali 500 ubin jadi 17.500 dm², coret dua nol: 175 m²."
     },
     {
      "n": 20,
