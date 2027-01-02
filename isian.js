@@ -102,7 +102,7 @@
       var skor = Math.round(benar / tot * 100), lulus = skor >= LULUS;
       h += '<section class="qz-card qz-hasil" role="status"><div class="qz-ikon ' + (lulus ? "ok" : "no") + '" aria-hidden="true">' + (lulus ? "✓" : "✕") + "</div>" +
         '<h2 style="margin:10px 0 0">' + (lulus ? "Lulus!" : "Belum lulus") + '</h2><p class="qz-skor">' + skor + "</p>" +
-        '<p class="meta">Benar ' + benar + " dari " + tot + " soal · batas lulus latihan " + LULUS + "</p>" +
+        '<p class="meta">Benar ' + benar + " dari " + tot + " soal · batas lulus latihan " + LULUS + "</p>" + waktuHtml() +
         '<div class="qz-row" style="justify-content:center;margin-top:16px"><button type="button" class="btn" data-act="ulang">Ulangi tes</button></div></section>';
     }
     (bank.panduan || []).forEach(function (c) {
@@ -124,7 +124,7 @@
       h += "</div></div></article>";
     });
     if (pg) h += '<button type="button" class="btn qz-next" data-act="pg-ulang">Ulangi semua</button>';
-    else if (!belajar && !st.kirim) h += '<button type="button" class="btn qz-next" data-act="reset-isi">Reset progress</button>';
+    else if (!belajar && !st.kirim) h += '<div class="is-aksi"><button type="button" class="btn qz-next" data-act="kirim">Kirim jawaban</button><button type="button" class="btn ghost qz-next" data-act="reset-isi">Reset progress</button></div>';
     app.innerHTML = h;
     hitungIsi();
   }
@@ -160,7 +160,7 @@
     }, 500);
   }
   function tmAksi(act) {
-    if (act === "tm-mulai") st.tm = { jalan: true, end: Date.now() + DURASI, sisa: DURASI };
+    if (act === "tm-mulai") { st.tm = { jalan: true, end: Date.now() + DURASI, sisa: DURASI }; st.mulai = Date.now(); simpan(); }
     else if (act === "tm-jeda") {
       if (st.tm.jalan) { st.tm.sisa = tmSisa(); st.tm.jalan = false; }
       else { st.tm.end = Date.now() + st.tm.sisa; st.tm.jalan = true; }
@@ -196,11 +196,21 @@
     out.textContent = ok ? "✓ Benar" : "✕ Salah";
   }
   function pgSimpan() { save("pg:" + kode(), st.pg); }
-  function simpan() { save("isian:" + kode(), { isi: st.isi, kirim: st.kirim }); }
+  function simpan() { save("isian:" + kode(), { isi: st.isi, kirim: st.kirim, mulai: st.mulai, waktu: st.waktu }); }
+  function durasi(ms) {
+    var s = Math.max(0, Math.round(ms / 1000)), m = Math.floor(s / 60), d = s % 60;
+    return (m ? m + " menit " : "") + (d || !m ? d + " detik" : "").trim();
+  }
+  function waktuHtml() {
+    var w = st.waktu;
+    if (!w || w.pakai == null) return "";
+    return '<div class="is-waktu"><div><span>Waktu dipakai</span><b>' + durasi(w.pakai) + "</b></div>" +
+      "<div><span>Sisa waktu</span><b>" + (w.sisa == null ? "Timer tidak dinyalakan" : w.habis ? "Habis" : durasi(w.sisa)) + "</b></div></div>";
+  }
   function buka(id) {
     st.paket = bank.paket.filter(function (x) { return x.id === id; })[0] || bank.paket[0];
     var d = load("isian:" + kode()) || {};
-    st.isi = d.isi || {}; st.kirim = !!d.kirim;
+    st.isi = d.isi || {}; st.kirim = !!d.kirim; st.mulai = d.mulai || null; st.waktu = d.waktu || null;
     st.pg = load("pg:" + kode()) || { j: {}, first: {} };
     st.tm = load("timer:" + kode());
     if (st.tm && st.tm.jalan && st.tm.end - Date.now() <= 0) { st.tm.jalan = false; st.tm.sisa = 0; st.tm.habis = true; }
@@ -234,11 +244,16 @@
     else if (t.getAttribute("data-act") === "kirim") {
       var tot = st.paket.items.length, kosong = tot - hitungIsi();
       if (kosong && !window.confirm(kosong + " soal belum dijawab. Kirim sekarang?")) return;
+      if (st.tm) {
+        var sisa = tmSisa();
+        st.waktu = { pakai: DURASI - sisa, sisa: sisa, habis: !!st.tm.habis };
+        st.tm = null; tmSimpan(); tmDetak();
+      } else st.waktu = { pakai: st.mulai ? Date.now() - st.mulai : null, sisa: null };
       st.kirim = true; simpan();
       var benar = st.paket.items.filter(function (it) { return cocok(st.isi[it.n], it.a); }).length;
       var skor = Math.round(benar / tot * 100), best = load("isian-terbaik:" + kode());
       if (best == null || skor > best) save("isian-terbaik:" + kode(), skor);
-    } else { st.isi = {}; st.kirim = false; simpan(); st.tm = null; tmSimpan(); tmDetak(); }
+    } else { st.isi = {}; st.kirim = false; st.mulai = null; st.waktu = null; simpan(); st.tm = null; tmSimpan(); tmDetak(); }
     gambar();
     window.scrollTo(0, 0);
   }
@@ -258,6 +273,7 @@
       var n = e.target.getAttribute("data-n"), out = app.querySelector("#ih" + n);
       e.target.classList.remove("ok", "no"); if (out) { out.textContent = ""; out.className = "is-hasil"; }
       st.isi[n] = e.target.value;
+      if (!st.mulai && e.target.value) st.mulai = Date.now();
       simpan(); hitungIsi();
     };
     gambar();

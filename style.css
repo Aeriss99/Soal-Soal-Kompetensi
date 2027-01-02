@@ -366,3 +366,8 @@ label.qt { display: block; }
 .is-tm-btn:hover { border-color: var(--ok-line); }
 .is-tm-habis { border-color: var(--bad); background: var(--bad-bg); }
 .is-tm-habis b { color: var(--bad); }
+.is-aksi { display: grid; gap: 10px; }
+.is-waktu { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px auto 0; max-width: 360px; }
+.is-waktu div { padding: 10px; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; }
+.is-waktu span { display: block; font-size: 12px; color: var(--muted); }
+.is-waktu b { font-size: 15px; font-variant-numeric: tabular-nums; }
