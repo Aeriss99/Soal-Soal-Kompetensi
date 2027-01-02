@@ -24,7 +24,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 13 di Lembar Soal II"
-     }
+     },
+     "singkat": "2,5 kg itu sepertiga dari 7,5 kg, jadi harganya 225 ÷ 3 = 75."
     },
     {
      "n": 2,
@@ -41,7 +42,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 12 di Lembar Soal II)"
-     }
+     },
+     "singkat": "Setengah hari itu 14 kali lebih cepat dari 7 hari, jadi orangnya 4 × 14 = 56."
     },
     {
      "n": 3,
@@ -58,7 +60,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 18 di Lembar Soal II"
-     }
+     },
+     "singkat": "Tebak angka bulat: 635 × 20 = 12.700, kebesaran sedikit. Kurangi satu kali 635 jadi 12.065, pas. Jadi 19."
     },
     {
      "n": 4,
@@ -75,7 +78,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 5 di Lembar Soal II"
-     }
+     },
+     "singkat": "75 itu 5 kali 15, jadi permennya 5 × 6 = 30."
     },
     {
      "n": 5,
@@ -92,7 +96,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 8 di Lembar Soal II)"
-     }
+     },
+     "singkat": "Alasnya 6 × 4 = 24. Isinya 36, dan 24 × 1,5 = 36. Jadi dalamnya 1,5."
     },
     {
      "n": 6,
@@ -110,7 +115,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 19 di Lembar Soal II"
-     }
+     },
+     "singkat": "Satu ubin 8 dm × 6 dm = 48 dm². Kali 400 ubin jadi 19.200 dm², coret dua nol: 192 m²."
     },
     {
      "n": 7,
@@ -130,7 +136,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 16 di Lembar Soal II"
-     }
+     },
+     "singkat": "Uang dibagi 7 bagian. Terpakai 1 + 4 = 5, sisa 2 bagian = 800. Jadi 1 bagian 400, dan 7 bagian 2.800."
     },
     {
      "n": 8,
@@ -148,7 +155,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "unik",
       "teks": "Hanya ada di tes online"
-     }
+     },
+     "singkat": "Permen 500 ÷ 100 = 5, coklat 210 ÷ 70 = 3. Jumlahnya 8."
     },
     {
      "n": 9,
@@ -164,7 +172,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 2 di Lembar Soal II"
-     }
+     },
+     "singkat": "Bagi 2 tiga kali: 920, lalu 460, lalu 230, lalu 115."
     },
     {
      "n": 10,
@@ -182,7 +191,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 7 di Lembar Soal II"
-     }
+     },
+     "singkat": "Hitung dalam ribuan: 2,1 + 18 − 6,1 = 14. Jadi Rp 14.000."
     },
     {
      "n": 11,
@@ -201,7 +211,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 20 di Lembar Soal II)"
-     }
+     },
+     "singkat": "Tebak angka bulat sedikit di atas 1.656: 1.800. Cek: 8% dari 1.800 itu 144, dan 1.800 − 144 = 1.656. Cocok."
     },
     {
      "n": 12,
@@ -218,7 +229,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 10 di Lembar Soal II"
-     }
+     },
+     "singkat": "70 + 130 = 200 dan 85 + 50 = 135, total 335. Sisanya 500 − 335 = 165."
     },
     {
      "n": 13,
@@ -236,7 +248,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 4 di Lembar Soal II"
-     }
+     },
+     "singkat": "Maju 5, mundur 4, mundur 1 lagi: kembali ke titik awal. Jaraknya 0."
     },
     {
      "n": 14,
@@ -252,7 +265,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 3 di Lembar Soal II"
-     }
+     },
+     "singkat": "89 hampir 90, 534 hampir 540. 540 ÷ 90 = 6. Cek: 89 × 6 = 534."
     },
     {
      "n": 15,
@@ -269,7 +283,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 6 di Lembar Soal II"
-     }
+     },
+     "singkat": "3 jam dapat 186, setengah jam dapat 31. Jumlahnya 217."
     },
     {
      "n": 16,
@@ -285,7 +300,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 1 di Lembar Soal II"
-     }
+     },
+     "singkat": "50 + 9 = 59."
     },
     {
      "n": 17,
@@ -302,7 +318,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 9 di Lembar Soal II"
-     }
+     },
+     "singkat": "Untung 7.500 − 4.500 = 3.000. Coret dua nol: 30 ÷ 6 = 5."
     },
     {
      "n": 18,
@@ -322,7 +339,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 14 di Lembar Soal II)"
-     }
+     },
+     "singkat": "Uang dibagi 7 bagian. Terpakai 1 + 3 = 4, sisa 3 bagian = 450. Jadi 1 bagian 150, dan 7 bagian 1.050."
     },
     {
      "n": 19,
@@ -340,7 +358,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 11 di Lembar Soal II"
-     }
+     },
+     "singkat": "Belanja 45 + 125 = 170. Kembalian 1.070 − 170 = 900."
     },
     {
      "n": 20,
@@ -357,7 +376,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "unik",
       "teks": "Hanya ada di tes online"
-     }
+     },
+     "singkat": "Angka 350 cuma pengecoh. Yang hadir = kursi terisi: 321 − 12 = 309."
     }
    ]
   },
@@ -380,7 +400,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 16 di tes online"
-     }
+     },
+     "singkat": "47 + 3 = 50, tambah 5 lagi jadi 55."
     },
     {
      "n": 2,
@@ -396,7 +417,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 9 di tes online"
-     }
+     },
+     "singkat": "42 ÷ 7 = 6, tambah nol: 60."
     },
     {
      "n": 3,
@@ -412,7 +434,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 14 di tes online"
-     }
+     },
+     "singkat": "Coret satu nol: 56 ÷ 7 = 8."
     },
     {
      "n": 4,
@@ -428,7 +451,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 13 di tes online"
-     }
+     },
+     "singkat": "Maju 7, mundur 4: 7 − 4 = 3."
     },
     {
      "n": 5,
@@ -445,7 +469,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 4 di tes online"
-     }
+     },
+     "singkat": "Rp 60 dapat 3, berarti 1 batang Rp 20. Uang 100 dapat 100 ÷ 20 = 5."
     },
     {
      "n": 6,
@@ -461,7 +486,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 15 di tes online"
-     }
+     },
+     "singkat": "45 × 6 = 270, tambah nol: 2.700."
     },
     {
      "n": 7,
@@ -478,7 +504,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 10 di tes online"
-     }
+     },
+     "singkat": "Hitung dalam ribuan: 17 + 6 − 11 = 12. Jadi Rp 12.000."
     },
     {
      "n": 8,
@@ -495,7 +522,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 5 di tes online)"
-     }
+     },
+     "singkat": "Alasnya 6 × 4 = 24. Isinya 36, dan 24 × 1,5 = 36. Jadi dalamnya 1,5."
     },
     {
      "n": 9,
@@ -512,7 +540,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 17 di tes online"
-     }
+     },
+     "singkat": "Untung 9.200 − 6.000 = 3.200. Coret dua nol: 32 ÷ 8 = 4."
     },
     {
      "n": 10,
@@ -529,7 +558,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 12 di tes online"
-     }
+     },
+     "singkat": "80 + 40 = 120 dan 60 + 140 = 200, total 320. Sisanya 520 − 320 = 200."
     },
     {
      "n": 11,
@@ -547,7 +577,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 19 di tes online"
-     }
+     },
+     "singkat": "Telur 3 × 25 = 75, tambah gula jadi 225. Kembalian 1.000 − 225 = 775."
     },
     {
      "n": 12,
@@ -564,7 +595,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 2 di tes online)"
-     }
+     },
+     "singkat": "Setengah hari itu 14 kali lebih cepat dari 7 hari, jadi orangnya 4 × 14 = 56."
     },
     {
      "n": 13,
@@ -581,7 +613,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 1 di tes online"
-     }
+     },
+     "singkat": "2,5 kg itu sepertiga dari 7,5 kg, jadi harganya 1.200 ÷ 3 = 400."
     },
     {
      "n": 14,
@@ -601,7 +634,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 18 di tes online)"
-     }
+     },
+     "singkat": "Uang dibagi 7 bagian. Terpakai 1 + 3 = 4, sisa 3 bagian = 450. Jadi 1 bagian 150, dan 7 bagian 1.050."
     },
     {
      "n": 15,
@@ -618,7 +652,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "unik",
       "teks": "Hanya ada di Lembar Soal II"
-     }
+     },
+     "singkat": "1,5 kg harganya Rp 1.800, berarti 1 kg Rp 1.200. Uang 4.200 dapat 42 ÷ 12 = 3,5 kg."
     },
     {
      "n": 16,
@@ -638,7 +673,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 7 di tes online"
-     }
+     },
+     "singkat": "Uang dibagi 7 bagian. Terpakai 1 + 2 = 3, sisa 4 bagian = 800. Jadi 1 bagian 200, dan 7 bagian 1.400."
     },
     {
      "n": 17,
@@ -658,7 +694,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "unik",
       "teks": "Hanya ada di Lembar Soal II"
-     }
+     },
+     "singkat": "Yang berkabut 5/9 dari 270 km, yaitu 150 km, sisanya 120 km cerah. Waktunya 150 ÷ 30 = 5 jam dan 120 ÷ 60 = 2 jam. Total 7 jam."
     },
     {
      "n": 18,
@@ -675,7 +712,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 3 di tes online"
-     }
+     },
+     "singkat": "526 × 10 = 5.260 dan 526 × 20 = 10.520, jadi di antaranya. Coba 16: 526 × 16 = 8.416. Pas."
     },
     {
      "n": 19,
@@ -693,7 +731,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 6 di tes online"
-     }
+     },
+     "singkat": "Satu ubin 7 dm × 4 dm = 28 dm². Kali 500 ubin jadi 14.000 dm², coret dua nol: 140 m²."
     },
     {
      "n": 20,
@@ -712,7 +751,8 @@ window.BANK=window.BANK||{};BANK["hitung"]={
      "tanda": {
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 11 di tes online)"
-     }
+     },
+     "singkat": "Tebak angka bulat sedikit di atas 1.656: 1.800. Cek: 8% dari 1.800 itu 144, dan 1.800 − 144 = 1.656. Cocok."
     }
    ]
   }
@@ -731,6 +771,7 @@ window.BANK=window.BANK||{};BANK["hitung"]={
   {
    "judul": "Supaya gampang mengerjakannya",
    "poin": [
+    "Jawaban soal hitungan ini hampir selalu angka bulat. Kalau ragu, tebak angka bulat yang masuk akal, lalu cek dengan perkalian.",
     "Baca kalimat terakhir dulu, yaitu yang ditanyakan. Setelah itu baru lihat angkanya.",
     "Cari nilai untuk 1 satuan dulu: 1 kg, 1 orang, 1 jam, atau 1 bagian. Sisanya tinggal dikali.",
     "Samakan satuan sebelum menghitung: dm dan cm jadi meter, menit jadi jam.",

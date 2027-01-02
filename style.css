@@ -336,3 +336,6 @@ label.qt { display: block; }
 .is-tanda.sama { background: var(--bad-bg); color: var(--bad); }
 .is-tanda.tipe, .is-tanda.unik { background: var(--soft); color: var(--muted); }
 .is-pjl .is-cepat { background: var(--ok-bg); border-radius: 8px; padding: 8px 10px; }
+.is-pjl .is-singkat { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.55; }
+.is-detail summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 10px; }
+.is-detail[open] summary { margin-bottom: 10px; }

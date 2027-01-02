@@ -32,10 +32,15 @@
   }
   function kunci(it) { return it.sat === "Rp" ? "Rp " + angka(it.a) : angka(it.a) + (it.sat ? " " + it.sat : ""); }
   function penjelasan(it) {
-    return '<div class="qz-pjl is-pjl"><p>' + esc(it.ide) + "</p><b>Cara menghitung</b>" +
+    var lengkap = "<p>" + esc(it.ide) + "</p><b>Cara menghitung</b>" +
       (it.langkah.length > 1 ? "<ol>" + it.langkah.map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("") + "</ol>" : "<p>" + esc(it.langkah[0]) + "</p>") +
-      (it.cepat ? '<p class="is-cepat"><b>Cara cepat:</b> ' + esc(it.cepat) + "</p>" : "") +
-      '<p class="is-ingat"><b>Ingat:</b> ' + esc(it.ingat) + "</p></div>";
+      (it.cepat && !it.singkat ? '<p class="is-cepat"><b>Cara cepat:</b> ' + esc(it.cepat) + "</p>" : "") +
+      '<p class="is-ingat"><b>Ingat:</b> ' + esc(it.ingat) + "</p>";
+    if (it.singkat) {
+      return '<div class="qz-pjl is-pjl"><p class="is-singkat">' + esc(it.singkat) + "</p>" +
+        '<details class="is-detail"><summary>Lihat langkah lengkap</summary>' + lengkap + "</details></div>";
+    }
+    return '<div class="qz-pjl is-pjl">' + lengkap + "</div>";
   }
   function kode() { return bank.key + ":" + st.paket.id; }
 
