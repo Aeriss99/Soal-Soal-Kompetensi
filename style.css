@@ -313,7 +313,7 @@ button.opt[disabled] { opacity: 1; color: inherit; }
 
 /* ---------- tes isian */
 label.qt { display: block; }
-.is-in { width: 100%; max-width: 320px; margin-top: 12px; padding: 10px 12px; font: inherit; font-size: 16px; color: var(--fg); background: var(--soft); border: 1px solid var(--line); border-radius: 10px; }
+.is-in { width: 100%; max-width: 320px; padding: 10px 12px; font: inherit; font-size: 16px; color: var(--fg); background: var(--soft); border: 1px solid var(--line); border-radius: 10px; }
 .is-in:focus { outline: 2px solid var(--ok-line); }
 .is-in.ok { background: var(--ok-bg); border-color: var(--ok-line); color: var(--ok); }
 .is-in.no { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
@@ -352,3 +352,9 @@ label.qt { display: block; }
 .pg-kepala { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .pg-reset { flex: none; padding: 6px 12px; font: inherit; font-size: 13px; color: var(--fg); background: var(--soft); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
 .pg-reset:hover { border-color: var(--bad); color: var(--bad); }
+.is-baris { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.is-baris .is-in { flex: 1 1 140px; max-width: 240px; min-width: 0; }
+.is-cek { flex: none; padding: 10px 16px; font: inherit; font-size: 15px; font-weight: 600; color: var(--card); background: var(--accent); border: 0; border-radius: 10px; cursor: pointer; }
+.is-hasil { font-size: 14px; font-weight: 600; color: var(--muted); }
+.is-hasil.ok { color: var(--ok); }
+.is-hasil.no { color: var(--bad); }

@@ -110,11 +110,12 @@
       var v = st.isi[it.n] || "", ok = cocok(v, it.a);
       h += '<article class="q"><div class="qh"><span class="num">' + it.n + '.</span><div class="qbody">' + (it.tanda ? '<span class="is-tanda ' + esc(it.tanda.jenis) + '">' + esc(it.tanda.teks) + "</span>" : "") + '<label class="qt" for="is' + it.n + '">' + esc(it.q) + "</label>";
       if (!belajar) {
-        h += '<input class="is-in' + (st.kirim ? (ok ? " ok" : " no") : "") + '" id="is' + it.n + '" data-n="' + it.n + '" type="text" inputmode="text" autocomplete="off" placeholder="Jawaban Anda" value="' + esc(v) + '"' + (st.kirim ? " readonly" : "") + ">";
+        h += '<div class="is-baris"><input class="is-in' + (st.kirim ? (ok ? " ok" : " no") : "") + '" id="is' + it.n + '" data-n="' + it.n + '" type="text" inputmode="decimal" autocomplete="off" placeholder="Isi angka saja" value="' + esc(v) + '"' + (st.kirim ? " readonly" : "") + ">" +
+          (st.kirim ? "" : '<button type="button" class="is-cek" data-cek="' + it.n + '">Cek</button><span class="is-hasil" id="ih' + it.n + '" role="status"></span>') + "</div>";
       }
       if (belajar || st.kirim) {
         h += '<div class="qz-umpan ' + (belajar ? "kunci" : ok ? "ok" : "no") + '"><b>' +
-          (belajar ? "" : ok ? "✓ Benar. " : v.trim() ? "✕ Kurang tepat. " : "✕ Belum dijawab. ") + "Jawaban: " + esc(kunci(it)) + "</b>" +
+          (belajar ? "" : ok ? "✓ Benar. " : v.trim() ? "✕ Kurang tepat. " : "✕ Belum dijawab. ") + "Jawaban: " + esc(angka(it.a)) + "</b>" +
           penjelasan(it) + "</div>";
       }
       h += "</div></div></article>";
@@ -139,6 +140,15 @@
       (k.jawab ? '<button type="button" class="pg-reset" data-act="pg-ulang" aria-label="Reset semua jawaban PG">↺ Reset</button>' : "") + "</div>" +
       '<p class="meta" style="margin:6px 0 0">' + (k.jawab === k.tot ? "Semua soal sudah dijawab. Nilai " + Math.round(k.benar / k.tot * 100) + ". Tekan Ulangi semua untuk mulai lagi dengan urutan pilihan baru." : "Pilih satu jawaban. Kalau salah, jawaban yang benar langsung muncul dan bisa dicoba lagi.") + "</p>";
   }
+  function cek(n) {
+    var it = st.paket.items.filter(function (x) { return String(x.n) === n; })[0];
+    var inp = app.querySelector("#is" + n), out = app.querySelector("#ih" + n), v = inp.value;
+    inp.classList.remove("ok", "no"); out.className = "is-hasil";
+    if (!v.trim()) { out.textContent = "Isi dulu"; return; }
+    var ok = cocok(v, it.a);
+    inp.classList.add(ok ? "ok" : "no"); out.classList.add(ok ? "ok" : "no");
+    out.textContent = ok ? "✓ Benar" : "✕ Salah";
+  }
   function pgSimpan() { save("pg:" + kode(), st.pg); }
   function simpan() { save("isian:" + kode(), { isi: st.isi, kirim: st.kirim }); }
   function buka(id) {
@@ -149,8 +159,9 @@
   }
 
   function onClick(e) {
-    var t = e.target.closest("[data-act],[data-paket],[data-mode],[data-pg]");
+    var t = e.target.closest("[data-act],[data-paket],[data-mode],[data-pg],[data-cek]");
     if (!t) return;
+    if (t.hasAttribute("data-cek")) { cek(t.getAttribute("data-cek")); return; }
     var act = t.getAttribute("data-act");
     if (t.hasAttribute("data-pg") || act === "pg-lagi") {
       var n = t.getAttribute("data-pg") || t.getAttribute("data-n");
@@ -187,9 +198,16 @@
     buka(bank.paket[0].id);
     document.title = bank.name + " · Bank Soal UT";
     app.onclick = onClick;
+    app.onkeydown = function (e) {
+      if (e.key === "Enter" && e.target.classList.contains("is-in") && !st.kirim) { e.preventDefault(); cek(e.target.getAttribute("data-n")); }
+    };
     app.oninput = function (e) {
       if (!e.target.classList.contains("is-in")) return;
-      st.isi[e.target.getAttribute("data-n")] = e.target.value;
+      var bersih = e.target.value.replace(/[^\d.,]/g, "");
+      if (bersih !== e.target.value) e.target.value = bersih;
+      var n = e.target.getAttribute("data-n"), out = app.querySelector("#ih" + n);
+      e.target.classList.remove("ok", "no"); if (out) { out.textContent = ""; out.className = "is-hasil"; }
+      st.isi[n] = e.target.value;
       simpan(); hitungIsi();
     };
     gambar();
