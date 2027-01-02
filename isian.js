@@ -92,7 +92,10 @@
       '<button type="button" data-mode="tes" aria-pressed="' + (st.mode === "tes") + '">Tes</button>' +
       (adaPg() ? '<button type="button" data-mode="pg" aria-pressed="' + pg + '">PG</button>' : "") +
       '<button type="button" data-mode="belajar" aria-pressed="' + belajar + '">Lihat jawaban</button></div>' +
-      '<div class="stat"><span id="is-isi"></span></div></div>';
+      '<div class="stat"><span id="is-isi"></span>' + (st.mode === "tes" && !st.kirim ? '<span class="is-tm-box" id="is-tm-box"></span>' : "") + "</div></div>";
+    if (st.mode === "tes" && st.tm && st.tm.habis) {
+      h += '<section class="es-card is-tm-habis" role="alert"><b>⏰ Waktu habis</b><p class="meta" style="margin:6px 0 0">Terisi ' + hitungTerisi() + " dari " + tot + " soal. Jawaban dikunci, tapi tombol Cek tetap bisa dipakai. Tekan Matikan di atas untuk lanjut mengerjakan.</p></section>";
+    }
     if (pg) {
       h += '<section class="es-card" id="pg-hasil"></section>';
     } else if (!belajar && st.kirim) {
@@ -110,7 +113,7 @@
       var v = st.isi[it.n] || "", ok = cocok(v, it.a);
       h += '<article class="q"><div class="qh"><span class="num">' + it.n + '.</span><div class="qbody">' + (it.tanda ? '<span class="is-tanda ' + esc(it.tanda.jenis) + '">' + esc(it.tanda.teks) + "</span>" : "") + '<label class="qt" for="is' + it.n + '">' + esc(it.q) + "</label>";
       if (!belajar) {
-        h += '<div class="is-baris"><input class="is-in' + (st.kirim ? (ok ? " ok" : " no") : "") + '" id="is' + it.n + '" data-n="' + it.n + '" type="text" inputmode="decimal" autocomplete="off" placeholder="Isi angka saja" value="' + esc(v) + '"' + (st.kirim ? " readonly" : "") + ">" +
+        h += '<div class="is-baris"><input class="is-in' + (st.kirim ? (ok ? " ok" : " no") : "") + '" id="is' + it.n + '" data-n="' + it.n + '" type="text" inputmode="decimal" autocomplete="off" placeholder="Isi angka saja" value="' + esc(v) + '"' + (st.kirim || (st.tm && st.tm.habis) ? " readonly" : "") + ">" +
           (st.kirim ? "" : '<button type="button" class="is-cek" data-cek="' + it.n + '">Cek</button><span class="is-hasil" id="ih' + it.n + '" role="status"></span>') + "</div>";
       }
       if (belajar || st.kirim) {
@@ -126,8 +129,51 @@
     hitungIsi();
   }
 
+  var DURASI = 15 * 60 * 1000, detak = null;
+  function hitungTerisi() { var n = 0; st.paket.items.forEach(function (it) { if ((st.isi[it.n] || "").trim()) n++; }); return n; }
+  function tmSisa() { var t = st.tm; return !t ? 0 : t.jalan ? Math.max(0, t.end - Date.now()) : t.sisa; }
+  function tmSimpan() { save("timer:" + kode(), st.tm); }
+  function tmGambar() {
+    var box = app.querySelector("#is-tm-box");
+    if (!box) return;
+    var t = st.tm;
+    if (!t) { box.innerHTML = '<button type="button" class="is-tm-btn" data-act="tm-mulai">⏱ Timer 15 menit</button>'; return; }
+    var s = Math.ceil(tmSisa() / 1000), m = Math.floor(s / 60), d = s % 60;
+    box.innerHTML = '<span class="is-tm' + (s <= 60 ? " mepet" : "") + (t.jalan ? "" : " jeda") + '" id="is-tm" aria-live="off">⏱ ' + m + ":" + (d < 10 ? "0" : "") + d + "</span>" +
+      (t.habis ? "" : '<button type="button" class="is-tm-btn" data-act="tm-jeda">' + (t.jalan ? "Jeda" : "Lanjut") + "</button>") +
+      '<button type="button" class="is-tm-btn" data-act="tm-off">Matikan</button>';
+  }
+  function tmDetak() {
+    clearInterval(detak); detak = null;
+    if (!st.tm || !st.tm.jalan) return;
+    detak = setInterval(function () {
+      if (!st.tm || !st.tm.jalan) { clearInterval(detak); detak = null; return; }
+      if (tmSisa() <= 0) {
+        st.tm.jalan = false; st.tm.sisa = 0; st.tm.habis = true; tmSimpan();
+        clearInterval(detak); detak = null;
+        try { if (navigator.vibrate) navigator.vibrate([300, 150, 300]); } catch (e) {}
+        if (st.mode === "tes" && app.querySelector("#is-tm-box")) { gambar(); window.scrollTo(0, 0); }
+        return;
+      }
+      var el = app.querySelector("#is-tm");
+      if (el) tmGambar();
+    }, 500);
+  }
+  function tmAksi(act) {
+    if (act === "tm-mulai") st.tm = { jalan: true, end: Date.now() + DURASI, sisa: DURASI };
+    else if (act === "tm-jeda") {
+      if (st.tm.jalan) { st.tm.sisa = tmSisa(); st.tm.jalan = false; }
+      else { st.tm.end = Date.now() + st.tm.sisa; st.tm.jalan = true; }
+    } else if (act === "tm-off") {
+      var habis = st.tm && st.tm.habis; st.tm = null; tmSimpan(); tmDetak();
+      if (habis) gambar(); else tmGambar();
+      return;
+    }
+    tmSimpan(); tmDetak(); tmGambar();
+  }
   function hitungIsi() {
     if (st.mode === "pg") { pgStat(); return 0; }
+    tmGambar();
     var el = app.querySelector("#is-isi"), n = 0, best = load("isian-terbaik:" + kode());
     st.paket.items.forEach(function (it) { if ((st.isi[it.n] || "").trim()) n++; });
     if (el) el.textContent = (st.mode === "tes" ? "Terisi " + n + " dari " : "") + st.paket.items.length + " soal" + (best != null ? " · nilai terbaik " + best : "");
@@ -156,6 +202,9 @@
     var d = load("isian:" + kode()) || {};
     st.isi = d.isi || {}; st.kirim = !!d.kirim;
     st.pg = load("pg:" + kode()) || { j: {}, first: {} };
+    st.tm = load("timer:" + kode());
+    if (st.tm && st.tm.jalan && st.tm.end - Date.now() <= 0) { st.tm.jalan = false; st.tm.sisa = 0; st.tm.habis = true; }
+    tmDetak();
   }
 
   function onClick(e) {
@@ -163,6 +212,7 @@
     if (!t) return;
     if (t.hasAttribute("data-cek")) { cek(t.getAttribute("data-cek")); return; }
     var act = t.getAttribute("data-act");
+    if (act && act.indexOf("tm-") === 0) { tmAksi(act); return; }
     if (t.hasAttribute("data-pg") || act === "pg-lagi") {
       var n = t.getAttribute("data-pg") || t.getAttribute("data-n");
       var it = st.paket.items.filter(function (x) { return String(x.n) === n; })[0], s = st.pg.j[n];
@@ -188,7 +238,7 @@
       var benar = st.paket.items.filter(function (it) { return cocok(st.isi[it.n], it.a); }).length;
       var skor = Math.round(benar / tot * 100), best = load("isian-terbaik:" + kode());
       if (best == null || skor > best) save("isian-terbaik:" + kode(), skor);
-    } else { st.isi = {}; st.kirim = false; simpan(); }
+    } else { st.isi = {}; st.kirim = false; simpan(); st.tm = null; tmSimpan(); tmDetak(); }
     gambar();
     window.scrollTo(0, 0);
   }
@@ -199,7 +249,7 @@
     document.title = bank.name + " · Bank Soal UT";
     app.onclick = onClick;
     app.onkeydown = function (e) {
-      if (e.key === "Enter" && e.target.classList.contains("is-in") && !st.kirim) { e.preventDefault(); cek(e.target.getAttribute("data-n")); }
+      if (e.key === "Enter" && e.target.classList.contains("is-in") && !st.kirim && !e.target.readOnly) { e.preventDefault(); cek(e.target.getAttribute("data-n")); }
     };
     app.oninput = function (e) {
       if (!e.target.classList.contains("is-in")) return;

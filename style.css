@@ -358,3 +358,11 @@ label.qt { display: block; }
 .is-hasil { font-size: 14px; font-weight: 600; color: var(--muted); }
 .is-hasil.ok { color: var(--ok); }
 .is-hasil.no { color: var(--bad); }
+.is-tm-box { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.is-tm { font-variant-numeric: tabular-nums; font-size: 15px; font-weight: 700; color: var(--fg); padding: 4px 2px; }
+.is-tm.mepet { color: var(--bad); }
+.is-tm.jeda { color: var(--muted); }
+.is-tm-btn { padding: 6px 12px; font: inherit; font-size: 13px; color: var(--fg); background: var(--card); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.is-tm-btn:hover { border-color: var(--ok-line); }
+.is-tm-habis { border-color: var(--bad); background: var(--bad-bg); }
+.is-tm-habis b { color: var(--bad); }

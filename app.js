@@ -16,7 +16,7 @@
     { key: "hr", code: "", name: "Interview dengan HR", total: 58, kind: "58 pertanyaan · perkenalan diri dan tanya jawab, untuk berbagai bidang kerja", fixed: 0, review: 0, group: "Persiapan interview" }
   ];
 
-  var VERSION = "20270102-7"; // naikkan setiap update agar browser tidak memakai data lama
+  var VERSION = "20270102-8"; // naikkan setiap update agar browser tidak memakai data lama
   var app = document.getElementById("app");
   var state = { mode: "belajar", filter: "all", query: "", picks: {} };
 
