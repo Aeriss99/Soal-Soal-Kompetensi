@@ -135,7 +135,8 @@
   function pgStat() {
     var k = pgSkor(), el = app.querySelector("#is-isi"), box = app.querySelector("#pg-hasil");
     if (el) el.textContent = "Dijawab " + k.jawab + " dari " + k.tot + " soal";
-    if (box) box.innerHTML = "<b>Benar di percobaan pertama: " + k.benar + " dari " + k.tot + "</b>" +
+    if (box) box.innerHTML = '<div class="pg-kepala"><b>Benar di percobaan pertama: ' + k.benar + " dari " + k.tot + "</b>" +
+      (k.jawab ? '<button type="button" class="pg-reset" data-act="pg-ulang" aria-label="Reset semua jawaban PG">↺ Reset</button>' : "") + "</div>" +
       '<p class="meta" style="margin:6px 0 0">' + (k.jawab === k.tot ? "Semua soal sudah dijawab. Nilai " + Math.round(k.benar / k.tot * 100) + ". Tekan Ulangi semua untuk mulai lagi dengan urutan pilihan baru." : "Pilih satu jawaban. Kalau salah, jawaban yang benar langsung muncul dan bisa dicoba lagi.") + "</p>";
   }
   function pgSimpan() { save("pg:" + kode(), st.pg); }

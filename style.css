@@ -349,3 +349,6 @@ label.qt { display: block; }
 .pg-op.no { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
 .pg-op.redup { opacity: .55; }
 .pg-lagi { margin-top: 10px; }
+.pg-kepala { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.pg-reset { flex: none; padding: 6px 12px; font: inherit; font-size: 13px; color: var(--fg); background: var(--soft); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.pg-reset:hover { border-color: var(--bad); color: var(--bad); }
