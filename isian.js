@@ -34,7 +34,7 @@
   function penjelasan(it) {
     var lengkap = "<p>" + esc(it.ide) + "</p><b>Cara menghitung</b>" +
       (it.langkah.length > 1 ? "<ol>" + it.langkah.map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("") + "</ol>" : "<p>" + esc(it.langkah[0]) + "</p>") +
-      (it.cepat && !it.singkat ? '<p class="is-cepat"><b>Cara cepat:</b> ' + esc(it.cepat) + "</p>" : "") +
+      (it.cepat ? '<p class="is-cepat"><b>' + (it.singkat ? "Cara cepat di kepala (kalau mau):" : "Cara cepat:") + "</b> " + esc(it.cepat) + "</p>" : "") +
       '<p class="is-ingat"><b>Ingat:</b> ' + esc(it.ingat) + "</p>";
     if (it.singkat) {
       return '<div class="qz-pjl is-pjl"><p class="is-singkat">' + esc(it.singkat) + "</p>" +
