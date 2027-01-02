@@ -30,7 +30,39 @@
     var p = String(a).split(".");
     return p[0].replace(/\B(?=(\d{3})+$)/g, ".") + (p[1] ? "," + p[1] : "");
   }
-  function kunci(it) { return it.sat === "Rp" ? "Rp " + angka(it.a) : angka(it.a) + (it.sat ? " " + it.sat : ""); }
+  function fmt(it, v) { return it.sat === "Rp" ? "Rp " + angka(v) : angka(v) + (it.sat ? " " + it.sat : ""); }
+  function kunci(it) { return fmt(it, it.a); }
+  function acak(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function adaPg() { return st.paket.items.every(function (it) { return it.pg && it.pg.length; }); }
+  function pgArtikel(it) {
+    var s = st.pg.j[it.n];
+    if (!s || !s.urut) { s = st.pg.j[it.n] = { urut: acak([it.a].concat(it.pg)) }; }
+    var dipilih = s.pilih != null, ok = dipilih && s.urut[s.pilih] === it.a;
+    var h = '<article class="q" id="pg' + it.n + '"><div class="qh"><span class="num">' + it.n + '.</span><div class="qbody">' +
+      (it.tanda ? '<span class="is-tanda ' + esc(it.tanda.jenis) + '">' + esc(it.tanda.teks) + "</span>" : "") +
+      '<p class="qt">' + esc(it.q) + '</p><div class="pg-ops">';
+    s.urut.forEach(function (v, k) {
+      var c = !dipilih ? "" : v === it.a ? " ok" : k === s.pilih ? " no" : " redup";
+      h += '<button type="button" class="pg-op' + c + '" data-pg="' + it.n + '" data-k="' + k + '"' + (dipilih ? " disabled" : "") + ">" +
+        '<span class="pg-huruf">' + "ABCD".charAt(k) + "</span>" + esc(fmt(it, v)) + "</button>";
+    });
+    h += "</div>";
+    if (dipilih) {
+      h += '<div class="qz-umpan ' + (ok ? "ok" : "no") + '"><b>' + (ok ? "✓ Benar!" : "✕ Salah. Jawaban yang benar: " + esc(kunci(it))) + "</b>" +
+        '<p class="is-singkat">Cara hitung: ' + esc(it.singkat || it.langkah.join(" ")) + "</p>" +
+        (ok ? "" : '<button type="button" class="btn pg-lagi" data-act="pg-lagi" data-n="' + it.n + '">Coba lagi</button>') + "</div>";
+    }
+    return h + "</div></div></article>";
+  }
+  function pgSkor() {
+    var f = st.pg.first, benar = 0, jawab = 0;
+    st.paket.items.forEach(function (it) { if (f[it.n] != null) { jawab++; if (f[it.n]) benar++; } });
+    return { benar: benar, jawab: jawab, tot: st.paket.items.length };
+  }
   function penjelasan(it) {
     var lengkap = "<p>" + esc(it.ide) + "</p><b>Cara menghitung</b>" +
       (it.langkah.length > 1 ? "<ol>" + it.langkah.map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("") + "</ol>" : "<p>" + esc(it.langkah[0]) + "</p>") +
@@ -45,7 +77,8 @@
   function kode() { return bank.key + ":" + st.paket.id; }
 
   function gambar() {
-    var p = st.paket, belajar = st.mode === "belajar", tot = p.items.length, benar = 0;
+    if (st.mode === "pg" && !adaPg()) st.mode = "tes";
+    var p = st.paket, belajar = st.mode === "belajar", pg = st.mode === "pg", tot = p.items.length, benar = 0;
     p.items.forEach(function (it) { if (cocok(st.isi[it.n], it.a)) benar++; });
     var h = '<a class="back" href="#/">← Semua mata kuliah</a><h1>' + esc(bank.name) + "</h1>" +
       '<p class="sub">' + esc(p.desc) + "</p>" +
@@ -56,10 +89,13 @@
       }).join("") + "</div>";
     }
     h += '<div class="seg" role="group" aria-label="Mode">' +
-      '<button type="button" data-mode="tes" aria-pressed="' + !belajar + '">Tes</button>' +
+      '<button type="button" data-mode="tes" aria-pressed="' + (st.mode === "tes") + '">Tes</button>' +
+      (adaPg() ? '<button type="button" data-mode="pg" aria-pressed="' + pg + '">PG</button>' : "") +
       '<button type="button" data-mode="belajar" aria-pressed="' + belajar + '">Lihat jawaban</button></div>' +
       '<div class="stat"><span id="is-isi"></span></div></div>';
-    if (!belajar && st.kirim) {
+    if (pg) {
+      h += '<section class="es-card" id="pg-hasil"></section>';
+    } else if (!belajar && st.kirim) {
       var skor = Math.round(benar / tot * 100), lulus = skor >= LULUS;
       h += '<section class="qz-card qz-hasil" role="status"><div class="qz-ikon ' + (lulus ? "ok" : "no") + '" aria-hidden="true">' + (lulus ? "✓" : "✕") + "</div>" +
         '<h2 style="margin:10px 0 0">' + (lulus ? "Lulus!" : "Belum lulus") + '</h2><p class="qz-skor">' + skor + "</p>" +
@@ -70,6 +106,7 @@
       h += '<section class="es-card"><b>' + esc(c.judul) + '</b><ul class="hr-poin">' + c.poin.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></section>";
     });
     p.items.forEach(function (it) {
+      if (pg) { h += pgArtikel(it); return; }
       var v = st.isi[it.n] || "", ok = cocok(v, it.a);
       h += '<article class="q"><div class="qh"><span class="num">' + it.n + '.</span><div class="qbody">' + (it.tanda ? '<span class="is-tanda ' + esc(it.tanda.jenis) + '">' + esc(it.tanda.teks) + "</span>" : "") + '<label class="qt" for="is' + it.n + '">' + esc(it.q) + "</label>";
       if (!belajar) {
@@ -82,27 +119,54 @@
       }
       h += "</div></div></article>";
     });
-    if (!belajar && !st.kirim) h += '<button type="button" class="btn qz-next" data-act="kirim">Kirim jawaban</button>';
+    if (pg) h += '<button type="button" class="btn qz-next" data-act="pg-ulang">Ulangi semua</button>';
+    else if (!belajar && !st.kirim) h += '<button type="button" class="btn qz-next" data-act="kirim">Kirim jawaban</button>';
     app.innerHTML = h;
     hitungIsi();
   }
 
   function hitungIsi() {
+    if (st.mode === "pg") { pgStat(); return 0; }
     var el = app.querySelector("#is-isi"), n = 0, best = load("isian-terbaik:" + kode());
     st.paket.items.forEach(function (it) { if ((st.isi[it.n] || "").trim()) n++; });
     if (el) el.textContent = (st.mode === "tes" ? "Terisi " + n + " dari " : "") + st.paket.items.length + " soal" + (best != null ? " · nilai terbaik " + best : "");
     return n;
   }
+  function pgStat() {
+    var k = pgSkor(), el = app.querySelector("#is-isi"), box = app.querySelector("#pg-hasil");
+    if (el) el.textContent = "Dijawab " + k.jawab + " dari " + k.tot + " soal";
+    if (box) box.innerHTML = "<b>Benar di percobaan pertama: " + k.benar + " dari " + k.tot + "</b>" +
+      '<p class="meta" style="margin:6px 0 0">' + (k.jawab === k.tot ? "Semua soal sudah dijawab. Nilai " + Math.round(k.benar / k.tot * 100) + ". Tekan Ulangi semua untuk mulai lagi dengan urutan pilihan baru." : "Pilih satu jawaban. Kalau salah, jawaban yang benar langsung muncul dan bisa dicoba lagi.") + "</p>";
+  }
+  function pgSimpan() { save("pg:" + kode(), st.pg); }
   function simpan() { save("isian:" + kode(), { isi: st.isi, kirim: st.kirim }); }
   function buka(id) {
     st.paket = bank.paket.filter(function (x) { return x.id === id; })[0] || bank.paket[0];
     var d = load("isian:" + kode()) || {};
     st.isi = d.isi || {}; st.kirim = !!d.kirim;
+    st.pg = load("pg:" + kode()) || { j: {}, first: {} };
   }
 
   function onClick(e) {
-    var t = e.target.closest("[data-act],[data-paket],[data-mode]");
+    var t = e.target.closest("[data-act],[data-paket],[data-mode],[data-pg]");
     if (!t) return;
+    var act = t.getAttribute("data-act");
+    if (t.hasAttribute("data-pg") || act === "pg-lagi") {
+      var n = t.getAttribute("data-pg") || t.getAttribute("data-n");
+      var it = st.paket.items.filter(function (x) { return String(x.n) === n; })[0], s = st.pg.j[n];
+      if (act === "pg-lagi") { s.pilih = null; s.urut = acak(s.urut); }
+      else {
+        s.pilih = +t.getAttribute("data-k");
+        if (st.pg.first[n] == null) st.pg.first[n] = s.urut[s.pilih] === it.a;
+      }
+      pgSimpan();
+      var art = app.querySelector("#pg" + n), tmp = document.createElement("div");
+      tmp.innerHTML = pgArtikel(it); art.parentNode.replaceChild(tmp.firstChild, art);
+      if (act === "pg-lagi") { var b0 = app.querySelector("#pg" + n + " .pg-op"); if (b0) b0.focus({ preventScroll: true }); }
+      pgStat();
+      return;
+    }
+    if (act === "pg-ulang") { st.pg = { j: {}, first: {} }; pgSimpan(); gambar(); window.scrollTo(0, 0); return; }
     if (t.hasAttribute("data-paket")) buka(t.getAttribute("data-paket"));
     else if (t.hasAttribute("data-mode")) st.mode = t.getAttribute("data-mode");
     else if (t.getAttribute("data-act") === "kirim") {

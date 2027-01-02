@@ -339,3 +339,13 @@ label.qt { display: block; }
 .is-pjl .is-singkat { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.55; }
 .is-detail summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 10px; }
 .is-detail[open] summary { margin-bottom: 10px; }
+
+.pg-ops { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; max-width: 420px; }
+.pg-op { display: flex; align-items: center; gap: 8px; width: 100%; padding: 10px 12px; font: inherit; font-size: 15px; text-align: left; color: var(--fg); background: var(--soft); border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
+.pg-op:hover:not(:disabled) { border-color: var(--ok-line); }
+.pg-op:disabled { cursor: default; }
+.pg-huruf { flex: none; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: var(--muted); border: 1px solid var(--line); border-radius: 50%; }
+.pg-op.ok { background: var(--ok-bg); border-color: var(--ok-line); color: var(--ok); font-weight: 600; }
+.pg-op.no { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+.pg-op.redup { opacity: .55; }
+.pg-lagi { margin-top: 10px; }

@@ -25,7 +25,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 13 di Lembar Soal II"
      },
-     "singkat": "225 ÷ 7,5 = 30, lalu 30 × 2,5 = 75"
+     "singkat": "225 ÷ 7,5 = 30, lalu 30 × 2,5 = 75",
+     "pg": [
+      30,
+      90,
+      675
+     ]
     },
     {
      "n": 2,
@@ -43,7 +48,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 12 di Lembar Soal II)"
      },
-     "singkat": "4 × 7 = 28, lalu 28 ÷ 0,5 = 56"
+     "singkat": "4 × 7 = 28, lalu 28 ÷ 0,5 = 56",
+     "pg": [
+      14,
+      28,
+      112
+     ]
     },
     {
      "n": 3,
@@ -61,7 +71,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 18 di Lembar Soal II"
      },
-     "singkat": "12.065 ÷ 635 = 19"
+     "singkat": "12.065 ÷ 635 = 19",
+     "pg": [
+      18,
+      21,
+      190
+     ]
     },
     {
      "n": 4,
@@ -79,7 +94,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 5 di Lembar Soal II"
      },
-     "singkat": "75 ÷ 15 = 5, lalu 5 × 6 = 30"
+     "singkat": "75 ÷ 15 = 5, lalu 5 × 6 = 30",
+     "pg": [
+      5,
+      25,
+      36
+     ]
     },
     {
      "n": 5,
@@ -97,7 +117,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 8 di Lembar Soal II)"
      },
-     "singkat": "6 × 4 = 24, lalu 36 ÷ 24 = 1,5"
+     "singkat": "6 × 4 = 24, lalu 36 ÷ 24 = 1,5",
+     "pg": [
+      2,
+      2.5,
+      6
+     ]
     },
     {
      "n": 6,
@@ -116,7 +141,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 19 di Lembar Soal II"
      },
-     "singkat": "8 dm = 0,8 m dan 60 cm = 0,6 m. 0,8 × 0,6 = 0,48, lalu 0,48 × 400 = 192"
+     "singkat": "8 dm = 0,8 m dan 60 cm = 0,6 m. 0,8 × 0,6 = 0,48, lalu 0,48 × 400 = 192",
+     "pg": [
+      1920,
+      19.2,
+      480
+     ]
     },
     {
      "n": 7,
@@ -137,7 +167,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 16 di Lembar Soal II"
      },
-     "singkat": "Terpakai 1/7 + 4/7 = 5/7, sisa 2/7. 800 ÷ 2 × 7 = 2.800"
+     "singkat": "Terpakai 1/7 + 4/7 = 5/7, sisa 2/7. 800 ÷ 2 × 7 = 2.800",
+     "pg": [
+      1600,
+      5600,
+      1400
+     ]
     },
     {
      "n": 8,
@@ -156,7 +191,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "unik",
       "teks": "Hanya ada di tes online"
      },
-     "singkat": "500 ÷ 100 = 5 dan 210 ÷ 70 = 3, lalu 5 + 3 = 8"
+     "singkat": "500 ÷ 100 = 5 dan 210 ÷ 70 = 3, lalu 5 + 3 = 8",
+     "pg": [
+      7,
+      10,
+      5
+     ]
     },
     {
      "n": 9,
@@ -173,7 +213,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 2 di Lembar Soal II"
      },
-     "singkat": "920 ÷ 8 = 115"
+     "singkat": "920 ÷ 8 = 115",
+     "pg": [
+      112,
+      125,
+      105
+     ]
     },
     {
      "n": 10,
@@ -192,7 +237,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 7 di Lembar Soal II"
      },
-     "singkat": "3 × 6.000 = 18.000, lalu 2.100 + 18.000 − 6.100 = 14.000"
+     "singkat": "3 × 6.000 = 18.000, lalu 2.100 + 18.000 − 6.100 = 14.000",
+     "pg": [
+      20100,
+      8000,
+      12000
+     ]
     },
     {
      "n": 11,
@@ -212,7 +262,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 20 di Lembar Soal II)"
      },
-     "singkat": "100 − 8 = 92, lalu 1.656 ÷ 92 × 100 = 1.800"
+     "singkat": "100 − 8 = 92, lalu 1.656 ÷ 92 × 100 = 1.800",
+     "pg": [
+      1520,
+      1700,
+      1750
+     ]
     },
     {
      "n": 12,
@@ -230,7 +285,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 10 di Lembar Soal II"
      },
-     "singkat": "70 + 85 + 130 + 50 = 335, lalu 500 − 335 = 165"
+     "singkat": "70 + 85 + 130 + 50 = 335, lalu 500 − 335 = 165",
+     "pg": [
+      155,
+      175,
+      335
+     ]
     },
     {
      "n": 13,
@@ -249,7 +309,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 4 di Lembar Soal II"
      },
-     "singkat": "5 − 4 − 1 = 0"
+     "singkat": "5 − 4 − 1 = 0",
+     "pg": [
+      1,
+      2,
+      10
+     ]
     },
     {
      "n": 14,
@@ -266,7 +331,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 3 di Lembar Soal II"
      },
-     "singkat": "534 ÷ 89 = 6"
+     "singkat": "534 ÷ 89 = 6",
+     "pg": [
+      5,
+      7,
+      8
+     ]
     },
     {
      "n": 15,
@@ -284,7 +354,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 6 di Lembar Soal II"
      },
-     "singkat": "62 × 3,5 = 217"
+     "singkat": "62 × 3,5 = 217",
+     "pg": [
+      186,
+      248,
+      210
+     ]
     },
     {
      "n": 16,
@@ -301,7 +376,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 1 di Lembar Soal II"
      },
-     "singkat": "50 + 9 = 59"
+     "singkat": "50 + 9 = 59",
+     "pg": [
+      49,
+      60,
+      69
+     ]
     },
     {
      "n": 17,
@@ -319,7 +399,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 9 di Lembar Soal II"
      },
-     "singkat": "7.500 − 4.500 = 3.000, lalu 3.000 ÷ 600 = 5"
+     "singkat": "7.500 − 4.500 = 3.000, lalu 3.000 ÷ 600 = 5",
+     "pg": [
+      3,
+      6,
+      12
+     ]
     },
     {
      "n": 18,
@@ -340,7 +425,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 14 di Lembar Soal II)"
      },
-     "singkat": "Terpakai 1/7 + 3/7 = 4/7, sisa 3/7. 450 ÷ 3 × 7 = 1.050"
+     "singkat": "Terpakai 1/7 + 3/7 = 4/7, sisa 3/7. 450 ÷ 3 × 7 = 1.050",
+     "pg": [
+      600,
+      1350,
+      900
+     ]
     },
     {
      "n": 19,
@@ -359,7 +449,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 11 di Lembar Soal II"
      },
-     "singkat": "3 × 15 = 45, lalu 45 + 125 = 170, lalu 1.070 − 170 = 900"
+     "singkat": "3 × 15 = 45, lalu 45 + 125 = 170, lalu 1.070 − 170 = 900",
+     "pg": [
+      945,
+      870,
+      1000
+     ]
     },
     {
      "n": 20,
@@ -377,7 +472,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "unik",
       "teks": "Hanya ada di tes online"
      },
-     "singkat": "321 − 12 = 309"
+     "singkat": "321 − 12 = 309",
+     "pg": [
+      321,
+      338,
+      29
+     ]
     }
    ]
   },
@@ -401,7 +501,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 16 di tes online"
      },
-     "singkat": "47 + 8 = 55"
+     "singkat": "47 + 8 = 55",
+     "pg": [
+      54,
+      65,
+      45
+     ]
     },
     {
      "n": 2,
@@ -418,7 +523,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 9 di tes online"
      },
-     "singkat": "420 ÷ 7 = 60"
+     "singkat": "420 ÷ 7 = 60",
+     "pg": [
+      70,
+      50,
+      600
+     ]
     },
     {
      "n": 3,
@@ -435,7 +545,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 14 di tes online"
      },
-     "singkat": "560 ÷ 70 = 8"
+     "singkat": "560 ÷ 70 = 8",
+     "pg": [
+      7,
+      9,
+      80
+     ]
     },
     {
      "n": 4,
@@ -452,7 +567,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 13 di tes online"
      },
-     "singkat": "7 − 4 = 3"
+     "singkat": "7 − 4 = 3",
+     "pg": [
+      11,
+      4,
+      2
+     ]
     },
     {
      "n": 5,
@@ -470,7 +590,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 4 di tes online"
      },
-     "singkat": "180 ÷ 60 = 3, lalu 3 × 3 = 9"
+     "singkat": "180 ÷ 60 = 3, lalu 3 × 3 = 9",
+     "pg": [
+      3,
+      6,
+      12
+     ]
     },
     {
      "n": 6,
@@ -487,7 +612,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 15 di tes online"
      },
-     "singkat": "450 × 5 = 2.250"
+     "singkat": "450 × 5 = 2.250",
+     "pg": [
+      4500,
+      2205,
+      900
+     ]
     },
     {
      "n": 7,
@@ -505,7 +635,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 10 di tes online"
      },
-     "singkat": "17.000 + 6.500 − 11.000 = 12.500"
+     "singkat": "17.000 + 6.500 − 11.000 = 12.500",
+     "pg": [
+      23500,
+      11500,
+      13500
+     ]
     },
     {
      "n": 8,
@@ -523,7 +658,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 5 di tes online)"
      },
-     "singkat": "6 × 4 = 24, lalu 36 ÷ 24 = 1,5"
+     "singkat": "6 × 4 = 24, lalu 36 ÷ 24 = 1,5",
+     "pg": [
+      2,
+      2.5,
+      6
+     ]
     },
     {
      "n": 9,
@@ -541,7 +681,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 17 di tes online"
      },
-     "singkat": "9.200 − 6.000 = 3.200, lalu 3.200 ÷ 800 = 4"
+     "singkat": "9.200 − 6.000 = 3.200, lalu 3.200 ÷ 800 = 4",
+     "pg": [
+      3,
+      5,
+      8
+     ]
     },
     {
      "n": 10,
@@ -559,7 +704,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 12 di tes online"
      },
-     "singkat": "80 + 65 + 140 + 40 = 325, lalu 500 − 325 = 175"
+     "singkat": "80 + 65 + 140 + 40 = 325, lalu 500 − 325 = 175",
+     "pg": [
+      165,
+      185,
+      325
+     ]
     },
     {
      "n": 11,
@@ -578,7 +728,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 19 di tes online"
      },
-     "singkat": "3 × 25 = 75, lalu 75 + 150 = 225, lalu 1.000 − 225 = 775"
+     "singkat": "3 × 25 = 75, lalu 75 + 150 = 225, lalu 1.000 − 225 = 775",
+     "pg": [
+      725,
+      825,
+      850
+     ]
     },
     {
      "n": 12,
@@ -596,7 +751,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 2 di tes online)"
      },
-     "singkat": "4 × 7 = 28, lalu 28 ÷ 0,5 = 56"
+     "singkat": "4 × 7 = 28, lalu 28 ÷ 0,5 = 56",
+     "pg": [
+      14,
+      28,
+      112
+     ]
     },
     {
      "n": 13,
@@ -614,7 +774,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 1 di tes online"
      },
-     "singkat": "1.200 ÷ 7,5 = 160, lalu 160 × 2,5 = 400"
+     "singkat": "1.200 ÷ 7,5 = 160, lalu 160 × 2,5 = 400",
+     "pg": [
+      160,
+      480,
+      300
+     ]
     },
     {
      "n": 14,
@@ -635,7 +800,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 18 di tes online)"
      },
-     "singkat": "Terpakai 1/7 + 3/7 = 4/7, sisa 3/7. 450 ÷ 3 × 7 = 1.050"
+     "singkat": "Terpakai 1/7 + 3/7 = 4/7, sisa 3/7. 450 ÷ 3 × 7 = 1.050",
+     "pg": [
+      600,
+      1350,
+      900
+     ]
     },
     {
      "n": 15,
@@ -653,7 +823,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "unik",
       "teks": "Hanya ada di Lembar Soal II"
      },
-     "singkat": "1.800 ÷ 1,5 = 1.200, lalu 4.200 ÷ 1.200 = 3,5"
+     "singkat": "1.800 ÷ 1,5 = 1.200, lalu 4.200 ÷ 1.200 = 3,5",
+     "pg": [
+      3,
+      4,
+      2.5
+     ]
     },
     {
      "n": 16,
@@ -674,7 +849,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 7 di tes online"
      },
-     "singkat": "Terpakai 1/7 + 2/7 = 3/7, sisa 4/7. 800 ÷ 4 × 7 = 1.400"
+     "singkat": "Terpakai 1/7 + 2/7 = 3/7, sisa 4/7. 800 ÷ 4 × 7 = 1.400",
+     "pg": [
+      1200,
+      1600,
+      2800
+     ]
     },
     {
      "n": 17,
@@ -695,7 +875,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "unik",
       "teks": "Hanya ada di Lembar Soal II"
      },
-     "singkat": "Kabut: 270 × 5 ÷ 9 = 150 km, cerah: 270 − 150 = 120 km. 150 ÷ 30 = 5 dan 120 ÷ 80 = 1,5, lalu 5 + 1,5 = 6,5"
+     "singkat": "Kabut: 270 × 5 ÷ 9 = 150 km, cerah: 270 − 150 = 120 km. 150 ÷ 30 = 5 dan 120 ÷ 80 = 1,5, lalu 5 + 1,5 = 6,5",
+     "pg": [
+      5,
+      7,
+      5.5
+     ]
     },
     {
      "n": 18,
@@ -713,7 +898,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 3 di tes online"
      },
-     "singkat": "8.416 ÷ 526 = 16"
+     "singkat": "8.416 ÷ 526 = 16",
+     "pg": [
+      15,
+      17,
+      18
+     ]
     },
     {
      "n": 19,
@@ -732,7 +922,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "tipe",
       "teks": "Tipe sama dengan no. 6 di tes online"
      },
-     "singkat": "7 dm = 0,7 m dan 50 cm = 0,5 m. 0,7 × 0,5 = 0,35, lalu 0,35 × 500 = 175"
+     "singkat": "7 dm = 0,7 m dan 50 cm = 0,5 m. 0,7 × 0,5 = 0,35, lalu 0,35 × 500 = 175",
+     "pg": [
+      1750,
+      17.5,
+      350
+     ]
     },
     {
      "n": 20,
@@ -752,7 +947,12 @@ window.BANK=window.BANK||{};BANK["hitung"]={
       "jenis": "sama",
       "teks": "Sama persis di kedua tes (no. 11 di tes online)"
      },
-     "singkat": "100 − 8 = 92, lalu 1.656 ÷ 92 × 100 = 1.800"
+     "singkat": "100 − 8 = 92, lalu 1.656 ÷ 92 × 100 = 1.800",
+     "pg": [
+      1520,
+      1700,
+      1750
+     ]
     }
    ]
   }
