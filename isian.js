@@ -121,7 +121,7 @@
       h += "</div></div></article>";
     });
     if (pg) h += '<button type="button" class="btn qz-next" data-act="pg-ulang">Ulangi semua</button>';
-    else if (!belajar && !st.kirim) h += '<button type="button" class="btn qz-next" data-act="kirim">Kirim jawaban</button>';
+    else if (!belajar && !st.kirim) h += '<button type="button" class="btn qz-next" data-act="reset-isi">Reset progress</button>';
     app.innerHTML = h;
     hitungIsi();
   }
